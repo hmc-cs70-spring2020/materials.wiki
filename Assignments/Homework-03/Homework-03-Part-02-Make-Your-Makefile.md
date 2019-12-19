@@ -1,0 +1,46 @@
+## To complete this part of the assignment
+
+- **Checkout Homework 3** by following the link to [the assignment on GitHub Classroom](https://classroom.github.com/g/QAacrpPy).
+
+## Background
+
+Now it's time to make your own `Makefile`! You and your partner (together or individually) should complete the written questions in Issue 01 before working on this issue.
+
+In the `asciimation` directory, there's a file called `our-movie.cpp` that contains a `main` function. 
+There are also two pairs of header/implementation files: 
+
+* `sprite.cpp` and `sprite.hpp`, which you'll use to create ASCII art-based "characters",
+* `asciimation.cpp` and `asciimation.hpp`, which you'll use to coordinate the "characters" on the screen,
+
+## To complete this part of the assignment
+
+- **Create makefile.** Create a `Makefile` in the `asciimation` directory with all of the commands you'll need to compile the `our-movie` executable.
+
+
+You may find it helpful to refer to the [CS70 Makefile wiki page](https://github.com/hmc-cs70-fall2019/Materials/wiki/Makefiles)
+
+## Helpful Hints
+
+
+* You should be able to successfully run `make` to generate any of the `.o` files now, and to link the `.o` files together into the executable `our-movie`, though you will get some warnings about unused variables. Those should go away once you fill in the relevant blocks of code.
+* You will be graded on how "well" the `Makefile` performs, such as _only_ compiling what's _necessary_ for any given change, and _actually_ compiling what's necessary for any given change. 
+* Contrary to just about everywhere else in your repo, you will be using "Tab"s in your Makefile.  Make requires that the line below the target and dependencies is a literal Tab character followed by the command it should run.  Check the example Makefile you were given for examples.
+* You don't have to use the fancy tricks described on the Makefile wiki page (or any of the terrifying shortcuts found on the internet) for now - if your `Makefile` doesn't use any fancier tricks than the one provided for `segfaultGenerator`, that's fine.
+* Like Homework 1, ASCIImation uses `opencv`, this time to generate a video. The video parts of `opencv` need access to more parts of the library. If you give the name `OPENCV_LIBS` to all of those libraries at the top of your Makefile, like this: 
+
+  ```
+  OPENCV_LIBS=-lopencv_imgcodecs  -lopencv_core -lopencv_imgproc -lopencv_video -lopencv_videoio
+  ```
+
+  then you can link all of the extra libraries in at once by adding all of those libraries with the name `OPENCV_LIBS`. If `generateSegfault` required `opencv` (which it doesn't, but just as a hypothetical), you'd do the following:
+  ```
+  clang++ -o generateSegfault -g -std=c++11 -pedantic -Wall -Wextra generateSegfault.o helloSayer.o $(OPENCV_LIBS)
+  ```
+
+## Next Step
+
+Move on to the next step of this assignment.
+
+[[Part 3: Define the Sprite Class|Homework-03-Part-03-Define-The-Sprite-Class]]
+
+(Back to [[Homework 3 Homepage|Homework-03-Writeup]])

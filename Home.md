@@ -1,1 +1,1 @@
-Welcome to the CS70 wiki!
+Welcome to the CS70 Wiki! Content is sorted by topic into pages, which you can navigate using the right sidebar. 
