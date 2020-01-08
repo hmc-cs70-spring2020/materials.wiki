@@ -13,8 +13,8 @@ You should do the following in a terminal in VS Code that is *not* running Docke
 - **Configure your email** Tell git what account to associate your commit with by running `git config --global user.email youremail`, replacing `youremail` with the email connected to your github account.
 - **Clone your repository** to create a local copy of your  Homework-00 directory. 
 - **Open the directory** in VS Code by using File->Open, finding your Homework-00 directory, then choosing Open without selecting any files. 
-- **Edit a File** Open the file `written-answers.md` and add the text "I followed instructions on Issue 2!". 
-- **Commit and push** Using the VS Code interface, *add* the file `written-answers.md`, *commit* with the message "I followed instructions on Issue 5!" and *push* your change to GitHub. 
+- **Edit a File** Open the file `written-answers.md` and add the text "I followed instructions on Part 5!". 
+- **Commit and push** Using the VS Code interface, *add* the file `written-answers.md`, *commit* with the message "I followed instructions on Part 5!" and *push* your change to GitHub. 
 
 
 ## Helpful Hints
