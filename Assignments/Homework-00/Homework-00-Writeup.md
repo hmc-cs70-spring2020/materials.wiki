@@ -1,6 +1,6 @@
 ## Quick Start
 
-* Due date: September 6, 2019 at 11:59pm
+* Due date: January 24, 2020 at 11:59pm
 * Get the [starter code](https://classroom.github.com/g/cQ-akgC2) from Github Classroom
 
 ## Overview
