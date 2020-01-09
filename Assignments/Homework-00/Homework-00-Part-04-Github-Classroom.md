@@ -4,7 +4,7 @@ We are using a GitHub-based tool called GitHub Classroom to distribute assignmen
 
 ## To complete this part of the assignment
 
-- **Checkout Homework 0** by following the link to [the assignment on GitHub Classroom](https://classroom.github.com/a/x4xlnp7_). 
+- **Checkout Homework 0** by following the link to [the assignment on GitHub Classroom](https://classroom.github.com/g/cQ-akgC2). 
 
 ## Helpful Hints
 
