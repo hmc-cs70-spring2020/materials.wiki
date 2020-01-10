@@ -8,7 +8,7 @@ The lab macs CS department computer labs (Beckman B102, B105, B111)
 Install Docker by [downloading](https://www.docker.com/products/docker-desktop) it from their website.
 
 If your OS is Windows 10, you might get an error message:
-![](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/DockerInstallFail.png)
+![Docker installation error message](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/DockerInstallFail.png?raw=true)
 
 You may be able to upgrade your operating system with the help of the Help Desk on the first floor of Sprague. Otherwise, you can always use the CS department's lab machines. 
 
