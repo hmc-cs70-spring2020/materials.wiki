@@ -6,7 +6,7 @@ Once you have cloned the repository for homework in your machine (see [[here|Git
 Install Docker by [downloading](https://www.docker.com/products/docker-desktop) it from their website.
 
 If your OS is Windows 10, you might get an error message:
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/DockerInstallFail.png)
+![](../blob/master/images/DockerInstallFail.png)
 
 You may be able to upgrade your operating system with the help of the Help Desk on the first floor of Sprague. Otherwise, you can always use the CS department's lab machines. 
 
@@ -22,7 +22,7 @@ Next, open the C++ code file, say `palindrome.cpp`, in VS Code editor.
 
 1. Run the Docker in the command line window.
 ```
-> docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:fall2019 /bin/zsh
+> docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:spring2020 /bin/zsh
 ```
 It will take some time the first time you run this command as the Docker image is being downloaded to your machine. If the above command runs successfully, you will enter the Docker image environment:
 
