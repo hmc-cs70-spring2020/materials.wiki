@@ -1,12 +1,14 @@
 ## Compile C++ Programs using Docker in VS Code
-Once you have cloned the repository for homework in your machine (see [[here|Git* Help Wiki]] for more information), you are ready to edit and run your code in VS Code. You do not want to compile and run your code in your own machine since it may not have the same libraries/compilers as the ones used for grading, instead you will compile and run inside Docker, which has all of the necessary C++ libraries, data files, etc..  
+Once you have cloned the repository for homework in your machine (see [[here|Git* Help Wiki]] for more information), you are ready to edit and run your code in VS Code. You do not want to compile and run your code on your own machine since it may not have the same libraries/compilers as the ones used for grading. Istead you will compile and run inside Docker, which has all of the necessary C++ libraries, data files, etc.
+
+The lab macs CS department computer labs (Beckman B102, B105, B111) 
 
 ### Install Docker
 
 Install Docker by [downloading](https://www.docker.com/products/docker-desktop) it from their website.
 
 If your OS is Windows 10, you might get an error message:
-![](../blob/master/images/DockerInstallFail.png)
+![](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/DockerInstallFail.png)
 
 You may be able to upgrade your operating system with the help of the Help Desk on the first floor of Sprague. Otherwise, you can always use the CS department's lab machines. 
 
