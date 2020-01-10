@@ -14,11 +14,11 @@ To make changes to the files in a repository, you need to make a copy of the fil
 
 First, create a New File in VSCode, then open the Terminal on VSCode, as shown below:
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/terminal.png)
+![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/terminal.png)
 
 Next, you will get the right path for cloning a repository by navigating to it on GitHub, clicking the green "Clone or download" button, and copying the URL that is displayed. 
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/clone-url.png)
+![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/clone-url.png)
 
 Then run the following on the terminal of VSCode editor:
 
@@ -28,7 +28,7 @@ git clone https://path.to.repo.git
 
 (but with the url you copied instead of https://path.to.repo.git!)
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/clone.png)
+![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/clone.png)
 
 You will need to clone your repository for every homework, but you should do this only once on each computer that you use: the first time you are working on a homework assignment.
 
@@ -56,7 +56,7 @@ You will need to click on the pluses to stage the files.
 
 Then click on the right mark to commit the changes.
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/commit.png)
+![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/commit.png)
 
 ## Pushing
 
