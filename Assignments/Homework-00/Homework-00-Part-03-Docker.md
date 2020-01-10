@@ -8,10 +8,11 @@ In this part of the assignment you'll practice accessing Docker from within Visu
 
 ## To complete this part of the assignment
 
-- **Log into** one of the computers in the CS department computer labs; you can use the guest account.
+- **Log into** one of the computers in the CS department computer labs using the Guest account. Notice the folder on the desktop labeled "CS70".
+- **Launch the Docker app** to start it running, you do not need to sign in.
 - **Open VS Code** and open a new terminal (see "Terminal" in the top menu bar) to bring up a terminal window inside VS Code where you can run commands on the computer.
 - **Run docker** from the VS Code terminal with the command `cs70` 
-<!--`docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:fall2019 /bin/zsh`-->
+<!--`docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:spring2020 /bin/zsh`-->
 - **Run** `cs70-message` inside of the docker image, and put the resulting text in the appropriate answer slot on the Gradescope assignment "Homework 00: Written Questions". 
 - **Exit docker** by typing `exit` at the Docker command prompt or by pressing Control-d.
 
