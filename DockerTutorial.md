@@ -8,7 +8,7 @@ The lab macs CS department computer labs (Beckman B102, B105, B111)
 Install Docker by [downloading](https://www.docker.com/products/docker-desktop) it from their website.
 
 If your OS is Windows 10, you might get an error message:
-![Docker installation error message](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/DockerInstallFail.png?raw=true)
+![Docker installation error message](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/DockerInstallFail.png)
 
 You may be able to upgrade your operating system with the help of the Help Desk on the first floor of Sprague. Otherwise, you can always use the CS department's lab machines. 
 
@@ -20,7 +20,7 @@ You may also need to setup a shared drive with Docker. Right click on the lower 
 ### Run Docker
 Next, open the C++ code file, say `palindrome.cpp`, in VS Code editor.
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/VSCode1.png)
+![](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/VSCode1.png)
 
 1. Run the Docker in the command line window.
 ```
@@ -28,11 +28,11 @@ Next, open the C++ code file, say `palindrome.cpp`, in VS Code editor.
 ```
 It will take some time the first time you run this command as the Docker image is being downloaded to your machine. If the above command runs successfully, you will enter the Docker image environment:
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/VSCode2.png)
+![](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/VSCode2.png)
 
 Notice your command prompt has changed to `cs70 DOCKER`. Everything you enter at this command prompt will run inside Docker.
 
-![](https://github.com/hmc-cs70-fall2019/Materials/blob/master/images/DockerLaunch.png)
+![](https://cs.hmc.edu/courses/2020/spring/cs70/materials/images/DockerLaunch.png)
 
 2. Compile and run code inside of docker
 
