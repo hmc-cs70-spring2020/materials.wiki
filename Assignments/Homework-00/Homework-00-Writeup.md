@@ -26,9 +26,9 @@ As you work through this assignment, we suggest you keep the following reference
 
 ## Grading
 
-Completing this assignment is worth 16 points, and will be graded as follows:
+Completing this assignment is worth 20 points, and will be graded as follows:
 
-* 6 points: Written Questions
+* 10 points: Written Questions
 * 10 points: A "coding" part to practice Github submission
 
 ## Instructions
