@@ -1,6 +1,6 @@
 ## Background
 
-You will submit your code and written assignments on [Gradescope](https://gradescope.com) this semester. The entry code for the Spring 2020 CS70 Gradescope course is **TODO**.
+You will submit your code and written assignments on [Gradescope](https://gradescope.com) this semester. The entry code for the Spring 2020 CS70 Gradescope course is **ME2W2D**.
 
 
 ## To complete this part of the assignment
