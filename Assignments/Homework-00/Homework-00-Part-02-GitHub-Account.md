@@ -1,6 +1,6 @@
 ## Background
 
-All of your assignments this semester will be distributed and collected through GitHub. Your contributions to the class (work on assignments, peer review of other teams' assignments, etc.) will all be tied to your GitHub account. 
+All of your assignments this semester will be distributed and collected through GitHub. Your contributions to the class will all be tied to your GitHub account. 
 
 If you don't already have one, you should sign up for a [GitHub account](https://github.com/join) now. 
 
@@ -8,7 +8,7 @@ If you don't already have one, you should sign up for a [GitHub account](https:/
 
 ## To complete this part of the assignment
 
-- **Sign Up for GitHub** and enter your username in the appropriate question on Gradescope. 
+- **Sign Up for GitHub** and enter your username in the appropriate question on Gradescope for the assignment "Homework 00: Written Questions". 
 
 ## Helpful Hints
 

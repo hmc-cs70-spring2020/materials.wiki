@@ -1,6 +1,6 @@
 ## Background
 
-You will submit your code and written assignments on [Gradescope](https://gradescope.com) this semester. Make sure that you can access the CS70 course there. 
+You will submit your code and written assignments on [Gradescope](https://gradescope.com) this semester. You should have received an email to join the Gradescope course for CS70 this semester. Make sure that you can access the CS70 course there.
 
 ## To complete this part of the assignment
 
@@ -8,7 +8,8 @@ You will submit your code and written assignments on [Gradescope](https://grades
  
 ## Helpful Hints
 
-* At the beginning of the semester, you will need to access Gradescope through the link on the [CS70 Sakai site](https://cs.hmc.edu/cs70/sakai). For help with this, see [[Setting Up Your Gradescope Account|Setting-up-your-Gradescope-account]]
+* The course instructors have already sent an invitation to the Gradescope course for this semester using your official email address as it appears on the Portal. For more troubleshooting, see [[Setting Up Your Gradescope Account|Setting-up-your-Gradescope-account]].
+
 
 ## Next Step
 
