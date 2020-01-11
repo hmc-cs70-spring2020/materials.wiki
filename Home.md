@@ -10,17 +10,17 @@ Welcome to the CS70 Wiki! Content is sorted by topic into pages, which you can n
 
 # Homework Assignments
 
-* [Homework 00](Homework-00/Homework-00-Writeup)
-* [Homework 01](Homework-01/Homework-01-Writeup)
-* [Homework 02](Homework-02/Homework-02-Writeup)
-* [Homework 03](Homework-03/Homework-03-Writeup)
-* [Homework 04](Homework-04/Homework-04-Writeup)
-* [Homework 05](Homework-05/Homework-05-Writeup)
-* [Homework 06](Homework-06/Homework-06-Writeup)
-* [Homework 07](Homework-07/Homework-07-Writeup)
-* [Homework 08](Homework-08/Homework-08-Writeup)
-* [Homework 09](Homework-09/Homework-09-Writeup)
-* [Homework 10](Homework-10/Homework-10-Writeup)
+* [Homework 00](Homework-00-Writeup)
+* [Homework 01](Homework-01-Writeup)
+* [Homework 02](Homework-02-Writeup)
+* [Homework 03](Homework-03-Writeup)
+* [Homework 04](Homework-04-Writeup)
+* [Homework 05](Homework-05-Writeup)
+* [Homework 06](Homework-06-Writeup)
+* [Homework 07](Homework-07-Writeup)
+* [Homework 08](Homework-08-Writeup)
+* [Homework 09](Homework-09-Writeup)
+* [Homework 10](Homework-10-Writeup)
 
 
 # How-To Guides
