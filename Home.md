@@ -26,46 +26,46 @@ Welcome to the CS70 Wiki! Content is sorted by topic into pages, which you can n
 # How-To Guides
 
 ## Compiling, running, debugging
-* [Compiling](HowTos/CompilingHowTo)
-* [MakeFiles](HowTos/Makefiles)
-* [Valgrind](HowTos/ValgrindHowTo)
+* [Compiling](CompilingHowTo)
+* [MakeFiles](Makefiles)
+* [Valgrind](ValgrindHowTo)
 
 ## Programming 
-* [Reading Input](HowTos/ReadingInputHowTo)
-* [Random Numbers](HowTos/Random-Numbers-in-CS-70)
-* [Command Line Arguments](HowTos/CommandLineArgumentHowTo)
+* [Reading Input](ReadingInputHowTo)
+* [Random Numbers](Random-Numbers-in-CS-70)
+* [Command Line Arguments](CommandLineArgumentHowTo)
 
 ## Gradescope
-* [Setting up Gradescope Account](HowTos/Setting-up-your-Gradescope-account)
-* [Submitting on Gradescope](HowTos/Submit-Github-Assignments-on-Gradescope)
+* [Setting up Gradescope Account](Setting-up-your-Gradescope-account)
+* [Submitting on Gradescope](Submit-Github-Assignments-on-Gradescope)
 
 
 ## Git and GitHub
-* [Git Glossary Part 1](HowTos/Git-Glossary---Part-1)
-* [Git Glossary Part 2](HowTos/Git-Glossary---Part-2)
-* [Git Help](HowTos/Git*-Help-Wiki)
-* [GitHub FAQ](HowTos/GitHub-FAQ)
-* [GitHub Intro](HowTos/GitHubIntro)
-* [GitHub Tips](HowTos/GitHub-Tips)
-* [Setting Up Repository](HowTos/Setting-Up-Your-Repository)
-* [Using Git with Visual Studio Code](HowTos/Using-Git-with-VSCode)
+* [Git Glossary Part 1](Git-Glossary---Part-1)
+* [Git Glossary Part 2](Git-Glossary---Part-2)
+* [Git Help](Git*-Help-Wiki)
+* [GitHub FAQ](GitHub-FAQ)
+* [GitHub Intro](GitHubIntro)
+* [GitHub Tips](GitHub-Tips)
+* [Setting Up Repository](Setting-Up-Your-Repository)
+* [Using Git with Visual Studio Code](Using-Git-with-VSCode)
 
 ## Docker 
-* [Docker Tutorial](HowTos/DockerTutorial)
+* [Docker Tutorial](DockerTutorial)
 
 ## Grading
-* [Grading Guidelines](HowTos/Grading-Guidelines)
-* [Grading Rubric](HowTos/Grading-Rubric)
-* [CS70 Idioms](HowTos/CS70-Idioms)
+* [Grading Guidelines](Grading-Guidelines)
+* [Grading Rubric](Grading-Rubric)
+* [CS70 Idioms](CS70-Idioms)
 
 
 ## Complexity and Data Structures
-* [Summation Change of Variables](HowTos/SummationChangeOfVariables)
-* [Binary Search Trees](HowTos/BST-Bonus-Material)
+* [Summation Change of Variables](SummationChangeOfVariables)
+* [Binary Search Trees](BST-Bonus-Material)
 
 
 
 
 
-<!-- * [Doxygen](HowTos/Doxygen-HowTo)
+<!-- * [Doxygen](Doxygen-HowTo)
  -->
