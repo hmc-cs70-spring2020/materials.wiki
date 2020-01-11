@@ -4,7 +4,7 @@ Starting with Homework 1, all the coding you do in CS 70 will be with your partn
 
 ## Turn In
 
-- **Choose a partner.** Indicate in the appropriate question on Gradescope who you will be working with for the first set of assignments. 
+- **Choose a partner.** Indicate in the appropriate question on Gradescope (assignmemt "Homework 00: Written Questions") who you will be working with for the first set of assignments. 
 
 ## Hints and Tips
 

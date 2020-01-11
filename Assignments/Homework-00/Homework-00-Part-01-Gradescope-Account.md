@@ -1,14 +1,20 @@
 ## Background
 
-You will submit your code and written assignments on [Gradescope](https://gradescope.com) this semester. Make sure that you can access the CS70 course there. 
+You will submit your code and written assignments on [Gradescope](https://gradescope.com) this semester. The entry code for the Spring 2020 CS70 Gradescope course is **ME2W2D**.
+
 
 ## To complete this part of the assignment
 
-- **Make Sure You Can Access Gradescope**, and that you see the CS70 course there. 
+- **Make Sure You Can Access Gradescope**
+  * If you already have a Gradescope account, log in and enroll in CS70 by clicking "Enroll in Course" at the bottom of the page; use the entry code from above. 
+  * If you don't have a Gradescope account, you can [sign up here](https://www.gradescope.com/#sign-up-form) as a student and use the entry code.
+
+Be sure that you see the Spring 2020 CS70 course in your Gradescope account!
  
 ## Helpful Hints
 
-* At the beginning of the semester, you will need to access Gradescope through the link on the [CS70 Sakai site](https://cs.hmc.edu/cs70/sakai). For help with this, see [[Setting Up Your Gradescope Account|Setting-up-your-Gradescope-account]]
+* For more troubleshooting and information, see [[Setting Up Your Gradescope Account|Setting-up-your-Gradescope-account]].
+
 
 ## Next Step
 

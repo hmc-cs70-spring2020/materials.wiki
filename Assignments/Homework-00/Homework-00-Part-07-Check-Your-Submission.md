@@ -5,7 +5,7 @@ Now you're ready to submit your first CS 70 assignment!
 # To finish this part
 
 - **Check your repository status.** Look at your Homework-00 directory in VS Code, and make sure you don't have an uncommitted changes. 
-- **Turn in on Gradescope** Submit answers to the written questions, and submit your code to the Homework 00: GitHub Submission assignment. 
+- **Turn in on Gradescope** Submit answers to the written questions, and submit your code to the "Homework 00: Coding Part" assignment. 
 
 
 # Helpful Hints
