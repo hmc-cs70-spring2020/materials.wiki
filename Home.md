@@ -2,7 +2,7 @@ Welcome to the CS70 Wiki! Content is sorted by topic into pages, which you can n
 
 # Policies 
 * [[Syllabus|Syllabus]]
-* [Course Learning Goals](Policies/CourseLearningGoals)
+* [Course Learning Goals](CourseLearningGoals)
 * [Exam Policies](Policies/ExamPolicies)
 * [Getting Help](Policies/GettingHelp)
 * [Pair Programming](Policies/PairProgrammingPolicy)
