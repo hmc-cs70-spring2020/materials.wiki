@@ -1,7 +1,7 @@
 Welcome to the CS70 Wiki! Content is sorted by topic into pages, which you can navigate using the right sidebar. 
 
 # Policies 
-* [[Syllabus|Policies/Syllabus]]
+* [[Syllabus|Syllabus]]
 * [Course Learning Goals](Policies/CourseLearningGoals)
 * [Exam Policies](Policies/ExamPolicies)
 * [Getting Help](Policies/GettingHelp)
