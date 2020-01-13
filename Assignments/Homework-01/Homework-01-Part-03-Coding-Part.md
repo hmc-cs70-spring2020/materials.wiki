@@ -77,6 +77,7 @@ Right now, the `spongebobMocking()` function capitalizes all of the letters in a
 * The other characters should be lower-cased with `tolower()`. 
 * The first character should always be lower-case. 
 * Don't worry about non-alphabetic characters -- calls to `toupper` and `tolower` just won't change them at all. 
+* Example: the string `hello world!` would end up as `hElLo wOrLd!`
 
 ## To complete this part of the assignment
 
