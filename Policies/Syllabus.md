@@ -1,10 +1,11 @@
-# CS 70: Data Structures & Program Development, Spring 2019
+# CS 70: Data Structures & Program Development, Spring 2020
 
 
 ## Professors
 
 * Lucas Bang, bang@cs.hmc.edu, Olin 1271
-* Julie Medero, julie@cs.hmc.edu, Olin 1269
+* Erin Talvitie, erin@cs.hmc.edu, Olin 1279
+* Beth Trushkowsky, beth@cs.hmc.edu, Olin 1267
 
 
 ## Prerequisites
@@ -129,9 +130,11 @@ Assignments will usually be available on Thursdays and be due on the following W
 
 ### Exams
 
-* Exam 1 will be a take-home exam available on Friday, September 27 by 5pm and due back on Tuesday, October 1 by 8am.
-* Exam 2 will be a take-home exam available on Friday, November 1 by 5pm and due back on Tuesday, November 5 by 8am.
-* Exam 3 will be a take-home exam available on Friday, December 13 by 5pm and due back on Friday, December 20 by 5pm. 
+* Exam 1 will be a take-home exam available on Friday, February 14 by 5pm and due back on Tuesday, February 18 by 8am.
+* Exam 2 will be a take-home exam available on Thursday, March 26 by 5pm and due back on Tuesday, March 31 by 8am.
+* Exam 3 will be a take-home exam available on Friday, May 1 by 5pm. It is due back:
+  * For graduating students: Friday May 8th by **4pm**
+  * For everyone else: Thursday May 15 by **10pm**. 
 
 The exams test more than recall of raw facts; they test your ability to apply what you know. 
 They are “closed book” except for one double-sided sheet of **handwritten** notes.
