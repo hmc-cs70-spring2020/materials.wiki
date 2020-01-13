@@ -13,6 +13,8 @@ The starter code, which you'll find in the file `meme.cpp`, contains a program t
 
 Verify that the provided code works as advertised:
 
+- Open the VS Code terminal in the `memes` directory. You can do this by right-clicking the `memes` directory in the file explorer and clicking `Open in Terminal`. Or, if you already have a terminal window open to `Homework-01`, you can type `cd memes` to navigate to the `memes` directory.
+
 - Compile the starter code (remember, you must **always compile, link, and run your code inside of Docker!**):
 
     ```text
