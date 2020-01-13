@@ -29,8 +29,8 @@ If you find something particularly useful, we recommend bookmarking it for futur
 Your submission will be graded as follows:
 * 8 points: Team Contract
 * 48 points: Written Questions
-* 48 points: Coding (completeness, correctness, clarity/style)
-* 2 points: Correctly denoting team members in Gradescope submission
+* 45 points: Coding (completeness, correctness, clarity/style)
+* 5 points: Correctly denoting all team members in Gradescope submission
 
 
 ## Resources
