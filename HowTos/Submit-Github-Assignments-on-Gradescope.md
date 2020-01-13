@@ -5,6 +5,7 @@ To submit your assignment, complete the following steps:
 ![Submit assignments on GitHub to Gradescope](https://github.com/hmc-cs70-spring2020/materials/blob/master/capture.jpg)
 1. The first time you submit, you will need to authorize Gradescope to access your git repository.  Select the appropriate repository and branch and run for the autograding.
 1. If this is a pair-programming submission, you will need to associate all team members with the submission. After you upload your files, click "Add Group Member" to bring up a dialog box where you can add people to the submission.
+
 ![Add group member](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/gradescope_group.png)
 1. You can submit multiple times before the deadline. Your last submission will determine your grade. 
 1. Once assignments are completely graded, you will be able to see your grade and assignment feedback on Gradescope.
