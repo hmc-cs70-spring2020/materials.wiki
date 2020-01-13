@@ -2,7 +2,7 @@
 
 Once you have checked out the assignment from GitHub Classroom, it will show up as a repository on [Github](https://github.com/hmc-cs70-spring2020). 
 
-Before you move on, you should read the [GitHub Intro page](https://cs.hmc.edu/cs70/wiki/GitHubIntro) on the wiki, which gives detailed steps on how to complete the tasks in this Issue. 
+Before you move on, you should read [Using Git with VSCode](https://cs.hmc.edu/cs70/wiki/Using-Git-with-VSCode) on the wiki, which gives detailed steps on how to complete the tasks in this Issue. 
 
 
 ## To complete this part of the assignment
@@ -14,7 +14,7 @@ You should do the following in a terminal in VS Code that is *not* running Docke
 - **Clone your repository** to create a local copy of your Homework-00 directory. 
 - **Open the directory** in VS Code by using File->Open, finding your Homework-00 directory, then choosing Open without selecting any files. 
 - **Edit a File** Open the file `written-answers.md` and add the text "I followed instructions on Part 5!". 
-- **Commit and push** Using the VS Code interface, *add* the file `written-answers.md`, *commit* with the message "I followed instructions on Part 5!" and *push* your change to GitHub. 
+- **Commit and push** Using the VS Code interface, *stage* the file `written-answers.md`, *commit* with the message "I followed instructions on Part 5!" and *push* your change to GitHub. 
 
 
 ## Helpful Hints
