@@ -2,7 +2,7 @@
 
 Once you have checked out the assignment from GitHub Classroom, it will show up as a repository on [Github](https://github.com/hmc-cs70-spring2020). 
 
-Before you move on, you should read [Using-Git-with-VSCode] on the wiki, which gives detailed steps on how to complete the tasks in this Issue. 
+Before you move on, you should read [[Using-Git-with-VSCode]] on the wiki, which gives detailed steps on how to complete the tasks in this Issue. 
 
 
 ## To complete this part of the assignment
