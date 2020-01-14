@@ -88,6 +88,7 @@ Right now, the `spongebobMocking()` function capitalizes all of the letters in a
 - **Find a JPEG image** to use as the base for your meme, and add it to your repository. 
 - **Adjust the text properties** in `makeMeme` to your liking. 
 - **Create a meme**, and add the output file to your repository. 
+- **Give the file the correct name**. Your code must generate a file named exactly **out.jpg**.
 - **Comment your code**. Add any necessary comments so that your code is easily readable. Make sure to change any provided comments if they are missing information or if they have become outdated. To help you yourself keep track of what's going on, we recommend adding/changing comments while you write the code. This step is just asking you to go through and see if there's anything you missed along the way.
 - **No compiler warnings**. Make sure that the compiler does not generate any warning messages when you compile your code; fix the code to eliminate any such warnings.
 - **Check your style**. Run `cpplint meme.cpp` (to check that the layout of your code conforms to CS 70 standards), and fix any problems that are reported.
