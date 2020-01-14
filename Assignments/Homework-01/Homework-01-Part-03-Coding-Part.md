@@ -11,6 +11,8 @@ The starter code, which you'll find in the file `meme.cpp`, contains a program t
 * Add the text "CS70: Cows all the way down" to the image. 
 * Save the edited image as "out.jpg"
 
+**Note:** if the name of your output file is not exactly **'out.jpg'**, the autograder will complain. Even files named 'out.jpeg', 'out.JPG', 'out.JPEG', 'oUt.JpEg', or any other variation will not be accepted. 
+
 Verify that the provided code works as advertised:
 
 - Open the VS Code terminal in the `memes` directory. You can do this by right-clicking the `memes` directory in the file explorer and clicking `Open in Terminal`. Or, if you already have a terminal window open to `Homework-01`, you can type `cd memes` to navigate to the `memes` directory.
