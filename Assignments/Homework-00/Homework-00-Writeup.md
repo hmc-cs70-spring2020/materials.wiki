@@ -1,6 +1,6 @@
 ## Quick Start
 
-* Due date: January 24, 2020 at 11:59pm
+* Due date: January 24, 2020 at 5pm
 * Typically this section of the homework writeup will contain a link to the starter code. For this assignment you'll need more setup before you're ready for that. Details below.
 
 ## Overview
