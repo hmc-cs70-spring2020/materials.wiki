@@ -53,6 +53,9 @@ Welcome to the CS70 Wiki! Content is sorted by topic into pages, which you can n
 ## Docker 
 * [Docker Tutorial](DockerTutorial)
 
+## Readings
+* [Accessing the C++ Primer ebook](Primer-Ebook)
+
 ## Grading
 * [Grading Guidelines](Grading-Guidelines)
 * [Grading Rubric](Grading-Rubric)
