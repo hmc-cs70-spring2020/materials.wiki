@@ -1,7 +1,7 @@
 # Homework 1: Memes!
 
 ## Quick Start
-* Due date: January 31, 2019 at 11:59pm
+* Due date: January 29, 2019 at 11:59pm
 * Get the [starter code](https://classroom.github.com/g/QB-y-yFP) from Github Classroom
 
 ## Overview
