@@ -7,33 +7,33 @@ Throughout the semester, we will continue to update this page with more idioms a
 # Contents
 
 General
-1. [Prefer pre-increment over post-increment](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#1-prefer-pre-increment-over-post-increment)
-2. [Prefer for loops over while loops](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#2-prefer-for-loops-over-while-loops)
-3. [Avoid magic numbers](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#3-avoid-magic-numbers)
-4. [Prefer `size_t` to `int` for non-negative integers](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#4-prefer-size_t-to-int-for-non-negative-integers)
+1. [Prefer pre-increment over post-increment](CS70-Idioms#1-prefer-pre-increment-over-post-increment)
+2. [Prefer for loops over while loops](CS70-Idioms#2-prefer-for-loops-over-while-loops)
+3. [Avoid magic numbers](CS70-Idioms#3-avoid-magic-numbers)
+4. [Prefer `size_t` to `int` for non-negative integers](CS70-Idioms#4-prefer-size_t-to-int-for-non-negative-integers)
 
 Conciseness 
-1. [Avoid excessive unnecessary variables](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#1-avoid-excessive-unnecessary-variables)
-2. [Avoid unnecessary conditionals](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#2-avoid-unnecessary-conditionals)
-3. [Avoid duplicate code between cases](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#3-avoid-duplicate-code-between-cases)
-4. [Avoid dead code](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#4-avoid-dead-code)
-5. [Avoid unused variables](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#5-avoid-unused-variables)
+1. [Avoid excessive unnecessary variables](CS70-Idioms#1-avoid-excessive-unnecessary-variables)
+2. [Avoid unnecessary conditionals](CS70-Idioms#2-avoid-unnecessary-conditionals)
+3. [Avoid duplicate code between cases](CS70-Idioms#3-avoid-duplicate-code-between-cases)
+4. [Avoid dead code](CS70-Idioms#4-avoid-dead-code)
+5. [Avoid unused variables](CS70-Idioms#5-avoid-unused-variables)
 
 Pointers
-1. [Prefer `[]` notation](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#1-prefer--notation)
-2. [Prefer `->` notation](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#2-prefer---notation) 
+1. [Prefer `[]` notation](CS70-Idioms#1-prefer--notation)
+2. [Prefer `->` notation](CS70-Idioms#2-prefer---notation) 
 
 Classes
-1. [Prefer member initialization list](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#1-prefer-member-initialization-list)
-2. [Avoid unecessary `this` keywords](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#2-avoid-unnecessary-this-keywords) 
-3. [Label methods `const` when applicable](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#3-label-methods-const-when-applicable)
-4. [Implement `!=` with `==`](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#4-implement--with-)
-5. [Prefer synthesized methods when applicable](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#5-prefer-synthesized-methods-when-applicable)
-6. [Avoid explicitly calling operators and destructors](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#6-avoid-explicitly-calling-operators-and-destructors)
+1. [Prefer member initialization list](CS70-Idioms#1-prefer-member-initialization-list)
+2. [Avoid unnecessary `this` keywords](CS70-Idioms#2-avoid-unnecessary-this-keywords) 
+3. [Label methods `const` when applicable](CS70-Idioms#3-label-methods-const-when-applicable)
+4. [Implement `!=` with `==`](CS70-Idioms#4-implement--with-)
+5. [Prefer synthesized methods when applicable](CS70-Idioms#5-prefer-synthesized-methods-when-applicable)
+6. [Avoid explicitly calling operators and destructors](CS70-Idioms#6-avoid-explicitly-calling-operators-and-destructors)
 
 Iterators
-1. [Use standard template aliases](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#1-use-standard-template-aliases)
-2. [Implement `operator->` with `operator*`](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms#2-implement-operator--with-operator)
+1. [Use standard template aliases](CS70-Idioms#1-use-standard-template-aliases)
+2. [Implement `operator->` with `operator*`](CS70-Idioms#2-implement-operator--with-operator)
 
 
 
