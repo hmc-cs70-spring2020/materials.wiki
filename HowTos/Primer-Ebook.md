@@ -3,7 +3,12 @@
 One of the reference texts for this course is the *C++ Primer, 5th edition* 
 by Stanley B. Lippman et al. You will see suggested sections to review mentioned in many of the homework assignments. 
 
-This text is available as an ebook from the Claremont Colleges Library. You can access it using these steps:
+This text is available as an ebook from the Claremont Colleges Library. You can access it with this link:
+[https://learning.oreilly.com/library/view/c-primer-fifth/9780133053043/](https://learning.oreilly.com/library/view/c-primer-fifth/9780133053043/)
+
+After a moment, you should be redirected to a page to enter your Claremont Colleges credentials. Then you'll be redirected back to the ebook (if you've logged in recently, you might just be taken directly to the ebook).
+
+If that doesn't work, you can also use these steps:
 
 1. Go to [https://libguides.libraries.claremont.edu/662](https://libguides.libraries.claremont.edu/662) and enter your Claremont Colleges credentials.
 
