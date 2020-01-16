@@ -28,7 +28,7 @@ Next, open the C++ code file, say `palindrome.cpp`, in VS Code editor.
 ```
 > docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:spring2020 /bin/zsh
 ```
-It will take some time the first time you run this command as the Docker image is being downloaded to your machine. If the above command runs successfully, you will enter the Docker image environment:
+It will take some time for this command to run as the Docker image is being downloaded to the machine. If the above command runs successfully, you will enter the Docker image environment:
 
 ![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/VSCode2.png)
 
