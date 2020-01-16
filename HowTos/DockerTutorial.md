@@ -24,9 +24,11 @@ Next, open the C++ code file, say `palindrome.cpp`, in VS Code editor.
 
 ![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/VSCode1.png)
 
-1. Run the Docker in the command line window.
+1. Run the Docker app if it's not already running (you don't need to sign in).
+
+2. Run Docker in the VS Code command line window:
 ```
-> docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:spring2020 /bin/zsh
+docker run -v "$(pwd):/home/student/cs70/" --rm -it harveymudd/cs70-student:spring2020 /bin/zsh
 ```
 It will take some time for this command to run as the Docker image is being downloaded to the machine. If the above command runs successfully, you will enter the Docker image environment:
 
@@ -36,7 +38,7 @@ Notice your command prompt has changed to `cs70 DOCKER`. Everything you enter at
 
 ![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/DockerLaunch.png)
 
-2. Compile and run code inside of docker
+3. Compile and run code inside of docker
 
 ```
 cs70 DOCKER > clang++ palindrome.cpp -o palindrome
@@ -45,11 +47,11 @@ cs70 DOCKER > ./palindrome
 
 For more information on compiling the C++ code, please [[see here|CompilingHowTo]].
 
-3. Edit the palindrome code in VS Code, compile and run again in Docker.
+4. Edit the palindrome code in VS Code, compile and run again in Docker.
 
 Once you have finished working on the code, exit the docker environment.
  
-4. Exit docker
+5. Exit docker
 ```
 cs70 DOCKER > exit
 ```
