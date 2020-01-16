@@ -1,7 +1,7 @@
 ## Quick Start
 
 * Due date: September 25, 2019 at 11:59pm
-* Get the [starter code](https://classroom.github.com/g/QAacrpPy) from Github Classroom
+* Get the [starter code](https://classroom.github.com/g/B0jj936s) from Github Classroom
 
 
 ## Overview

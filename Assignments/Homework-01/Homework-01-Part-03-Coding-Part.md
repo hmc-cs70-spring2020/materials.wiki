@@ -11,7 +11,11 @@ The starter code, which you'll find in the file `meme.cpp`, contains a program t
 * Add the text "CS70: Cows all the way down" to the image. 
 * Save the edited image as "out.jpg"
 
+**Note:** if the name of your output file is not exactly **'out.jpg'**, the autograder will complain. Even files named 'out.jpeg', 'out.JPG', 'out.JPEG', 'oUt.JpEg', or any other variation will not be accepted. 
+
 Verify that the provided code works as advertised:
+
+- Open the VS Code terminal in the `memes` directory. You can do this by right-clicking the `memes` directory in the file explorer and clicking `Open in Terminal`. Or, if you already have a terminal window open to `Homework-01`, you can type `cd memes` to navigate to the `memes` directory.
 
 - Compile the starter code (remember, you must **always compile, link, and run your code inside of Docker!**):
 
@@ -75,6 +79,7 @@ Right now, the `spongebobMocking()` function capitalizes all of the letters in a
 * The other characters should be lower-cased with `tolower()`. 
 * The first character should always be lower-case. 
 * Don't worry about non-alphabetic characters -- calls to `toupper` and `tolower` just won't change them at all. 
+* Example: the string `hello world!` would end up as `hElLo wOrLd!`
 
 ## To complete this part of the assignment
 
@@ -83,6 +88,7 @@ Right now, the `spongebobMocking()` function capitalizes all of the letters in a
 - **Find a JPEG image** to use as the base for your meme, and add it to your repository. 
 - **Adjust the text properties** in `makeMeme` to your liking. 
 - **Create a meme**, and add the output file to your repository. 
+- **Give the file the correct name**. Your code must generate a file named exactly **out.jpg**.
 - **Comment your code**. Add any necessary comments so that your code is easily readable. Make sure to change any provided comments if they are missing information or if they have become outdated. To help you yourself keep track of what's going on, we recommend adding/changing comments while you write the code. This step is just asking you to go through and see if there's anything you missed along the way.
 - **No compiler warnings**. Make sure that the compiler does not generate any warning messages when you compile your code; fix the code to eliminate any such warnings.
 - **Check your style**. Run `cpplint meme.cpp` (to check that the layout of your code conforms to CS 70 standards), and fix any problems that are reported.

@@ -17,20 +17,19 @@ Work with excellent elegance has the following properties:
 <a name="style"/>
 Work with excellent style has the following properties: 
 
-* *Layout and indentation*: Consistent with a well-known style; whitespace aids readability.
+* *Layout and indentation*: Consistent with [Google's C++ style guide](http://google.github.io/styleguide/cppguide.html); whitespace aids readability.
 * No code files have lines longer than 80 characters.
 * Indentation is added using space characters, and not tab characters.
 
-    Note: In order to check that all code lines have at most 80 characters, use the `linecheck` program on any CS machine:
+    Note: In order to check that all code lines have at most 80 characters, as well as a few whitespace considerations, use the `cpplint` program within Docker.
 
     Example: 
 
     ```  
-    $ cd palindromes/  
-    $ linecheck *.cpp *.hpp
+    cs70 DOCKER > cpplint *.cpp *.hpp
     ```
     
-    Note that markdown (`.md`) files and `Makefile`s need not pass `linecheck`.
+    If your directory doesn't have any `hpp` files, you can omit `*.hpp`. Also, note that markdown (`.md`) files and `Makefile`s do not need to be checked with `cpplint`.
 
 * *Variable names*: Descriptive and adhere to CS 70 style.
 * *Code*: Uses idioms where appropriate.

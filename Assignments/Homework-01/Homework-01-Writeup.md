@@ -1,7 +1,7 @@
 # Homework 1: Memes!
 
 ## Quick Start
-* Due date: September 11, 2019 at 11:59pm
+* Due date: January 29, 2019 at 11:59pm
 * Get the [starter code](https://classroom.github.com/g/QB-y-yFP) from Github Classroom
 
 ## Overview
@@ -19,20 +19,22 @@ In this assignment, you will practice...
 
 ## Reading
 Before you begin, you should look at the following readings:
-* [Chapter 1 (through Section 1.4) of the *C++ Primer, 5th Edition*](https://github.com/hmc-cs70-fall2019/Materials/blob/master/Readings/lippmanch1excerpt.pdf).
+* Chapter 1 (through Section 1.4) of the *C++ Primer, 5th Edition*. You can view the C++ Primer ebook online, see [[directions here|Primer-Ebook]].
+<!--[Chapter 1 (through Section 1.4) of the *C++ Primer, 5th Edition*](https://github.com/hmc-cs70-fall2019/Materials/blob/master/Readings/lippmanch1excerpt.pdf). -->
 
 If you want, you may consult other on-line resources relating to C++ or programming tools (e.g., information on the C++ `std::string` class.) 
 If you find something particularly useful, we recommend bookmarking it for future reference, and possibly even posting a link on Piazza.
 
 ## Grading
 Your submission will be graded as follows:
-* 10 points: Team Contract
-* 50 points: Written Questions
-* 40 points: Coding (completeness, correctness, clarity/style)
+* 8 points: Team Contract
+* 48 points: Written Questions
+* 45 points: Coding (completeness, correctness, clarity/style)
+* 5 points: Correctly denoting all team members in Gradescope submission
 
 
 ## Resources
-* See the *[GitHub How To](https://cs.hmc.edu/cs70/wiki/Setting-Up-Your-Repository)  page* for details on how to set up this assignment.
+* You may want to refer back to the [[VS Code and Git How To page|Using-Git-with-VSCode]] for details on how to set up this assignment.
 * Help each other out! If you have resources or tips for other teams, add them to the appropriate Piazza tab for this assignment.
 
 ## Helpful Hints

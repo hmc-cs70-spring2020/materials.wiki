@@ -10,7 +10,8 @@ Each of your assignments will be distributed as a *repository*, which is a colle
 
 ## Cloning
 
-To make changes to the files in a repository, you need to make a copy of the files on the computer that you're working on. That step is called *cloning* the repository. You will need to create a *clone* of your repository on every computer that you want to use to work on the assignment. 
+To make changes to the files in a repository, you need to make a copy of the files on the computer that you're working on. That step is called *cloning* the repository. <!--You will need to clone your repository for every homework, but you should do this only once on each computer that you use: the first time you are working on a homework assignment.-->
+You will need to create a *clone* of your repository each time you use the Guest account in the CS department computer labs, since those computers delete local files after you log off. If you are using your own computer, you would clone the assignment repository once.
 
 First, create a New File in VSCode, then open the Terminal on VSCode, as shown below:
 
@@ -29,8 +30,6 @@ git clone https://path.to.repo.git
 (but with the url you copied instead of https://path.to.repo.git!)
 
 ![](https://github.com/hmc-cs70-spring2020/materials/blob/master/images/clone.png)
-
-You will need to clone your repository for every homework, but you should do this only once on each computer that you use: the first time you are working on a homework assignment.
 
 The clone will create a folder in your current directory. Open the folder in VS Code by using File->Open, finding the name of the directory, then choosing Open without selecting any files. 
 
