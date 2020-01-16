@@ -117,7 +117,7 @@ For that reason, ask your questions early.
 This course requires you to use four different accounts, each requiring a separate username and password. (Sorry, but it seems unavoidable.) These include:
 
 * Your Piazza account lets you access course documents and participate in Q&A. We will automatically enroll you in Piazza; most of you already have accounts from previous courses, but if not, you’ll get an email about setting up a password.
-* Your GradeScope account is used to submit written responses to questions and to track homework grades. Your roster information will be shared with Gradescope from Sakai.
+* Your GradeScope account is used to submit written responses to questions and to track homework grades. Your roster information will be shared with Gradescope.
 * Your Github account provides starter code for the homework assignment, and lets you submit your work for grading. If you don't already have a GiHub account, you will create one as part of the first homework assignment. 
 
 ## Coursework & Grading
@@ -129,9 +129,11 @@ Assignments will usually be available on Thursdays and be due on the following W
 
 ### Exams
 
-* Exam 1 will be a take-home exam available on Friday, September 27 by 5pm and due back on Tuesday, October 1 by 8am.
-* Exam 2 will be a take-home exam available on Friday, November 1 by 5pm and due back on Tuesday, November 5 by 8am.
-* Exam 3 will be a take-home exam available on Friday, December 13 by 5pm and due back on Friday, December 20 by 5pm. 
+* Exam 1 will be a take-home exam available on Friday, February 14 by 5pm and due back on Tuesday, February 18 by 8am.
+* Exam 2 will be a take-home exam available on Thursday, March 26 by 5pm and due back on Tuesday, March 31 by 8am.
+* Exam 3 will be a take-home exam available on Friday, May 1 by 5pm. It is due back:
+	-For graduating students: Friday May 8th by 12pm noon
+	-For everyone else: Thursday May 15 by 10pm.
 
 The exams test more than recall of raw facts; they test your ability to apply what you know. 
 They are “closed book” except for one double-sided sheet of **handwritten** notes.
