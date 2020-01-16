@@ -1,6 +1,6 @@
 # Account notification and setup
 
-You can access the CS70 Gradscope page by enrolling using the entry code, as described in [[Homework 0|Homework-00-Part-01-Gradescope-Account]].
+The course instructors sent an invitation to the Gradescope course for this semester using your official email address as it appears on the Portal, as described in [[Homework 0|Homework-00-Part-01-Gradescope-Account]].
 <!--You have been added to the CS70 Gradescope page through Sakai's roster. This means that your membership in our class is tied to Sakai's version of your email address. The biggest advantage of this is that we can sync your grades from Gradescope back to the Sakai Grade Book (so you'll always be able to see your current grade in CS70!)-->
 
 # Merging multiple Gradescope accounts
