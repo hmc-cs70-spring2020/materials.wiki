@@ -175,19 +175,17 @@ We all learn best when everyone participates, so you are expected to attend and 
 We will drop your three lowest days of participation, so if you are sick or traveling for a few days, it will not affect your grade. 
 However, if you miss a class for any reason then it is your responsibility to find out what you missed, e.g., by talking with your classmates.
 
-### Late Work: Euros
+### Late Work
 
 Homework is due on the day indicated (Wednesdays, this semester) at 11:59pm. 
 At the beginning of the semester you will receive three CS 70 Euros.
 
-Each "Euro" provides one 24-hour extension on any one homework assignment, i.e., a "late day." 
-A Euro applies to all the problems on a particular week's assignment. You may only use one Euro per assignment.
+This semester you will work with three different partners: partner 1 for Homeworks 01-03, partner 2 for Homeworks 04-07, and partner 3 for Homeworks 08-10. For each partnership, you together have one late pass that provides one 24-hour extension on one homework assignment, i.e., a "late day." If you don't use it during those three or four assignments that you are paired up, it goes away. You get a new "late pass" for that partnership.
 
-You do not need to tell us that you're using a "Euro" extension: the submission system will notice that fact based on your submission time and will "bill" your virtual account a Euro. 
-Homework that is more than 24 hours late that or submitted after the deadline when no CS 70 Euros remain results in undefined behavior.
+You do not need to tell us that you're using a "late pass": the submission system will notice that fact based on your submission time and will "bill" your virtual late pass account. 
+Homework that is more than 24 hours late or submitted after the deadline when no CS 70 late passed remain results in undefined behavior.
 
-If you know of an upcoming commitment (such as an exam in another course, or a family event you must attend) that could affect your ability to get an assignment done by its deadline, you may ask for an assignment early. 
-(But notify us at least 24 hours before you need it.)
+If you know of an upcoming commitment (such as an exam in another course, or a family event you must attend) that could affect your ability to get an assignment done by its deadline, you may ask for an assignment early. We may not always be able to make this happen, but we will try our best. Please notify us at least 24 hours before you need it.
 
 Similarly, if, after starting an assignment, you think it is impossible to accomplish the necessary work in the available time, consult us as soon as possible, before the due date. 
 It may be that there is some help we can offer you that would allow you to finish more quickly, or it may be that everyone in the class is having the same problem. 
