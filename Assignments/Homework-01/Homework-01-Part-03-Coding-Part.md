@@ -90,7 +90,7 @@ Modify these to make your own meme with whatever text style you want. Name your 
 - **Find a JPEG image** to use as the base for your meme, name it `in.jpg`, and add it to your repository. 
 - **Adjust the text properties** in `makeMeme` to your liking. 
 - **Create a meme**, and add the output file, named `out.jpg`, to your repository. 
-- **Give the file the correct names**. The two images you add to your repository must be named exactly `in.jpg` and `out.jpg`.
+- **Give the files the correct names**. The two images you add to your repository must be named exactly `in.jpg` and `out.jpg`.
 - **Comment your code**. Add any necessary comments so that your code is easily readable. Make sure to change any provided comments if they are missing information or if they have become outdated. To help you yourself keep track of what's going on, we recommend adding/changing comments while you write the code. This step is just asking you to go through and see if there's anything you missed along the way.
 - **No compiler warnings**. Make sure that the compiler does not generate any warning messages when you compile your code; fix the code to eliminate any such warnings.
 - **Check your style**. Run `cpplint meme.cpp` (to check that the layout of your code conforms to CS 70 standards), and fix any problems that are reported.
