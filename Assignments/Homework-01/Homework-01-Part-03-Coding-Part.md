@@ -8,8 +8,9 @@ The starter code, which you'll find in the file `meme.cpp`, contains a program t
 
 * Ask the user for the name of an image file. 
 * Open that image using the computer vision library `opencv`
-* Add the text "CS70: Cows all the way down" to the image. 
+* Add the text "CS70: COWS ALL THE WAY DOWN" to the image. 
 * Save the edited image as `out.jpg`
+* Print out the input file name, meme text, and output file name.
 
 Verify that the provided code works as advertised:
 
@@ -41,7 +42,7 @@ You will now change the program so it can add any text to the meme and use any o
 
 **Improved Spongebob Mocking Capitalization**
 
-Right now, the `spongebobMocking()` function capitalizes all of the letters in a string, using the `toupper` function. Fix it to generate true Spongebob Mocking text by implementing the following: 
+The text you add to your meme is processed by a function called `spongebobMocking()`. Right now, the `spongebobMocking()` function capitalizes all of the letters in a string, using the `toupper` function. Fix it to generate true Spongebob Mocking text by implementing the following: 
 
 * Every other character should be capitalized with `toupper()`. 
 * The other characters should be lower-cased with `tolower()`. 
