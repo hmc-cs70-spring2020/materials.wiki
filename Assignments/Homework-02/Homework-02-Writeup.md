@@ -27,9 +27,9 @@ Before you begin, you should look at the following readings.
 
 The craft and technical practice of textile production has a long and interesting history in connection to computing. Read one of the following documents of your choosing (or both!) to gain some historical context for this assignment.
 
-* [Hilda Wove All Those Wires](https://github.com/hmc-cs70-fall2019/Materials/raw/master/Readings/hilda_core_memory.pdf)
+* [Hilda Wove All Those Wires](https://github.com/hmc-cs70-spring2020/Materials/raw/master/Readings/hilda_core_memory.pdf)
 
-* [Jacquard's Web, Chapter 5 excerpt: From Weaving to Computing](https://github.com/hmc-cs70-fall2019/Materials/raw/master/Readings/from_weaving_to_computing.pdf)
+* [Jacquard's Web, Chapter 5 excerpt: From Weaving to Computing](https://github.com/hmc-cs70-spring2020/Materials/raw/master/Readings/from_weaving_to_computing.pdf)
 
 ## Grading
 Your submission will be graded as follows:
