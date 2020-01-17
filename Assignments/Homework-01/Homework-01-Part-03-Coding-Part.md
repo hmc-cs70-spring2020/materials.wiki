@@ -9,7 +9,7 @@ The starter code, which you'll find in the file `meme.cpp`, contains a program t
 * Ask the user for the name of an image file. 
 * Open that image using the computer vision library `opencv`
 * Add the text "CS70: Cows all the way down" to the image. 
-* Save the edited image as "out.jpg"
+* Save the edited image as `out.jpg`
 
 Verify that the provided code works as advertised:
 
