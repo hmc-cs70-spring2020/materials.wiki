@@ -47,12 +47,6 @@ It is particularly true this week that we reserve the right to give extra credit
 
 ## Instructions
 
-Before you start, you need to **update your docker image**: 
-
-`docker pull harveymudd/cs70-student:fall2019`
-
-This will get you the most up-to-date version of the CS70 docker image, which will give you everything you need to complete this assignment. 
-
 1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
 1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
 1. [[Plot Your Data|Homework-02-Part-03-Plot-Your-Data]]
