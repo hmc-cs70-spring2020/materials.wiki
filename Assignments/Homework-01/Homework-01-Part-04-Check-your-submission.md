@@ -6,7 +6,9 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Check your style**. Run `cpplint` on your .cpp file, and fix any remaining problems.
 
-- **Turn in code that compiles**. Confirm that your code compiles in the docker image with no errors or warnings. (Re-run `cpplint` if you made changes.)
+- **Turn in code that compiles**. Confirm that your code compiles in the docker image with no errors or warnings. 
+
+- If you make any changes, re-do the last two steps!
 
 - **Submit all required files**. Make sure that all of the required files show in the VS Code interface as being under version control, and that there aren't any modified files in your local working copy that haven't been committed/pushed.
 
