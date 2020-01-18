@@ -14,7 +14,7 @@ Write a function `plotOurData()`. Your function should start by declaring the co
     const string OUTPUT_NAME = "our_data.dst";
 ```
 
-Then it should do the following: 
+Then it should do the following (see below for details): 
 
 * Create a statically-sized array of `float`s that is big enough to hold `NUM_DATA_POINTS` values. 
 * Read `NUM_DATA_POINTS` values from the file `input_name` into your array of floats. 
@@ -27,7 +27,7 @@ Then it should do the following:
 * Save the resulting embroidery pattern to `our_data.dst`. 
 * Convert the pattern to `our_data.svg` and confirm that it looks right. 
 
-Details for the pieces of this that are different from the previous part are below. 
+
 
 
 ### Reading values from a text file
