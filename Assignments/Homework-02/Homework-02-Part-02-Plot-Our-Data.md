@@ -5,7 +5,7 @@ In this step, you will use a `Turtle` object to plot a small data set.
 The resulting plot will be added to a rectangular patch by using your `rect` function from the previous step. 
 ### Overview
 
-Write a function `plotOurData()`. In addition to the constants you needed in the previous part, your function should start by declaring the following: 
+Write a function `plotOurData()`. Your function should start by declaring the constants from the previous part as well as the following: 
 
 ```
     const int PLOT_STITCH_SIZE = 1;
