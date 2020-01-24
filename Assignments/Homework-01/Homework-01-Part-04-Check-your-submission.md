@@ -16,7 +16,7 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Turn in your work**. Submit your code on [Gradescope](https://www.gradescope.com) by navigating to the submission page for this assignment and uploading files from your GitHub repository.
 
-- **Associate all team members with submission**. After one person uploades your files on Gradescope, click "Add Group Member" on the right-hand side to make sure all team members are associated with the submission.
+- **Associate all team members with submission**. After one person uploades your files on Gradescope, click "Add Group Member" on the right-hand side to make sure all team members are associated with the submission.  **You will lose points if both team members submit to Gradescope**.
 
 - **Check your results**. Gradescope will provide feedback on your code. If there are any errors indicated, you are encouraged to fix your code and resubmit. You may submit as many times as you like. 
 
