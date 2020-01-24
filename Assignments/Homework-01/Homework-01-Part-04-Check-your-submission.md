@@ -12,11 +12,11 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Submit all required files**. Make sure that all of the required files show in the VS Code interface as being under version control, and that there aren't any modified files in your local working copy that haven't been committed/pushed.
 
-- **Don't submit unneccessary files**. Make sure the list of files that show in the VS Code interface as being under version control looks reasonable, i.e., that no superfluous files (compiled machine code, MacOS .DS_STORE files, etc.) have been accidentally added to the repository.
+- **Don't submit unnecessary files**. Make sure the list of files that show in the VS Code interface as being under version control looks reasonable, i.e., that no superfluous files (compiled machine code, MacOS .DS_STORE files, etc.) have been accidentally added to the repository.
 
 - **Turn in your work**. Submit your code on [Gradescope](https://www.gradescope.com) by navigating to the submission page for this assignment and uploading files from your GitHub repository.
 
-- **Associate all team members with submission**. After one person uploades your files on Gradescope, click "Add Group Member" on the right-hand side to make sure all team members are associated with the submission.  **You will lose points if both team members submit to Gradescope**.
+- **Associate all team members with submission**. After one person uploads your files on Gradescope, click "Add Group Member" on the right-hand side to make sure all team members are associated with the submission.  **You will lose points if both team members submit to Gradescope**.
 
 - **Check your results**. Gradescope will provide feedback on your code. If there are any errors indicated, you are encouraged to fix your code and resubmit. You may submit as many times as you like. 
 
