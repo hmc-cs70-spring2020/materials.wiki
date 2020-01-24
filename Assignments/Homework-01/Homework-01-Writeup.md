@@ -22,7 +22,7 @@ Before you begin, you may wish to consult the following optional readings:
 * Chapter 1 (through Section 1.4) of the *C++ Primer, 5th Edition*. You can view the C++ Primer ebook online, see [[directions here|Primer-Ebook]].
 <!--[Chapter 1 (through Section 1.4) of the *C++ Primer, 5th Edition*](https://github.com/hmc-cs70-fall2019/Materials/blob/master/Readings/lippmanch1excerpt.pdf). -->
 
-Throughout the semester, www.cplusplus.com will be your best resource for C++ documentations.  For example, you may wish to consult the documentation for the `std::string` class for this homework, which you can find [here](http://www.cplusplus.com/reference/string/string/).
+Throughout the semester, www.cplusplus.com will be your best resource for C++ documentation.  For example, you may wish to consult the documentation for the `std::string` class for this homework, which you can find [here](http://www.cplusplus.com/reference/string/string/).
 
 If you want, you may consult other on-line resources relating to C++ or programming tools.  If you find something particularly useful, we recommend bookmarking it for future reference, and possibly even posting a link on Piazza.
 
