@@ -114,7 +114,7 @@ In `embroidery.cpp`, **write** a function called `rect` that takes three argumen
 In order to write your `rect` function, you will need to consult the [Turtle Class Specification](Turtle-Specification) to decide which functions are useful for this task. For instance, to tell a turtle `t` to put the pen down, you would call `t.pendown()`. Some notes for drawing the rectangle:
 * Assume the turtle starts positioned at the bottom-left corner of the rectangle it will be drawing.
 * The position with coordinates ``(x+100, y+50)`` is ``100`` to the *right* and ``50`` *up* from ``(x,y)``
-* You do not need to set the direction first, but you may need to turn at the corners after the turtle starts drawing.
+* Depending on which functions you use to move the turtle, you may not need to set direction or turn the turtle.
 
 In `embroidery.cpp`, **write** a function `meetTurtle()`. Your function should start by declaring some constants: 
 
