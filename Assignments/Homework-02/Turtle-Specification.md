@@ -1,5 +1,13 @@
 Public interface for the CS70 Turtle class, which provides an interface similar to the Python `Turtle`, but for generating embroidery pattern files. 
 
+Quick jump to:
+* [[Functions for setting/getting properties of Turtle|Turtle-Specification#functions-for-setting-properties-of-turtle]]
+* [[Functions for moving the Turtle|Turtle-Specification#functions-for-moving-the-turtle]]
+* [[Functions for turning the Turtle|Turtle-Specification#functions-for-turning-the-turtle]]
+* [[Functions for Drawing Text|Turtle-Specification#functions-for-drawing-text]]
+* [[Utility functions|Turtle-Specification#utility-functions]]
+
+
 ## Constructors, destructors
 
 `Turtle::Turtle()` 
@@ -107,9 +115,9 @@ Turns the Turle `degreesccw` degrees counterclockwise.
 
 ---
 
-`void Turtle::right(float degreesccw)`
+`void Turtle::right(float degreescw)`
 
-Turns the turtle right `degreesccw` degrees counterclockwise. 
+Turns the turtle right `degreescw` degrees clockwise. 
 
 This is a convenience alias for `turn`.
 
