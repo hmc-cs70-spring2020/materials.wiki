@@ -1,7 +1,7 @@
 # Homework 2: Embroidery!
 
 ## Quick Start
-* Due date: September 18, 2019 at 11:59pm
+* Due date: February 5, 2020 at 11:59pm
 * Get the [starter code](https://classroom.github.com/g/hs6xfG6F) from Github Classroom
 
 ## Overview
@@ -33,7 +33,8 @@ The craft and technical practice of textile production has a long and interestin
 
 ## Grading
 Your submission will be graded as follows:
-* 100 points: Coding (completeness, correctness, clarity/style)
+* 95 points: Coding (completeness, correctness, clarity/style)
+* 5 points: Correctly denoting all team members in Gradescope submission
 
 It is particularly true this week that we reserve the right to give extra credit for particularly interesting or creative submissions. 
 
@@ -45,7 +46,7 @@ It is particularly true this week that we reserve the right to give extra credit
 * *Commit Early, Commit Often:* Remember to add and commit your files regularly!  In particular, don't forget to push them when you're finished.
 * As a general rule (even outside CS 70!), *you should not add generated files* of any form (e.g., compiled machine code) to a repository when those files can be automatically produced from files already in the repository. This week, we will make an exception for the embroidery and image files you will create, since Gradescope makes it difficult for your grutors to view them otherwise. 
 
-## Instructions
+## Contents
 
 1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
 1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
