@@ -46,7 +46,7 @@ It is particularly true this week that we reserve the right to give extra credit
 * *Commit Early, Commit Often:* Remember to add and commit your files regularly!  In particular, don't forget to push them when you're finished.
 * As a general rule (even outside CS 70!), *you should not add generated files* of any form (e.g., compiled machine code) to a repository when those files can be automatically produced from files already in the repository. This week, we will make an exception for the embroidery and image files you will create, since Gradescope makes it difficult for your grutors to view them otherwise. 
 
-## Contents
+## Instructions
 
 1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
 1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
