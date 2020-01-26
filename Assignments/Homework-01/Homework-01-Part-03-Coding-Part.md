@@ -40,6 +40,17 @@ Verify that the provided code works as advertised:
 
 You will now change the program so it can add any text to the meme and use any output file name. Change the `main()` function so that it gets input from the user representing the `text` to add to the image and the `outputFilename` to save the edited image to. 
 
+The autograder is expecting a certain input / output format, in which user IO happens on a single line for each prompt to the user. An example of a successful user interaction with your program should look something like this:
+
+```
+Enter image file name: in.jpg
+Enter meme text: this is some text
+Enter output file name: out.jpg
+Opening file: in.jpg
+Adding text: tHiS Is sOmE TeXt
+Writing file: out.jpg
+```
+
 **Improved Spongebob Mocking Capitalization**
 
 The text you add to your meme is processed by a function called `spongebobMocking()`. Right now, the `spongebobMocking()` function capitalizes all of the letters in a string, using the `toupper` function. Fix it to generate true Spongebob Mocking text by implementing the following: 
