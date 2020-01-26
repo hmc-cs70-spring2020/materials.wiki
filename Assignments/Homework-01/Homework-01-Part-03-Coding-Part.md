@@ -43,7 +43,6 @@ You will now change the program so it can add any text to the meme and use any o
 The autograder is expecting a certain input / output format, in which user IO happens on a single line for each prompt to the user. An example of a successful user interaction with your program should look something like this:
 
 ```
-./meme
 Enter image file name: in.jpg
 Enter meme text: this is some text
 Enter output file name: out.jpg
