@@ -3,9 +3,11 @@
 In this step, you will use a `Turtle` object to plot a small data set. 
 
 The resulting plot will be added to a rectangular patch by using your `rect` function from the previous step. 
-### Overview
 
-Write a function `plotOurData()`. Your function should start by declaring the constants from the previous part as well as the following: 
+## Implementation Steps
+
+### Setup and reading in input data
+You'll be writing the code for this part in the function `plotOurData()`. Your function should start by declaring the constants from the previous part as well as the following: 
 
 ```
     const int PLOT_STITCH_SIZE = 1;
@@ -13,26 +15,9 @@ Write a function `plotOurData()`. Your function should start by declaring the co
     const string INPUT_NAME = "/home/student/data/hw2/us_population_growth.txt";
     const string OUTPUT_NAME = "our_data.dst";
 ```
+Then create a statically-sized array of `float`s that is big enough to hold `NUM_DATA_POINTS` values. In this step you'll write code to read `NUM_DATA_POINTS` values from the file `INPUT_NAME` into your array of floats.
 
-Then it should do the following (see below for details): 
-
-* Create a statically-sized array of `float`s that is big enough to hold `NUM_DATA_POINTS` values. 
-* Read `NUM_DATA_POINTS` values from the file `input_name` into your array of floats. 
-* Find the *biggest* value in the array of floats. 
-* *Normalize* the values in the array of floats to that all of the points will fit on your plot. 
-* Create a `Turtle` object
-* Draw a satin-stitched rectangle that is `PATCH_WIDTH` wide, `PATCH_HEIGHT` tall, and has a stitch thickness of `EDGE_STITCH_SIZE`. Be sure to use your `rect` function! 
-* Generate a line plot with of the values from the normalized array of floats. Be sure to use a satin stitch of thickness `PLOT_STITCH_SIZE`.
-* Add text to annotate an interesting data point on the plot. 
-* Save the resulting embroidery pattern to `our_data.dst`. 
-* Convert the pattern to `our_data.svg` and confirm that it looks right. 
-
-
-
-
-### Reading values from a text file
-
-The data set you will plot in this step is a text file with one floating point value per line. The values represent 59 years of U.S. population growth. 
+The data set you will plot in this part of the assignment is a text file with one floating point value per line. The values represent 59 years of U.S. population growth. 
 
 To read values from the text file, you will need to create an `ifstream` (short for *input file stream*) object. You can use the *parameterized constructor* for the `ifstream` class that takes one argument: a string representing the name of the file to read from. 
 
@@ -41,12 +26,13 @@ Once you have your `ifstream` object, the `>>` operator will read one value at a
 ```
       inputFile >> myFloat;
 ```
-
 Once you have read all of the values from the file, you should call the `close` member function of your `ifstream` object to let the system know that you are done reading from the file. 
 
-### Normalizing by the biggest value
+### Normalizing by the largest value
 
-You should implement a loop-based approach to finding the biggest `float` in your array.
+When you plot the data, you'll want it to be appropriately scaled when visualized in your patch. To accomplish this, you'll normalize the data by its largest value. You'll also be excluding the rectangular border for the patch from the available visualization space.  
+
+You should implement a loop-based approach to finding the largest `float` in your array.
 
 Since the height of your patch is fixed, we want to make sure that all of the data points we plot will fit on the patch. To do that, we will *normalize* all of the values so that they fall between `0` and the biggest available y-axis value. 
 
@@ -54,24 +40,34 @@ First, calculate the `available_height` on the patch: the `PATCH_HEIGHT` minus t
 
 Create a new statically-sized array of floats to store the normalized data values. 
 
-Then, *scale* each float in your array of data values so that it falls between `0` and `available_height`. 
+Then, *scale* each float in your array of data values so that it falls between `0` and `available_height`.
 
-### Plot points
+### Plotting the points
 
-First, calculate how much `width` is available for each data point, and store that number in a variable. You will use that value to calculate the `x` position for each point in your plot.
+Now you'll use the Turtle to draw a border for the plot and plot the data.
 
-Get ready to plot: Lift the pen (so you can `jump` to the first plot point) and set the `Turtle`'s step size. 
+Create a `Turtle` object and draw a satin-stitched rectangle that is `PATCH_WIDTH` wide, `PATCH_HEIGHT` tall, and has a stitch thickness of `EDGE_STITCH_SIZE`. Be sure to use your `rect` function! 
 
-Loop through the values in your normalized array of floats. For each, have the turtle `gotopoint(x, y)` where `x` is calculated from the available width and `y` comes from the array of scaled floats. 
+Next you'll generate a line plot with the values from the normalized array of floats. To plot the data:
+1. First, calculate how much `width` is available for each data point, and store that number in a variable. You will use that value to calculate the `x` position for each point in your plot. The total available width for *all* the points is `PATCH_WIDTH - EDGE_STITCH_SIZE`.
+1. Get ready to plot: Lift the pen (so you can `jump` to the first plot point) and set the `Turtle`'s step size to  `PLOT_STITCH_SIZE`; satin stitch should still be on. 
+1. Loop through the values in your normalized array of floats. For each, have the turtle `gotopoint(x, y)` where `x` is calculated from the available width for each point and `y` comes from the array of scaled floats. You'll likely want the points to start at a slight offset to the right so as not to overlap the rectangle border. It may take some trial and error to get the line plot roughly centered inside the rectangle.
 
 Note: Be sure that after the `Turtle` goes to the location of the first data point, the pen is down. 
-Otherwise, you won't see any of the points you plot!
+Otherwise, you won't see any of the points you plot! Also, these directions assume the `Turtle`'s position at the end of `rect()` is the bottom left corner of the rectangle. 
 
 ### Annotate the plot
 
-We can add labels to interesting points in our plots. For this step, label the peak in the middle of the plot with the year it corresponds to, `"1992"`. When you are done, your patch should look like: 
+We can add labels to interesting points in our plots. For this step, label the peak in the middle of the plot with the year it corresponds to, `"1992"`. You can achieve this by using `gotopoint()` and choosing a point to write the text. Aim to have the beginning of the first `9` of `1992` aligned vertically with the middle peak; again, this may take some trial and error. You can view our example patch below in the next step.
+ 
+
+### Save the plot to a file
+
+Save the resulting embroidery pattern to `our_data.dst`. Then convert the pattern to `our_data.svg` and confirm that it looks right. When you are done, your patch should look like: 
 
 [[/Assignments/Homework-02/our_data_example.png]]
+
+
 
 ## To complete this part of the assignment
 
@@ -112,3 +108,10 @@ more /home/student/data/hw2/us_population_growth.txt
 Move on to the next step of this assignment.
 
 [[Part 3: Plot Your Data|Homework-02-Part-03-Plot-your-data]]
+
+## Contents
+
+1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
+1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
+1. [[Plot Your Data|Homework-02-Part-03-Plot-Your-Data]]
+1. [[Check Your Submission|Homework-02-Part-04-Check-your-submission]]
