@@ -22,3 +22,9 @@ After all of the work you've done, it's important to make sure that your submiss
 
 * For more details on uploading files to Gradescope from GitHub, check out the tutorial on the course Wiki page, [Submitting GitHub Repositories via Gradescope](https://github.com/hmc-cs70-fall2019/Materials/wiki/Gradescope-GitHub)
 
+## Contents
+
+1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
+1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
+1. [[Plot Your Data|Homework-02-Part-03-Plot-Your-Data]]
+1. [[Check Your Submission|Homework-02-Part-04-Check-your-submission]]
