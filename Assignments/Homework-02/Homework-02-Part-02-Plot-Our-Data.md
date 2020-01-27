@@ -65,7 +65,7 @@ We can add labels to interesting points in our plots. For this step, label the p
 
 Save the resulting embroidery pattern to `our_data.dst`. Then convert the pattern to `our_data.svg` and confirm that it looks right. When you are done, your patch should look like: 
 
-[[/Assignments/Homework-02/our_data_example.png]]
+[[/Assignments/Homework-02/our_data_example_width_adjusted.png]]
 
 
 
