@@ -74,7 +74,7 @@ Save the resulting embroidery pattern to `our_data.dst`. Then convert the patter
 - **Write** the `plotOurData` function as described above.
 - **Add** `our_data.dst` and `our_data.svg` to your Github repository. 
 - **Comment your code**. Add any necessary comments so that your code is easily readable. Make sure to change any provided comments if they are missing information or if they have become outdated. To help you yourself keep track of what's going on, we recommend adding/changing comments while you write the code. This step is just asking you to go through and see if there's anything you missed along the way.
-- **No compiler warnings**. Make sure that the compiler does not generate any warning messages when you compile your code; fix the code to eliminate any such warnings.
+- **Fix compiler warnings**. Make sure that the compiler does not generate any warning messages when you compile your code; fix the code to eliminate any such warnings.
 - **Check your style**. Run `cpplint embroidery.cpp` (to check that the layout of your code conforms to CS 70 standards), and fix any problems that are reported.
 
 
@@ -88,7 +88,7 @@ Save the resulting embroidery pattern to `our_data.dst`. Then convert the patter
 
 * Similarly, `cpplint` is pretty picky about how you write your code, so your life will be better if you occasionally run it and correct the formatting as you go, rather than waiting until the end to fix dozens (or for larger programs, hundreds) of small annoying errors.
 
-* How to look at the provided data? The data is located in the Docker image in `/home/student/data/hw2/`. If you want to take a look at it to make sure you are correctly reading data, you can use the `cat` command which is short for 'con**cat**enate'. This command concatenates files and dumps them to the terminal. So, on the Docker command line you can try
+* Want to look at the provided data? The data is located in the Docker image in `/home/student/data/hw2/`. If you want to take a look at it to make sure you are correctly reading data, you can use the `cat` command which is short for 'con**cat**enate'. This command concatenates files and dumps them to the terminal. So, on the Docker command line you can try
 
 ```
 cat /home/student/data/hw2/us_population_growth.txt
