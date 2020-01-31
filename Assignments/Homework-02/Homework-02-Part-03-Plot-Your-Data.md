@@ -40,3 +40,10 @@ Your visualization should generate a file called `your_data.dst`, which you will
 Move on to the next step of this assignment.
 
 [[Part 4: Check Your Submission|Homework-02-Part-04-Check-your-Submission]]
+
+## Contents
+
+1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
+1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
+1. [[Plot Your Data|Homework-02-Part-03-Plot-Your-Data]]
+1. [[Check Your Submission|Homework-02-Part-04-Check-your-submission]]

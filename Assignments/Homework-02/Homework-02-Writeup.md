@@ -1,8 +1,8 @@
 # Homework 2: Embroidery!
 
 ## Quick Start
-* Due date: September 18, 2019 at 11:59pm
-* Get the [starter code](https://classroom.github.com/g/hs6xfG6F) from Github Classroom
+* Due date: February 5, 2020 at 11:59pm
+* Get the [starter code](https://classroom.github.com/g/pC1yIoR_) from Github Classroom
 
 ## Overview
 
@@ -27,13 +27,14 @@ Before you begin, you should look at the following readings.
 
 The craft and technical practice of textile production has a long and interesting history in connection to computing. Read one of the following documents of your choosing (or both!) to gain some historical context for this assignment.
 
-* [Hilda Wove All Those Wires](https://github.com/hmc-cs70-fall2019/Materials/raw/master/Readings/hilda_core_memory.pdf)
+* [Hilda Wove All Those Wires](https://github.com/hmc-cs70-spring2020/Materials/raw/master/Readings/hilda_core_memory.pdf)
 
-* [Jacquard's Web, Chapter 5 excerpt: From Weaving to Computing](https://github.com/hmc-cs70-fall2019/Materials/raw/master/Readings/from_weaving_to_computing.pdf)
+* [Jacquard's Web, Chapter 5 excerpt: From Weaving to Computing](https://github.com/hmc-cs70-spring2020/Materials/raw/master/Readings/from_weaving_to_computing.pdf)
 
 ## Grading
 Your submission will be graded as follows:
-* 100 points: Coding (completeness, correctness, clarity/style)
+* 95 points: Coding (completeness, correctness, clarity/style)
+* 5 points: Correctly denoting all team members in Gradescope submission
 
 It is particularly true this week that we reserve the right to give extra credit for particularly interesting or creative submissions. 
 
@@ -46,12 +47,6 @@ It is particularly true this week that we reserve the right to give extra credit
 * As a general rule (even outside CS 70!), *you should not add generated files* of any form (e.g., compiled machine code) to a repository when those files can be automatically produced from files already in the repository. This week, we will make an exception for the embroidery and image files you will create, since Gradescope makes it difficult for your grutors to view them otherwise. 
 
 ## Instructions
-
-Before you start, you need to **update your docker image**: 
-
-`docker pull harveymudd/cs70-student:fall2019`
-
-This will get you the most up-to-date version of the CS70 docker image, which will give you everything you need to complete this assignment. 
 
 1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
 1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]

@@ -27,3 +27,12 @@ Since there's nothing to turn in, you can do this one part alone or with your pa
 
 * You can review how to make new branches on Github [here](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/).
 * This part is entirely optional; we'll never ask you about locales, and we won't look at your `extension` branch, and it's not worth any points. Feel free to skip it unless you are curious about the topic and have the time to spare.
+
+## Contents
+
+1. [[Team Contract|Homework-01-Part-01-Team-Contract]] 
+1. [[Written Questions on Gradescope|Homework-01-Part-02-Written-Questions]] 
+1. [[Coding Part|Homework-01-Part-03-Coding-Part]]
+1. [[Check Your Submission|Homework-01-Part-04-Check-your-submission]]
+1. [[Pre-Course Survey|Homework-01-Part-05-Questionnaire]]
+1. [[Optional Extension|Homework-01-Part-06-Optional-Extension]]

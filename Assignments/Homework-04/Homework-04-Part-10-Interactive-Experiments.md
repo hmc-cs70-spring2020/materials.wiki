@@ -113,8 +113,7 @@ Create a file called `smart_train_behavior` and
 Experiment with finding behaviors of the `BASIC` and `SMART` train that correspond to worst case inputs. 
 
 ## Next step
-
-Check your submission and turn in.
+1. This is the last step: [[Check Your Submission and Turn in|Homework-04-Part-11-Check-Your-Submission]]
 
 ### Table of Contents
 [[Homework 4 Home Page|Homework-04-Writeup]]

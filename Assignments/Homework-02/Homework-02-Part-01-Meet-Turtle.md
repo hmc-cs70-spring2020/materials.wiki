@@ -20,7 +20,7 @@ The full set of methods available for your `Turtle` object are outlined in the [
 
 ### Using CS70's Turtle in Your Code
 
-All of the files in this week's assignment will need access to the `turtle` library. At the top of your files, add: 
+All of the files in this week's assignment will need access to the `turtle` library, which can be included as: 
 
 ```
 #include <cs70/turtle.hpp>
@@ -35,11 +35,11 @@ Your code for this week will be split into three files:
 * `embroidery.cpp` will *define* all of the functions that you write. You will need to create this file. Be sure to include `embroidery.hpp` at the top of this file. Since `embroidery.hpp` is a file that you are writing, you will include it with quotes instead of `<` and `>`: `#include "embroidery.hpp"`. 
 * `homework2.cpp` will define the `main` function that *uses* the functions you write in `embroidery.cpp`. We've provided this file for you, but you will want to edit it to un-comment calls to each of the functions as you finish writing them.  Since `embroidery.hpp` is a file that you are writing, you will include it with quotes instead of `<` and `>`: `#include "embroidery.hpp"`. 
 
-
+## Implementation Steps
 
 ### Create "stub" files
 
-Before you do anything else, create `embroidery.hpp` and `embroidery.cpp` files with placeholders for writing all of your functions. 
+Before you do anything else, create `embroidery.hpp` and `embroidery.cpp` files with placeholders for writing all of your functions. Add ``#include <cs70/turtle.hpp>`` at the top of both of these files.
 
 Your header file should *declare* all of the functions that you are going to write this week: 
 
@@ -73,7 +73,7 @@ void plotYourData() {
 }
 ```
 
-(The `&` after `Turtle` is very important in the two code snippets above. We don't know -- yet -- what it does, but be sure to include it when you write these lines in your own files!) 
+(The `&` after `Turtle` is very important in the two code snippets above. We don't know -- yet -- what it does, but be sure to include it when you write these lines in your own files!). Note that ``cpplint`` might complain about whitespace in these stubs; that's okay, we'll be filling them in later.
 
 Eventually, your `embroidery.cpp` file will need to include the following additional headers.
  
@@ -111,7 +111,10 @@ clang++ -lembroidery -lturtle -lpoint homework2.o embroidery.o -o homework2
 
 In `embroidery.cpp`, **write** a function called `rect` that takes three arguments: a `Turtle`, a width (as a float), and a height (as a float). Rect should use the `Turtle` to draw a rectangle. 
 
-In order to write your `rect` function, you will need to consult the [Turtle Class Specification](Turtle-Specification) to decide which functions are useful for this task. For instance, to tell a turtle `t` to put the pen down, you would call `t.pendown()`.
+In order to write your `rect` function, you will need to consult the [Turtle Class Specification](Turtle-Specification) to decide which functions are useful for this task. For instance, to tell a turtle `t` to put the pen down, you would call `t.pendown()`. Some notes for drawing the rectangle:
+* Assume the turtle starts positioned at the bottom-left corner of the rectangle it will be drawing.
+* The position with coordinates ``(x+100, y+50)`` is ``100`` to the *right* and ``50`` *up* from ``(x,y)``
+* Depending on which functions you use to move the turtle, you may not need to set direction or turn the turtle.
 
 In `embroidery.cpp`, **write** a function `meetTurtle()`. Your function should start by declaring some constants: 
 
@@ -128,7 +131,7 @@ Then it should do the following:
 
 * Create a `Turtle` object
 * Draw a satin-stitched rectangle that is `PATCH_WIDTH` wide, `PATCH_HEIGHT` tall, and has a stitch thickness of `EDGE_STITCH_SIZE`. Be sure to use your `rect` function! 
-* Add three lines of satin-stitched text inside the rectangle that have a stitch thickness of `TEXT_STITCH_SIZE`: 
+* Add three lines of satin-stitched text inside the rectangle that have a stitch thickness of `TEXT_STITCH_SIZE` and using ``FONT_SIZE`` for writing the lines: 
     * The initials of partner 1 in your group
     * A team name (choose something relatively short, so it will fit on your patch!)
     * The initials of partner 2 in your group
@@ -152,6 +155,7 @@ As you add to each of your functions this week, you should regularly write out y
 If it works, your resulting `meet_turtle.svg` file should look like: 
 
 [[/Assignments/Homework-02/meet_turtle_example.png]]
+
 
 ... although the color on your image may be different than ours, since .dst files don't store color information. 
 
@@ -182,5 +186,11 @@ If it works, your resulting `meet_turtle.svg` file should look like:
 ## Next Step
 
 Move on to the next step of this assignment.
-
 [[Part 2: Plot Our Data|Homework-02-Part-02-Plot-our-data]]
+
+## Contents
+
+1. [[Meet Turtle|Homework-02-Part-01-Meet-Turtle]] 
+1. [[Plot Our Data|Homework-02-Part-02-Plot-Our-Data]]
+1. [[Plot Your Data|Homework-02-Part-03-Plot-Your-Data]]
+1. [[Check Your Submission|Homework-02-Part-04-Check-your-submission]]

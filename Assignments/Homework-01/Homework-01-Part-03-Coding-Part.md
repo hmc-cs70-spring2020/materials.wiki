@@ -8,16 +8,15 @@ The starter code, which you'll find in the file `meme.cpp`, contains a program t
 
 * Ask the user for the name of an image file. 
 * Open that image using the computer vision library `opencv`
-* Add the text "CS70: Cows all the way down" to the image. 
-* Save the edited image as "out.jpg"
-
-**Note:** if the name of your output file is not exactly **'out.jpg'**, the autograder will complain. Even files named 'out.jpeg', 'out.JPG', 'out.JPEG', 'oUt.JpEg', or any other variation will not be accepted. 
+* Add the text "CS70: COWS ALL THE WAY DOWN" to the image. 
+* Save the edited image as `out.jpg`
+* Print out the input file name, meme text, and output file name.
 
 Verify that the provided code works as advertised:
 
 - Open the VS Code terminal in the `memes` directory. You can do this by right-clicking the `memes` directory in the file explorer and clicking `Open in Terminal`. Or, if you already have a terminal window open to `Homework-01`, you can type `cd memes` to navigate to the `memes` directory.
 
-- Compile the starter code (remember, you must **always compile, link, and run your code inside of Docker!**):
+- Compile the starter code. Remember, you must **always compile, link, and run your code inside of Docker!**. You should launch Docker from the top-level directory of your repository (not the `memes` directory). Compile with this command:
 
     ```text
     clang++ -c -g -Wall -Wextra -pedantic -std=c++1z meme.cpp
@@ -39,9 +38,32 @@ Verify that the provided code works as advertised:
 
 **More user input**
 
-You will need to change the `main()` function so that it gets input from the user representing the `text` to add to the image and the `outputFilename` to save the edited image to. 
+You will now change the program so it can add any text to the meme and use any output file name. Change the `main()` function so that it gets input from the user representing the `text` to add to the image and the `outputFilename` to save the edited image to. 
+
+The autograder is expecting a certain input / output format, in which user IO happens on a single line for each prompt to the user. An example of a successful user interaction with your program should look something like this:
+
+```
+Enter image file name: in.jpg
+Enter meme text: this is some text
+Enter output file name: out.jpg
+Opening file: in.jpg
+Adding text: tHiS Is sOmE TeXt
+Writing file: out.jpg
+```
+
+**Improved Spongebob Mocking Capitalization**
+
+The text you add to your meme is processed by a function called `spongebobMocking()`. Right now, the `spongebobMocking()` function capitalizes all of the letters in a string, using the `toupper` function. Fix it to generate true Spongebob Mocking text by implementing the following: 
+
+* Every other character should be capitalized with `toupper()`. 
+* The other characters should be lower-cased with `tolower()`. 
+* The first character should always be lower-case. 
+* Don't worry about non-alphabetic characters -- calls to `toupper` and `tolower` just won't change them at all. 
+* Example: the string `hello world!` would end up as `hElLo wOrLd!`
 
 **Modifying text properties**
+
+Now it's time to customize the look of your meme! Find your own JPEG image that will serve as the base of your meme. Name this file `in.jpg` and add it to your repository.
 
 The `makeMeme()` function has some variables that affect how text is displayed on the image: 
 
@@ -68,30 +90,21 @@ The `textColor` variable stores the color to draw the text, in `BGR` format. The
 
 The `textPosition` variable stores the place to start drawing the text. The first number indicates how many pixels in from the left edge to start, and the second number indicates how many pixels down from the top edge. 
 
-You will have the chance to modify these to make your own meme with whatever text style you want. 
+Modify these to make your own meme with whatever text style you want. Name your output file `out.jpg` and add it to your repository.
 
-
-**Improved Spongebob Mocking Capitalization**
-
-Right now, the `spongebobMocking()` function capitalizes all of the letters in a string, using the `toupper` function. You will fix it to generate true Spongebob Mocking text by implementing the following: 
-
-* Every other character should be capitalized with `toupper()`. 
-* The other characters should be lower-cased with `tolower()`. 
-* The first character should always be lower-case. 
-* Don't worry about non-alphabetic characters -- calls to `toupper` and `tolower` just won't change them at all. 
-* Example: the string `hello world!` would end up as `hElLo wOrLd!`
+**Note:** if the name of your output file is not exactly **'out.jpg'**, the autograder will complain. Even files named 'out.jpeg', 'out.JPG', 'out.JPEG', 'oUt.JpEg', or any other variation will not be accepted. 
 
 ## To complete this part of the assignment
 
 - **Enhance the `main` function** as described above.
 - **Enhance the `spongebobMocking` function** as described above. 
-- **Find a JPEG image** to use as the base for your meme, and add it to your repository. 
+- **Find a JPEG image** to use as the base for your meme, name it `in.jpg`, and add it to your repository. 
 - **Adjust the text properties** in `makeMeme` to your liking. 
-- **Create a meme**, and add the output file to your repository. 
-- **Give the file the correct name**. Your code must generate a file named exactly **out.jpg**.
-- **Comment your code**. Add any necessary comments so that your code is easily readable. Make sure to change any provided comments if they are missing information or if they have become outdated. To help you yourself keep track of what's going on, we recommend adding/changing comments while you write the code. This step is just asking you to go through and see if there's anything you missed along the way.
+- **Create a meme**, and add the output file, named `out.jpg`, to your repository. 
+- **Give the files the correct names**. The two images you add to your repository must be named exactly `in.jpg` and `out.jpg`.
+- **Comment your code**. Add any necessary comments so that your code is easily readable. Make sure to change any provided comments if they are missing information or if they have become outdated.  Throughout this course, **you should never turn in code with any remaining `TODO` comments**.  To help you yourself keep track of what's going on, we recommend adding/changing comments while you write the code. This step is just asking you to go through and see if there's anything you missed along the way.
 - **No compiler warnings**. Make sure that the compiler does not generate any warning messages when you compile your code; fix the code to eliminate any such warnings.
-- **Check your style**. Run `cpplint meme.cpp` (to check that the layout of your code conforms to CS 70 standards), and fix any problems that are reported.
+- **Check your style**. Run `cpplint meme.cpp` (to check that the layout of your code conforms to CS 70 standards), and fix any problems that are reported. **Note:** If cpplint is complaining about copyright statements, that means it can't find the config file we provided. Make sure you launched Docker from the top-level directory of your repository, not the `memes` directory.
 
 
 
@@ -113,3 +126,12 @@ Right now, the `spongebobMocking()` function capitalizes all of the letters in a
 Move on to the next step of this assignment.
 
 [[Part 4: Check Your Submission|Homework-01-Part-04-Check-your-submission]]
+
+## Contents
+
+1. [[Team Contract|Homework-01-Part-01-Team-Contract]] 
+1. [[Written Questions on Gradescope|Homework-01-Part-02-Written-Questions]] 
+1. [[Coding Part|Homework-01-Part-03-Coding-Part]]
+1. [[Check Your Submission|Homework-01-Part-04-Check-your-submission]]
+1. [[Pre-Course Survey|Homework-01-Part-05-Questionnaire]]
+1. [[Optional Extension|Homework-01-Part-06-Optional-Extension]]

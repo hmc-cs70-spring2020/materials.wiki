@@ -178,9 +178,8 @@ However, if you miss a class for any reason then it is your responsibility to fi
 ### Late Work
 
 Homework is due on the day indicated (Wednesdays, this semester) at 11:59pm. 
-At the beginning of the semester you will receive three CS 70 Euros.
 
-This semester you will work with three different partners: partner 1 for Homeworks 01-03, partner 2 for Homeworks 04-07, and partner 3 for Homeworks 08-10. For each partnership, you together have one late pass that provides one 24-hour extension on one homework assignment, i.e., a "late day." If you don't use it during those three or four assignments that you are paired up, it goes away. You get a new "late pass" for that partnership.
+This semester you will work with three different partners: partner 1 for Homeworks 01-03, partner 2 for Homeworks 04-07, and partner 3 for Homeworks 08-10. For each partnership, you together have one late pass that provides one 24-hour extension on one homework assignment, i.e., a "late day." You don't retain these extensions across partnerships -- even if you and your partner turn in every assignment on time, you will have one "late pass" for the next partnership.
 
 You do not need to tell us that you're using a "late pass": the submission system will notice that fact based on your submission time and will "bill" your virtual late pass account. 
 Homework that is more than 24 hours late or submitted after the deadline when no CS 70 late passed remain results in undefined behavior.
