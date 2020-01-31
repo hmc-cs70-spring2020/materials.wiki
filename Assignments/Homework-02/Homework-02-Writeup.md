@@ -2,7 +2,7 @@
 
 ## Quick Start
 * Due date: February 5, 2020 at 11:59pm
-* Get the [starter code](https://classroom.github.com/g/hs6xfG6F) from Github Classroom
+* Get the [starter code](https://classroom.github.com/g/pC1yIoR_) from Github Classroom
 
 ## Overview
 
