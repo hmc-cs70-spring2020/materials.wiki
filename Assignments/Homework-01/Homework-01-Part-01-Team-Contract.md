@@ -3,6 +3,8 @@
 Before you start working on your first assignment, you should take some time to
 discuss your collaboration plans with your partner. 
 
+
+
 Review the [Pair Programming Guidelines on GitHub](https://cs.hmc.edu/cs70/wiki/PairProgrammingPolicy), then fill out the Pair Programming Contract together on Gradescope. 
 
 ## To complete this part of the assignment
