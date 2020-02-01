@@ -8,34 +8,34 @@ This page contains all of the idioms that you will need throughout the entire se
 # Contents
 
 * (1) General
-1. [Prefer pre-increment over post-increment](CS70-Idioms#1-prefer-pre-increment-over-post-increment)
-1. [Prefer for loops over while loops](CS70-Idioms#2-prefer-for-loops-over-while-loops)
-1. [Avoid magic numbers](CS70-Idioms#3-avoid-magic-numbers)
-1. [Prefer `size_t` to `int` for non-negative integers](CS70-Idioms#4-prefer-size_t-to-int-for-non-negative-integers)
-1. [Use header guards](CS70-Idioms#4-use-header-guards)
+1. [Prefer pre-increment over post-increment](CS70-Idioms#11-prefer-pre-increment-over-post-increment)
+1. [Prefer for loops over while loops](CS70-Idioms#12-prefer-for-loops-over-while-loops)
+1. [Avoid magic numbers](CS70-Idioms#13-avoid-magic-numbers)
+1. [Prefer `size_t` to `int` for non-negative integers](CS70-Idioms#14-prefer-size_t-to-int-for-non-negative-integers)
+1. [Use header guards](CS70-Idioms#15-use-header-guards)
 
 * (2) Conciseness 
-1. [Avoid excessive unnecessary variables](CS70-Idioms#1-avoid-excessive-unnecessary-variables)
-1. [Avoid unnecessary conditionals](CS70-Idioms#2-avoid-unnecessary-conditionals)
-1. [Avoid duplicate code between cases](CS70-Idioms#3-avoid-duplicate-code-between-cases)
-1. [Avoid dead code](CS70-Idioms#4-avoid-dead-code)
-1. [Avoid unused variables](CS70-Idioms#5-avoid-unused-variables)
+1. [Avoid excessive unnecessary variables](CS70-Idioms#21-avoid-excessive-unnecessary-variables)
+1. [Avoid unnecessary conditionals](CS70-Idioms#22-avoid-unnecessary-conditionals)
+1. [Avoid duplicate code between cases](CS70-Idioms#23-avoid-duplicate-code-between-cases)
+1. [Avoid dead code](CS70-Idioms#24-avoid-dead-code)
+1. [Avoid unused variables](CS70-Idioms#25-avoid-unused-variables)
 
 * (3) Pointers
-1. [Prefer `[]` notation](CS70-Idioms#1-prefer--notation)
-1. [Prefer `->` notation](CS70-Idioms#2-prefer---notation) 
+1. [Prefer `[]` notation](CS70-Idioms#31-prefer--notation)
+1. [Prefer `->` notation](CS70-Idioms#32-prefer---notation) 
 
 * (4) Classes
-1. [Prefer member initialization list](CS70-Idioms#1-prefer-member-initialization-list)
-1. [Avoid unnecessary `this` keywords](CS70-Idioms#2-avoid-unnecessary-this-keywords) 
-1. [Label methods `const` when applicable](CS70-Idioms#3-label-methods-const-when-applicable)
-1. [Implement `!=` with `==`](CS70-Idioms#4-implement--with-)
-1. [Prefer synthesized methods when applicable](CS70-Idioms#5-prefer-synthesized-methods-when-applicable)
-1. [Avoid explicitly calling operators and destructors](CS70-Idioms#6-avoid-explicitly-calling-operators-and-destructors)
+1. [Prefer member initialization list](CS70-Idioms#41-prefer-member-initialization-list)
+1. [Avoid unnecessary `this` keywords](CS70-Idioms#42-avoid-unnecessary-this-keywords) 
+1. [Label methods `const` when applicable](CS70-Idioms#43-label-methods-const-when-applicable)
+1. [Implement `!=` with `==`](CS70-Idioms#44-implement--with-)
+1. [Prefer synthesized methods when applicable](CS70-Idioms#45-prefer-synthesized-methods-when-applicable)
+1. [Avoid explicitly calling operators and destructors](CS70-Idioms#46-avoid-explicitly-calling-operators-and-destructors)
 
 * (5) Iterators
-1. [Use standard template aliases](CS70-Idioms#1-use-standard-template-aliases)
-1. [Implement `operator->` with `operator*`](CS70-Idioms#2-implement-operator--with-operator)
+1. [Use standard template aliases](CS70-Idioms#51-use-standard-template-aliases)
+1. [Implement `operator->` with `operator*`](CS70-Idioms#52-implement-operator--with-operator)
 
 
 
