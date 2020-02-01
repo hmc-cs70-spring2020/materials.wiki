@@ -3,7 +3,7 @@ One goal of CS70 is to teach professional coding practices.  Nearly all language
 In CS70, we will hold you accountable for abiding by the following set of C++ idioms.  You may disagree with some of them, but we ask that you follow them for the code that you write in this class.  (This will be good practice, since in industry, you will likely find yourself required to follow coding practices that you may not agree with).  **Each numbered item below corresponds to a potential point deduction in Gradescope**, so it is in your best interest to treat this page as a checklist to review before submitting each assignment.  
 
 This page contains all of the idioms that you will need throughout the entire semester.  For the early homeworks, not all of these will be relevant (for example, you do not write any classes or iterators in hw2).  The following list highlights the relevant idioms for each homework, and will be updated every week. 
-* **HW2**: Section *1. General* and Section *2. Conciseness*.
+* **HW2**: Section 1 (General) and Section 2 (Conciseness).
 
 # Contents
 
