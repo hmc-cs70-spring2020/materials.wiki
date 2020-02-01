@@ -58,4 +58,48 @@ You are expected to include at least some implementation comments on every assig
 * Include at least one implementation comment for every non-trivial if/else block.  If the overall block is simple enough, we can use one comment to describe the overall purpose of the if and the else.  If each case is sufficiently complicated, we should probably place a comment describing what each case does.
 * Include implementation comments for confusing or complicated code.  If we ever write a piece of code that we find particularly complicated or confusing, it is usually best to explain it with an implementation comment.
 
-## Focus on meaning
+## Focus on meaning and purpose
+Implementation comments are far more effective when they focus on the broader meaning and purpose of code rather than directly translating C++ to English.  We should assume that our reader has a basic understanding of C++ syntax.  Rather than explaining *what* a piece of code does line by line, we should strive to explain *why* the approach was necessary and capture the big picture.
+
+Consider these two examples of commenting a function which prints the elements of an `std::vector` to standard output.  In the first example, the comments simply translate the C++ syntax and do not add much value.
+```C++
+// Example 1 (poor): Comments simply reiterate the C++ syntax
+void printVector(const std::vector<int>& vec) {
+  // Run this code if !vec.empty() evaluates to true
+  if (!vec.empty()) {
+    // Print vec[0] to std::cout
+    std::cout << vec[0];
+  }
+
+  // Run a for loop with i starting at one, and increase i by one every time as 
+  // long as i is less than vec.size()
+  for (size_t i = 1; i < vec.size(); ++i) {
+    // Print a comma and the ith entry of vec to std::cout
+    std::cout << "," << vec[i];
+  }
+
+  // Print std::endl to std::cout
+  std::cout << std::endl;
+}
+```
+
+In the second example, the comments explain the big picture behavior of the code.  Notice that we explain *why* the `if` case is necessary rather than just describing exactly when it will be run.
+
+```C++
+// Example 2 (better): Comments focus on broader meaning of the code
+void printVector(const std::vector<int>& vec) {
+  // We need to print the first element of vec seperately to avoid putting a
+  // comma before it (as long as vec is not empty)
+  if (!vec.empty()) {
+    std::cout << vec[0];
+  }
+
+  // Print the remaining elements of vec seperated by commas
+  for (size_t i = 1; i < vec.size(); ++i) {
+    std::cout << "," << vec[i];
+  }
+
+  // End with a newline
+  std::cout << std::endl;
+}
+```
