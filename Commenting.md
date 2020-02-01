@@ -46,10 +46,12 @@ Unlike interface comments, implementation comments help someone understand *how 
 
 In this section, we will discuss four best practices for implementation comments.
 
+
 ## Remove any 'TODO' comments
 The starter code for many homework assignments contains comments beginning with `// TODO` which provide instructions and hints.  Before submitting an assignment, we must remove all of these comments, since we should have completed all of the `TODO` items.  We can use the search functionality in VS Code (the magnifying class on the left pane, or `ctrl + shift + f`) to quickly check if our code contains any `TODO`s.  
 
 **You will lose points your submission contains any `TODO` comments**. 
+
 
 ## Avoid under-commenting
 You are expected to include at least some implementation comments on every assignment, and you will **always lose points if you do not add any implementation comments**.  Finding the right amount of comments is subjective, but for this class, you can generally use the following tips:
@@ -57,6 +59,7 @@ You are expected to include at least some implementation comments on every assig
 * Include at least one implementation comment for every non-trial for or while loop.  This comment should go on the line(s) before the loop and describes the overall purpose of the loop (ex: remove even numbers, move elements from a to b).
 * Include at least one implementation comment for every non-trivial if/else block.  If the overall block is simple enough, we can use one comment to describe the overall purpose of the if and the else.  If each case is sufficiently complicated, we should probably place a comment describing what each case does.
 * Include implementation comments for confusing or complicated code.  If we ever write a piece of code that we find particularly complicated or confusing, it is usually best to explain it with an implementation comment.
+
 
 ## Focus on meaning and purpose
 Implementation comments are far more effective when they focus on the broader meaning and purpose of code rather than directly translating C++ to English.  We should assume that our reader has a basic understanding of C++ syntax.  Rather than explaining *what* a piece of code does line by line, we should strive to explain *why* the approach was necessary and capture the big picture.
@@ -83,7 +86,7 @@ void printVector(const std::vector<int>& vec) {
 }
 ```
 
-In the second example, the comments explain the big picture behavior of the code.  Notice that we explain *why* the `if` case is necessary rather than just describing exactly when it will be run.
+In the second example, the comments explain the big picture behavior of the code.  Notice that we explain *why* the `if` case is necessary rather than just describing exactly when it will be run.  Since the purpose of `std::cout << std::endl` is immediately obvious from a direct translation of the syntax, we do not need to comment that line.
 
 ```C++
 // Example 2 (better): Comments focus on broader meaning of the code
@@ -99,7 +102,14 @@ void printVector(const std::vector<int>& vec) {
     std::cout << "," << vec[i];
   }
 
-  // End with a newline
   std::cout << std::endl;
 }
 ```
+
+
+## Avoid over-commenting
+If we include too many implementation comments, they can clutter our code and distract from the overall meaning.  The appropriate amount of commenting heavily differs based on context and programming language, but for this class, **you should consider it a red flag if you have a comment for every line of code**.  Often times, this means that you are translating syntax rather than focusing on big picture meaning (see the previous section for an example).
+
+In general, you should include a comment for every *idea*, not for every line of code.  For example, a for loop often encompasses a single idea, so it is often better to include a comment describing the purpose of the overall loop rather than a comment for every line of the loop.
+
+If the purpose of a line of code is immediately obviously, we should not explain it with a comment.  For example `return <variable>`, `++<variable>`, and `std::cout << std::endl` usually do not need comments.
