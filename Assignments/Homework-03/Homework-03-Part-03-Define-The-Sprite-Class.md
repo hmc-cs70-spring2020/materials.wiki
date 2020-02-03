@@ -8,12 +8,12 @@ In this step, we will define a new `Sprite` class. A sprite is a collection of c
 
 The `Sprite` class is, conceptually, a wrapper around one thing: a fixed-size image, where the width denotes the number of columns and the height denotes the number of rows.
 
-The `Sprite` class should have the following public data members:
+The `Sprite` class has the following public data members:
 
 * A static, constant int `SPRITE_WIDTH` that stores the (fixed) width of Sprites we can support. 
 * A static, constant int `SPRITE_HEIGHT` that stores the (fixed) height of Sprites we can support,
 
-along with one private data member:
+along with one private data member that **you'll need to add**:
 
 * An array of characters of length `SPRITE_WIDTH * SPRITE_HEIGHT` called `contents_` that holds the contents of the image.
 
