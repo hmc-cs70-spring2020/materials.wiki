@@ -21,7 +21,7 @@ To build our asciimations, non-Sprite objects will need to be able to read the c
 
 We've given you the start of a parameterized constructor for a `Sprite`. It takes one parameter: a reference to a string that represents the filename containing the characters we should read into the `Sprite`'s contents.  This file will always contain one line that consists of all the characters of the sprite. 
 
-The parameterized constructor is currently unfinished.  It is up to you to complete it so that it creates a valid `Sprite` object. 
+The parameterized constructor is currently unfinished.  It is up to you to complete it so that it creates a valid `Sprite` object. The hints below may be helpful.
 
 ## To complete this part of the assignment
 - **Finish the parameterized constructor.**
