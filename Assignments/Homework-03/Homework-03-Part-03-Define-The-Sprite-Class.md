@@ -30,9 +30,9 @@ The parameterized constructor is currently unfinished.  It is up to you to compl
 
 
 ## Helpful Hints
-* When reading in the characters for the Sprite, you'll want to create an `ifstream` like in the previous homework. However, you won't want to use `>>` to read in each character since that operator reads in entire lines at a time (vs. one character at a time).
+* When reading in the characters for the Sprite, you'll want to create an `ifstream` like in the previous homework. However, you won't want to use `>>` since that operator reads in entire lines at a time (vs. one character at a time). Instead, you can use the `ifstream` function `get()` in a loop to read one character at a time.
 * For the `getCharAt` function, a little array arithmetic should get you the right offset into the one-dimensional character array.
-* You might think about what you want your `getCharAt` function to do if it's given an invalid row or column. From the standpoint of the assignment specification, that behavior is undefined. One option is to assume that you'll always get good inputs. But other choices might make debugging easier. For example, you might choose a deterministic character that you'll always return if you get bad inputs to the function. Or you might throw an error, e.g.,: 
+* You might think about what you want your `getCharAt` function to do if it's given an invalid row or column. From the standpoint of the assignment specification, that behavior is undefined. One option is to assume that you'll always get good inputs. But other choices might make debugging easier. For example, you might choose a deterministic character that you'll always return if you get bad inputs to the function. Or you might print an error and throw an exception, e.g.,: 
   ```
   cerr << "A helpful message" << endl;
   throw invalid_argument("Another helpful message");
