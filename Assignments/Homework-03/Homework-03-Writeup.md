@@ -1,6 +1,6 @@
 ## Quick Start
 
-* Due date: September 25, 2019 at 11:59pm
+* Due date: February 12, 2020 at 11:59pm
 * Get the [starter code](https://classroom.github.com/g/B0jj936s) from Github Classroom
 
 
@@ -27,23 +27,24 @@ We suggest focusing specifically on the following sections of the textbook, [*C+
 * Sections 3.5.1-3.5.2 for a review of primitive arrays
 * Section 7.1.2 for different ways to define member functions
 * Section 8.2 to better understand the file-reading code in the starter code
-* This page about [Makefiles](https://github.com/hmc-cs70-fall2019/Materials/wiki/Makefiles)
+* This page about [[Makefiles|Makefiles]]
 
 In this assignment will begin grading your code more strictly on style. Please read one (or both) of the following documents on style:
 
-* [Boswell, The Art of Readable Code](https://github.com/hmc-cs70-fall2019/Materials/raw/master/Readings/styleboswell.pdf)
+* [Boswell, The Art of Readable Code](https://github.com/hmc-cs70-spring2020/materials/raw/master/Readings/styleboswell.pdf)
 
-* [Martin, Clean Code](https://github.com/hmc-cs70-fall2019/Materials/raw/master/Readings/stylemartin.pdf)
+* [Martin, Clean Code](https://github.com/hmc-cs70-spring2020/materials/raw/master/Readings/stylemartin.pdf)
 
 In addition, please review our CS70 idioms that we expect you to use in your code.
 
-* [CS70 C++ Idioms](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms)
+* [[CS70 C++ Idioms|CS70-Idioms]]
 
 ## Grading
 Your submission will be graded as follows:
 * 14 Points: Written Questions
 * 16 Points: Makefile
-* 70 Points: Coding (completeness, correctness, clarity/style)
+* 65 Points: Coding (completeness, correctness, clarity/style)
+* 5 Points: Correctly denoting all team members in Gradescope submission
 
 ## Instructions
 
