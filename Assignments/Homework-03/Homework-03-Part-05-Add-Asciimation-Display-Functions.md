@@ -1,15 +1,17 @@
 # Part 5: Asciimation Display Functions
-## Background
 
+## Background
 
 Animation is a medium in which successive still images are rapidly presented in order to give viewers the impression of smooth movements. To understand how this works, imagine being presented with a still photograph of an object in motion. Then, a short while later, imagine you were shown another image of the same motion in progress (and then another, and another). As the delay between photographs decreased, the motion would begin to appear smooth: it would be as if you were watching the original motion itself rather than a series of snapshots. The point at which a viewer perceives smooth motion from successive still images is known as the *flicker fusion threshold*. It occurs for most humans when these images (known as *frames*) are presented at a rate of about 10-15 still images per second.
 
 Frames may be drawn directly onto celuloid (cel animation), photographed (as in plasticine or clay animation) or drawn (i.e., *rendered*) with computers. Typical frame rates range from around 10 frames per second (fps) for claymation to 24 or higher for computer animation.
 
+
+## Implementation Details
+
 In this step, you will complete the methods needed to draw the individual frames of your ASCII animation. You'll do that by implementing the `generateMovie` and `addFrame` member functions of hte `Asciimation` class. 
 
-
-## `generateMovie`
+### `generateMovie`
 
 The `generateMovie` member function is in charge of creating a `VideoWriter` object, updating the position of the `sprite_` data member, and calling `addFrame` the right number of times. In particular, it will need to: 
 
@@ -32,7 +34,7 @@ Your loop should end when the `Sprite` has moved *completely* off the right side
 
 * Close the `VideoWriter` by calling its `release()` member function. 
 
-## `addFrame`
+### `addFrame`
 
 The `addFrame` member function is in charge of creating a single frame of the animation video, then adding it to the `VideoWriter`. 
 It takes one argument: a reference to the `VideoWriter` object that it should add to. In particular, it will need to:
