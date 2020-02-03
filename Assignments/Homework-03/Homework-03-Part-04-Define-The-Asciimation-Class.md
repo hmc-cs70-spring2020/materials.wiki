@@ -34,6 +34,7 @@ You will implement those member functions in the next part.
 
 
 ## Helpful Hints
+* You can access a class's static variable using the class name and the scope resolution operator, e.g., `ClassName::variableName`.
 * Remember that the default constructor for the `Sprite` class is
   disabled! When (and how) should we initialize the `Sprite` data
   member so that not having a default constructor won't cause us
