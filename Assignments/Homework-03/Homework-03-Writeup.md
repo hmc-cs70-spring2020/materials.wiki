@@ -16,7 +16,7 @@ In this first half of the assignment, you will also create a Makefile, which wil
 ## Learning Goals: 
 
 In this assignment, you will practice...
-* Implementing methods (including constructors) for a user-defined class.
+* Implementing member functions (including constructors) for a user-defined class.
 * Writing a Makefile.
 * Working with statically-sized arrays of primitives.
 
