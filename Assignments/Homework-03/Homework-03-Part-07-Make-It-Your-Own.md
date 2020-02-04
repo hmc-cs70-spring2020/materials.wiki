@@ -29,6 +29,8 @@ Move on to the next step of this assignment.
 
 [[Part 8: Check Your Submission|Homework-03-Part-08-Check-Your-Submission]]
 
+## Instructions
+
 1. [[Written Questions|Homework-03-Part-01-Written-Questions]]
 1. [[Make Your Makefile|Homework-03-Part-02-Make-Your-Makefile]]
 1. [[Define the Sprite Class|Homework-03-Part-03-Define-The-Sprite-Class]]
