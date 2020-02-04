@@ -21,6 +21,7 @@ You may find it helpful to refer to the [[CS70 Makefile wiki page|Makefiles]]
 
 * You should be able to successfully run `make` to generate any of the `.o` files now, and to link the `.o` files together into the executable `our-movie`, though you will get some warnings about unused variables. Those should go away once you fill in the relevant blocks of code.
 * Contrary to just about everywhere else in your repo, you will be using "Tab"s in your Makefile.  Make requires that the line below the target and dependencies is a literal Tab character followed by the command it should run.  Check the example Makefile you were given for examples. Note that in the bottom bar in VS Code there is a convenient way to switch between using Tabs/Spaces for a given file.
+* Remember that a header file can include another header file. If a .cpp file includes a .hpp file that includes another .hpp file, it depends on *both* of them! That is, if either header file changes, the .cpp file should be recompiled to stay up-to-date.
 * You don't have to use the fancy tricks described on the Makefile wiki page (or any of the terrifying shortcuts found on the internet) for now - if your `Makefile` doesn't use any fancier tricks than the one provided for `segfaultGenerator`, that's fine.
 * Like Homework 1, ASCIImation uses `opencv`, this time to generate a video. The video parts of `opencv` need access to more parts of the library. If you give the name `OPENCV_LIBS` to all of those libraries at the top of your Makefile, like this: 
 
