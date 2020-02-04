@@ -1,10 +1,7 @@
-# Part 1: Written Questions
 ## Background
 
 This assignment includes written questions that can be completed 
-individually or with your partner. 
-
-The written questions are on Gradescope.
+individually or with your partner. The written questions are on Gradescope.
 This step is here to remind you to complete those questions.  
 
 ## To complete this part of the assignment
