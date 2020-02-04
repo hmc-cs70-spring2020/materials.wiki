@@ -18,4 +18,15 @@ After all of the work you've done, it's important to make sure that your submiss
 
 * For more details on uploading files to Gradescope from GitHub, check out the tutorial on the course Wiki page, [[Submitting GitHub Repositories via Gradescope|Submit-Github-Assignments-on-Gradescope]].
 
+## Instructions
+
+1. [[Written Questions|Homework-03-Part-01-Written-Questions]]
+1. [[Make Your Makefile|Homework-03-Part-02-Make-Your-Makefile]]
+1. [[Define the Sprite Class|Homework-03-Part-03-Define-The-Sprite-Class]]
+1. [[Define the Asciimation Class|Homework-03-Part-04-Define-The-Asciimation-Class]]
+1. [[Add Asciimation Display Functions|Homework-03-Part-05-Add-Asciimation-Display-Functions]]
+1. [[Make Your First Asciimation|Homework-03-Part-06-Make-Your-First-Asciimation]]
+1. [[Make It Your Own!|Homework-03-Part-07-Make-It-Your-Own]]
+1. [[Check Your Submission|Homework-03-Part-08-Check-Your-Submission]]
+
 (Back to [[Homework 3 Homepage|Homework-03-Writeup]])
