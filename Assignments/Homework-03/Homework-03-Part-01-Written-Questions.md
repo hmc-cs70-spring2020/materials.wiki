@@ -2,7 +2,7 @@
 
 This assignment includes written questions that can be completed 
 individually or with your partner. The written questions are on Gradescope.
-This step is here to remind you to complete those questions.  
+This step is here to remind you to complete those questions. You may want to read the guide on [[Makefiles]] first.
 
 ## To complete this part of the assignment
 
