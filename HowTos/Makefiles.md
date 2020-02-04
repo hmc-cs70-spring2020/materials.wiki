@@ -25,7 +25,7 @@ Make is smart in two ways:
 
 There are a couple of tricks to getting your Makefile working:
 * It's impossible to see in the example, but every `‹command›` line in the `Makefile` must start with a literal "tab" character! If you try to use 8 space characters instead of one tab character, your Makefile will not work at all. Thus, Makefiles are exempt from the usual CS 70 rule that you should indent using spaces rather than tab characters.
-* Of course, you also need to get the dependencies right. In general, a `.o` file will depend on the corresponding `.cpp` file and any user-written header files that `.cpp` file includes. Similarly, a runnable program like `shuffle` will depend on the `.o` files to be linked.
+* Of course, you also need to get the dependencies right. In general, a `.o` file will depend on the corresponding `.cpp` file and any user-written header files that `.cpp` file includes (and any header files they include and so on...). Similarly, a runnable program like `shuffle` will depend on the `.o` files to be linked.
 
 ## Phony Targets
 
