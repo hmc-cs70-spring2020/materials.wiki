@@ -1,11 +1,14 @@
-## Background
+## Background and Implementation
 
-It's time to make your movie! In this step, we will fill in the `makeOurMovie` function in `our-movie.cpp` so that it can do the following:
+It's time to make your movie! In this step, you will fill in the `makeOurMovie` function in `our-movie.cpp` so that it can do the following:
 * Create an `Asciimation` object that contains a `Sprite` generated from `sprite-images/mystery1.txt`. 
-* Write the animation to `our-movie.mp4` with 25 frames per second.
+  * Recall that the first two arguments are the number of rows and columns. You'll want a movie that is bigger than your Sprite; the values `20`,`80` is a good place to start. 
+  * The second two arguments are the `rowHeight` and `colWidth`. You should have your `rowHeight` be twice the value of `colWidth`; the values `30`,`15` is a good place to start 
+
+* Call `generateMovie` and write the animation to `our-movie.mp4` with 25 frames per second.
 
 ## To complete this part of the assignment
-- **Fill in our-movie.cpp.** Fill in the `main` and `makeOurMovie` functions in `our-movie.cpp` as described above.
+- **Fill in our-movie.cpp.** Fill in the `makeOurMovie` function in `our-movie.cpp` as described above and make sure its being called from `main`.
 
 ## Helpful Hints
 * Don't try to run the `our-movie` executable on the lab macs by double-clicking. Instead, you should run it on Docker with the terminal command: `./our-movie`.
