@@ -8,14 +8,14 @@ There are also two pairs of header/implementation files:
 * `sprite.cpp` and `sprite.hpp`, which you'll use to create ASCII art-based "characters",
 * `asciimation.cpp` and `asciimation.hpp`, which you'll use to coordinate the "characters" on the screen
 
-Also note that the `segfault-generator` directory contains an example `Makefile`.
+Also note that the `segfault-generator` directory contains an example `Makefile`, as well as the [compilation case study](https://github.com/MatthewCalligaro/CS70Textbook/tree/master/compilation).
 
 ## To complete this part of the assignment
 
 - **Create Makefile.** Create a `Makefile` in the `asciimation` directory with all of the commands you'll need to compile the `our-movie` executable. You will be graded on how "well" the `Makefile` performs, such as _only_ compiling what's _necessary_ for any given change, and _actually_ compiling what's necessary for any given change. 
 
 
-You may find it helpful to refer to the [[CS70 Makefile wiki page|Makefiles]].
+You may find it helpful to refer to the [[CS70 Makefile wiki page|Makefiles]] or Chapter 1.3 of the [CS70 textbook](https://github.com/MatthewCalligaro/CS70Textbook).
 
 ## Helpful Hints
 
