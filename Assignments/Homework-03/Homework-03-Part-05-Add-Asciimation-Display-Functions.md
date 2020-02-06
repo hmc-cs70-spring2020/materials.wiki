@@ -55,7 +55,7 @@ To implement this function:
     * Get the character's value from the `Sprite` object
     * Calculate the right place in the frame to put the character. 
     * Create a `Point` object that holds the position on the screen. `Point` is another `opencv` class that has a parameterized constructor: `Point(xPosition, yPosition)`. 
-    * Call the `opencv` function `putText`. `putText` takes six arguments: a `Mat` object, a string, a `Point`, a font, a text scaling value, and a color. The `Mat` object will be the one you created above. The string will be one character long, and should hold the appropriate character from the `Sprite` object. The `Point` will be the position on the screen you calculated above. The font is stored as a static data member of the `Asciimation` class. The text scaling and color values you defined above. 
+    * Call the `opencv` function `putText`. `putText` takes six arguments: a `Mat` object, a string, a `Point`, a font, a text scaling value, and a color. The `Mat` object will be the one you created above. The string will be one character long (see hint below), and should hold the appropriate character from the `Sprite` object. The `Point` will be the position on the screen you calculated above. The font is stored as a static data member of the `Asciimation` class. The text scaling and color values you defined above. 
 
 
 * **Add the frame to the `VideoWriter` object** by calling its `write` member function. `write` takes one argument: a `Mat` object.  
@@ -65,7 +65,11 @@ To implement this function:
 - **Implement `addFrame`** in `asciimation.cpp`. 
 
 ## Hints
-
+* Here's an example of making a `string` out of a `char`:
+```
+  char c = 's';
+  std::string cStr = std::string(1, c);
+```
 * The individual frames we are generating are images in `opencv` just like the ones you created in Homework 1. If you're running into problems with your animation, consider saving out individual frames as images so that you can see what is happening in them.  
 
 ## Next Step
