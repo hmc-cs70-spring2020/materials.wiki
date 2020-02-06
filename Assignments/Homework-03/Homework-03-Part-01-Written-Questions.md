@@ -2,7 +2,7 @@
 
 This assignment includes written questions that can be completed 
 individually or with your partner. The written questions are on Gradescope.
-This step is here to remind you to complete those questions. You may want to read the guide on [[Makefiles]] first.
+This step is here to remind you to complete those questions. You may want to read the guide on [[Makefiles]] and/or chapter 1.2 from the [CS70 textbook](https://github.com/MatthewCalligaro/CS70Textbook) first.
 
 ## To complete this part of the assignment
 
