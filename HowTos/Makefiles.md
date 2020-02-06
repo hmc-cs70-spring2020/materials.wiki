@@ -1,4 +1,4 @@
-Manually running the compiler and linker at the command-line gets quite tedious. It’s also quite easy to make mistakes (i.e., recompile and not relink, or vice versa, or recompile the wrong parts). Fortunately, we can use a tool called `make` to automate much of this work.
+Manually running the compiler and linker at the command-line gets quite tedious. It’s also quite easy to make mistakes (e.g. recompile and not relink, or vice versa, or recompile the wrong parts). Fortunately, we can use a tool called `make` to automate much of this work.
 
 To tell `make` what to do, we create a configuration file named Makefile. A Makefile lets you specify rules of the form "if any of these ‹dependencies› change, then ‹target› needs to be updated by running one or more ‹commands›." For example, here is a Makefile that will compile Homework 3's segfaultGenerator code:
 ```
