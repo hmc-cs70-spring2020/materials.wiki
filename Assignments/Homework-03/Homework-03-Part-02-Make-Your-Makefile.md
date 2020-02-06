@@ -14,6 +14,7 @@ Also note that the `segfault-generator` directory contains an example `Makefile`
 
 - **Create Makefile.** Create a `Makefile` in the `asciimation` directory with all of the commands you'll need to compile the `our-movie` executable. You will be graded on how "well" the `Makefile` performs, such as _only_ compiling what's _necessary_ for any given change, and _actually_ compiling what's necessary for any given change. 
 
+- **Include the all and clean targets**. You should have targets `all:` and `clean:` in your `Makefile`.  
 
 You may find it helpful to refer to the [[CS70 Makefile wiki page|Makefiles]] or Chapter 1.3 of the [CS70 textbook](https://github.com/MatthewCalligaro/CS70Textbook).
 
