@@ -54,7 +54,7 @@ To implement this function:
 * **Go through each of the characters in the `sprite_` data member**. For each, you'll need to: 
     * Get the character's value from the `Sprite` object
     * Calculate the right place in the frame to put the character. 
-    * Create a `Point` object that holds the position on the screen. `Point` is another `opencv` class that has a parameterized constructor: `Point(xPosition, yPosition)`. 
+    * Create a `Point` object that holds the position on the screen in pixels. `Point` is another `opencv` class that has a parameterized constructor: `Point(xPosition, yPosition)`. 
     * Call the `opencv` function `putText`. `putText` takes six arguments: a `Mat` object, a string, a `Point`, a font, a text scaling value, and a color. The `Mat` object will be the one you created above. The string will be one character long (see hint below), and should hold the appropriate character from the `Sprite` object. The `Point` will be the position on the screen you calculated above. The font is stored as a static data member of the `Asciimation` class. The text scaling and color values you defined above. 
 
 
