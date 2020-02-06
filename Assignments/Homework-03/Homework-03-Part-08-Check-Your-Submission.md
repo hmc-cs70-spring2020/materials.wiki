@@ -6,7 +6,9 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Run cpplint.** Run `cpplint *.cpp` and fix any remaining problems.
 
-- **Check idioms.** Confirm that you have followed all of the [[CS70 idioms|CS70-Idioms]].
+- **Check idioms.** Confirm that you have followed all of the [[CS70 idioms|CS70-Idioms]] highlighted for HW3.
+
+- **Check commenting.** Confirm that you have followed the [[CS70 commenting guidelines|Commenting]].
 
 - **Check if code works.** Confirm that your code compiles *in Docker* with no errors or warnings. (Run `make clean` and then `make our-movie` to force everything to recompile.) Re-run `cpplint` if you have to make changes to eliminate warnings.
 
