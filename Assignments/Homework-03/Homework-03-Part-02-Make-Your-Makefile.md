@@ -27,7 +27,7 @@ You may find it helpful to refer to the [[CS70 Makefile wiki page|Makefiles]] or
 * Like Homework 1, ASCIImation uses `opencv`, this time to generate a video. The video parts of `opencv` need access to more parts of the library. If you give the name `OPENCV_LIBS` to all of those libraries at the top of your Makefile, like this: 
 
   ```
-  OPENCV_LIBS=-lopencv_imgcodecs  -lopencv_core -lopencv_imgproc -lopencv_video -lopencv_videoio
+  OPENCV_LIBS=-lopencv_imgcodecs -lopencv_core -lopencv_imgproc -lopencv_video -lopencv_videoio
   ```
 
   then you can link all of the extra libraries in at once by adding all of those libraries with the name `OPENCV_LIBS`. If `generateSegfault` required `opencv` (which it doesn't, but just as a hypothetical), you'd do the following:
