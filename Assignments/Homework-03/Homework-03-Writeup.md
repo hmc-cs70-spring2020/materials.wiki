@@ -13,7 +13,7 @@ This week, you’ll have a chance to implement a system for showing ASCIImation 
 In this first half of the assignment, you will also create a Makefile, which will make compiling larger programs (made up of more files) much easier. 
 
 
-## Learning Goals: 
+## Learning Goals
 
 In this assignment, you will practice...
 * Implementing member functions (including constructors) for a user-defined class.
