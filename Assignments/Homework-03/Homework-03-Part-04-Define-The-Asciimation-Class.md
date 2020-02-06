@@ -39,7 +39,8 @@ You will implement those member functions in the next part.
   disabled! When (and how) should we initialize the `Sprite` data
   member so that not having a default constructor won't cause us
   problems?
-* Once you've finished this step, you should be able to compile and link everything again -- but you will still get warnings about unused variables, since you haven't implemented everything in the `Asciimation` class yet. 
+* Once you've finished this step, you should be able to compile and link everything again -- but you will still get warnings about unused variables, since you haven't implemented everything in the `Asciimation` class yet.
+* **To receive full idioms points, your constructor must properly use the member initialization list**.  You can read about this expectation in entry [4.1 of the CS70 Idioms Page](https://github.com/hmc-cs70-spring2020/materials/wiki/CS70-Idioms#41-prefer-member-initialization-list), and you can read more about member initialization lists in Chapter 1.1 of the [CS70 textbook](https://github.com/MatthewCalligaro/CS70Textbook).
 
 ## Next Step
 
