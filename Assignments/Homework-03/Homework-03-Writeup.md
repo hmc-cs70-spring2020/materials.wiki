@@ -23,7 +23,7 @@ In this assignment, you will practice...
 
 ## Reading
 
-We suggest focusing specifically on the following sections of the textbook, [*C++ Primer, 5th Edition*](https://learning.oreilly.com/library/view/c-primer-fifth/9780133053043/),this week:
+We suggest focusing specifically on the following sections of the textbook, [*C++ Primer, 5th Edition*](https://learning.oreilly.com/library/view/c-primer-fifth/9780133053043/), this week:
 * Sections 3.5.1-3.5.2 for a review of primitive arrays
 * Section 7.1.2 for different ways to define member functions
 * Section 8.2 to better understand the file-reading code in the starter code
