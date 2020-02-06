@@ -26,7 +26,7 @@ The parameterized constructor is currently unfinished.  It is up to you to compl
 ## To complete this part of the assignment
 - **Finish the parameterized constructor.**
 - **Implement getCharAt.** Add the declaration and implementation of `getCharAt` function. 
-- **Disable default constructor.** It won't make any sense to have default `Sprites`, so disable the default constructor. 
+- **Disable default constructor.** It won't make any sense to have default `Sprite`s, so disable the default constructor. 
 
 
 ## Helpful Hints
