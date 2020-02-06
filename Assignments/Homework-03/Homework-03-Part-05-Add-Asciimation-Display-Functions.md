@@ -68,7 +68,7 @@ To implement this function:
 * Here's an example of making a `string` out of a `char`:
 ```
   char c = 's';
-  std::string cStr = std::string(1, c);
+  string cStr = string(1, c);
 ```
 * The individual frames we are generating are images in `opencv` just like the ones you created in Homework 1. If you're running into problems with your animation, consider saving out individual frames as images so that you can see what is happening in them.  
 
