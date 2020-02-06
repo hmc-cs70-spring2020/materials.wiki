@@ -4,6 +4,7 @@ In CS70, we will hold you accountable for abiding by the following set of C++ id
 
 This page contains all of the idioms that you will need throughout the entire semester.  For the early homeworks, not all of these will be relevant (for example, you do not write any classes or iterators in hw2).  The following list highlights the relevant idioms for each homework, and will be updated every week. 
 * **HW2**: Section 1 (General) and Section 2 (Conciseness).
+* **HW3**: Section 1 (General), Section 2 (Conciseness), and Section 4 (Classes), although 4.4 is not relevant for this assignment.  For this assignment only, we will not enforce 1.4 (Prefer `size_t` to `int`) since many non-negative variables must be compared frequently to `int`s.  Comparing a `size_t` to an `int` in some cases will cause a compiler warning without a static cast, and since we have not talked about static casts yet, it is alright if you use `int` instead of `size_t` for this week.
 
 # Contents
 
