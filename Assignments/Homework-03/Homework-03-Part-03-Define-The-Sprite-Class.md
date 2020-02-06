@@ -15,7 +15,7 @@ The `Sprite` class has the following public data members:
 
 along with one private data member that **you'll need to add**:
 
-* An array of characters of length `SPRITE_WIDTH * SPRITE_HEIGHT` called `contents_` that holds the contents of the image.
+* A static array of characters of length `SPRITE_WIDTH * SPRITE_HEIGHT` called `contents_` that holds the contents of the image.
 
 To build our asciimations, non-Sprite objects will need to be able to read the contents of our sprites. That information is stored in a private data member, which is good—it means that other objects can't change it unless we let them! We will provide access to the contents through the public `getCharAt(int row, int col)` member function that returns the `cth` character in the `r th` row of the sprite’s character array.
 
@@ -30,7 +30,7 @@ The parameterized constructor is currently unfinished.  It is up to you to compl
 
 
 ## Helpful Hints
-* When reading in the characters for the Sprite, you'll want to create an `ifstream` like in the previous homework. However, you won't want to use `>>` since that operator reads in entire lines at a time (vs. one character at a time). Instead, you can use the `ifstream` function `get()` in a loop to read one character at a time.
+* When reading in the characters for the Sprite, you'll want to create an `ifstream` like in the previous homework. However, you won't want to use `>>` since that operator reads in entire words at a time (vs. one character at a time). Instead, you can use the `ifstream` function `get()` in a loop to read one character at a time.
 * For the `getCharAt` function, a little array arithmetic should get you the right offset into the one-dimensional character array.
 * You might think about what you want your `getCharAt` function to do if it's given an invalid row or column. From the standpoint of the assignment specification, that behavior is undefined. One option is to assume that you'll always get good inputs. But other choices might make debugging easier. For example, you might choose a deterministic character that you'll always return if you get bad inputs to the function. Or you might print an error and throw an exception, e.g.,: 
   ```
