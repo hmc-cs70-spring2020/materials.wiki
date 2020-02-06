@@ -2,7 +2,7 @@
 
 Animation is a medium in which successive still images are rapidly presented in order to give viewers the impression of smooth movements. To understand how this works, imagine being presented with a still photograph of an object in motion. Then, a short while later, imagine you were shown another image of the same motion in progress (and then another, and another). As the delay between photographs decreased, the motion would begin to appear smooth: it would be as if you were watching the original motion itself rather than a series of snapshots. The point at which a viewer perceives smooth motion from successive still images is known as the *flicker fusion threshold*. It occurs for most humans when these images (known as *frames*) are presented at a rate of about 10-15 still images per second.
 
-Frames may be drawn directly onto celluloid (cel animation), photographed (as in plasticine or clay animation) or drawn (i.e., *rendered*) with computers. Typical frame rates range from around 10 frames per second (fps) for claymation to 24 or higher for computer animation.
+Frames may be drawn directly onto celluloid (cel animation), photographed (as in plasticine or clay animation), or drawn (i.e., *rendered*) with computers. Typical frame rates range from around 10 frames per second (fps) for claymation to 24 or higher for computer animation.
 
 
 ## Implementation Details
