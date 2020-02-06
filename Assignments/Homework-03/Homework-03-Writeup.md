@@ -29,7 +29,7 @@ We suggest focusing specifically on the following sections of the textbook, [*C+
 * Section 8.2 to better understand the file-reading code in the starter code
 * This page about [[Makefiles|Makefiles]]
 
-You may also wish to refer to Chapter 1.2 from the [CS70 Textbook](https://github.com/MatthewCalligaro/CS70Textbook) and the [compilation case study](https://github.com/MatthewCalligaro/CS70Textbook/tree/master/compilation), which contains multiple examples of Makefiles.
+You may also wish to refer to Chapter 1.3 from the [CS70 Textbook](https://github.com/MatthewCalligaro/CS70Textbook) and the [compilation case study](https://github.com/MatthewCalligaro/CS70Textbook/tree/master/compilation), which contains multiple examples of Makefiles.
 
 In this assignment will begin grading your code more strictly on style. Please read one (or both) of the following documents on style:
 
