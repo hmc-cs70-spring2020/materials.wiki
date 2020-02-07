@@ -22,7 +22,7 @@ To create a `VideoWriter`, we will need to be ready to tell `opencv` how big we 
 **Create and use a `VideoWriter`object:**
 * Create a `VideoWriter` object called `vw`, using the `VideoWriter` class's default constructor. 
 
-* Call `vw`'s `open` member function. `open` takes four parameters: the name of the file to write to (which is one of the arguments to `generateMovie`, the codec to use to encode the video, the frame rate to use in generating the video (which is the other argument to `generateMovie`, and the `Size` of the movie. 
+* Call `vw`'s `open` member function. `open` takes four parameters: the name of the file to write to (which is one of the arguments to `generateMovie`), the codec to use to encode the video, the frame rate to use in generating the video (which is the other argument to `generateMovie`), and the `Size` of the movie. 
 
 * Write code to repeatedly do the following: 
     * Call `addFrame` with your `VideoWriter` object,
