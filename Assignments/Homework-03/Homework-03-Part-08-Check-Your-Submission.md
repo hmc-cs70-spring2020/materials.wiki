@@ -8,7 +8,7 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Check idioms.** Confirm that you have followed all of the [[CS70 idioms|CS70-Idioms]] highlighted for HW3.  Most students lose points on this assignment for not following the **member initialization list** idiom, so pay extra close attention to [[idiom 4.1|CS70-Idioms#41-prefer-member-initialization-list]]. 
 
-- **Check commenting.** Confirm that you have followed the [[CS70 commenting guidelines|Commenting]].
+- **Check commenting.** Confirm that you have followed the [[CS70 commenting guidelines|Commenting]].  Make sure that you are both adding *implementation comments* and updating the *interface comments* according to these expectations.  **To receive full points, you must update the provided interface comments so that they satisfy the commenting guidelines**.  
 
 - **Check if code works.** Confirm that your code compiles *in Docker* with no errors or warnings. (Run `make clean` and then `make our-movie` to force everything to recompile.) Re-run `cpplint` if you have to make changes to eliminate warnings.
 
