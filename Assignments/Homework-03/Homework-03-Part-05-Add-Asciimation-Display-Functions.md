@@ -38,10 +38,10 @@ To implement this function:
 
 * **Create some variables** that will be helpful later: 
 
-```
-    Scalar backgroundColor = Scalar(0,0,0);
-    Scalar textColor = Scalar(255,255,255);
-    float textScaling = 1.0;
+```C++
+    const Scalar backgroundColor = Scalar(0,0,0);
+    const Scalar textColor = Scalar(255,255,255);
+    const float textScaling = 1.0;
 ```
 
   The two colors are in `BGR` format: the first number represents the amount of blue, from 0 to 255. The second number gives the amount of green, and the third number gives the amout of red. The colors above will create a black background with white text. 
@@ -66,7 +66,7 @@ To implement this function:
 
 ## Hints
 * Here's an example of making a `string` out of a `char`:
-```
+```C++
   char c = 's';
   string cStr = string(1, c);
 ```
