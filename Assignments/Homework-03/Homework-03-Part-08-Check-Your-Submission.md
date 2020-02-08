@@ -14,7 +14,7 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Check if you've committed and pushed**. Make sure that there aren't any modified files in your local repository that haven't been committed/pushed. Make sure that you've included your new sprite text file if you created one for the extension. Also make sure that you do *not* include `our-movie.mp4` or the `our-movie` executable.
 
-- **Submit to Gradescope.** To turn in your assignment, submit your code on Gradescope via GitHub Classroom. 
+- **Submit to Gradescope.** To turn in your assignment, submit your code on Gradescope via GitHub Classroom. **Make sure you add your partner. We will grade you on indicating your partner on Gradescope.**
 
 ## Helpful Hints
 
