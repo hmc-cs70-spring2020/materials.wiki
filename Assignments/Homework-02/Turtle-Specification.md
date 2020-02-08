@@ -1,11 +1,7 @@
-Public interface for the CS70 Turtle class, which provides an interface similar to the Python `Turtle`, but for generating embroidery pattern files. 
+# CS70 Turtle Class Interface
 
-Quick jump to:
-* [[Functions for setting/getting properties of Turtle|Turtle-Specification#functions-for-setting-properties-of-turtle]]
-* [[Functions for moving the Turtle|Turtle-Specification#functions-for-moving-the-turtle]]
-* [[Functions for turning the Turtle|Turtle-Specification#functions-for-turning-the-turtle]]
-* [[Functions for Drawing Text|Turtle-Specification#functions-for-drawing-text]]
-* [[Utility functions|Turtle-Specification#utility-functions]]
+
+Public interface for the CS70 Turtle class, which provides an interface similar to the Python `Turtle`, but for generating embroidery pattern files. 
 
 
 ## Constructors, destructors
@@ -39,7 +35,10 @@ When satin stitch is on, this sets the *width* of the satin stitch.
 Enables satin stitch mode. 
 When satin stitch is on, the Turtle will move side to side, creating the effect of a wider line of thread. `delta` determines how far forward the `Turtle` moves between each stitch, and the `Turtle`'s step size determines the stitch width: 
 
-[[/Assignments/Homework-02/satin_example.png]]
+<!-- [[/Assignments/Homework-02/satin_example.png]]
+ -->
+
+![This is the caption](satin_example.png)
 
 ---
 
