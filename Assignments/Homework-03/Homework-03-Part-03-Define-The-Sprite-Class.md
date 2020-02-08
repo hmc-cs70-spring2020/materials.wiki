@@ -15,7 +15,7 @@ The `Sprite` class has the following public data members:
 
 along with one private data member that **you'll need to add**:
 
-* An array of characters of length `SPRITE_WIDTH * SPRITE_HEIGHT` called `contents_` that holds the contents of the image.
+* An array of characters of length `SPRITE_WIDTH * SPRITE_HEIGHT` called `contents_` that holds the contents of the image.  This array should exist directly inside of the `Sprite` object; it should not be allocated with the `new` keyword.
 
 To build our asciimations, non-Sprite objects will need to be able to read the contents of our sprites. That information is stored in a private data member, which is good—it means that other objects can't change it unless we let them! We will provide access to the contents through the public `getCharAt(int row, int col)` member function that returns the `cth` character in the `r th` row of the sprite’s character array.
 
