@@ -2,43 +2,46 @@ One goal of CS70 is to teach professional coding practices.  Nearly all language
 
 In CS70, we will hold you accountable for abiding by the following set of C++ idioms.  You may disagree with some of them, but we ask that you follow them for the code that you write in this class.  (This will be good practice, since in industry, you will likely find yourself required to follow coding practices that you may not agree with).  **Each numbered item below corresponds to a potential point deduction in Gradescope**, so it is in your best interest to treat this page as a checklist to review before submitting each assignment.  
 
-Throughout the semester, we will continue to update this page with more idioms as they become relevant to the material you learn.  
+This page contains all of the idioms that you will need throughout the entire semester.  For the early homeworks, not all of these will be relevant (for example, you do not write any classes or iterators in hw2).  The following list highlights the relevant idioms for each homework, and will be updated every week. 
+* **HW2**: Section 1 (General) and Section 2 (Conciseness).
+* **HW3**: Section 1 (General), Section 2 (Conciseness), and Section 4 (Classes), although 4.4 is not relevant for this assignment.  For this assignment only, we will not enforce 1.4 (Prefer `size_t` to `int`) since many non-negative variables must be compared frequently to `int`s.  Comparing a `size_t` to an `int` in some cases will cause a compiler warning without a static cast, and since we have not talked about static casts yet, it is alright if you use `int` instead of `size_t` for this week.
 
 # Contents
 
-General
-1. [Prefer pre-increment over post-increment](CS70-Idioms#1-prefer-pre-increment-over-post-increment)
-2. [Prefer for loops over while loops](CS70-Idioms#2-prefer-for-loops-over-while-loops)
-3. [Avoid magic numbers](CS70-Idioms#3-avoid-magic-numbers)
-4. [Prefer `size_t` to `int` for non-negative integers](CS70-Idioms#4-prefer-size_t-to-int-for-non-negative-integers)
+### 1. General
+1. [Prefer pre-increment over post-increment](CS70-Idioms#11-prefer-pre-increment-over-post-increment)
+1. [Prefer for loops over while loops](CS70-Idioms#12-prefer-for-loops-over-while-loops)
+1. [Avoid magic numbers](CS70-Idioms#13-avoid-magic-numbers)
+1. [Prefer `size_t` to `int` for non-negative integers](CS70-Idioms#14-prefer-size_t-to-int-for-non-negative-integers)
+1. [Use header guards](CS70-Idioms#15-use-header-guards)
 
-Conciseness 
-1. [Avoid excessive unnecessary variables](CS70-Idioms#1-avoid-excessive-unnecessary-variables)
-2. [Avoid unnecessary conditionals](CS70-Idioms#2-avoid-unnecessary-conditionals)
-3. [Avoid duplicate code between cases](CS70-Idioms#3-avoid-duplicate-code-between-cases)
-4. [Avoid dead code](CS70-Idioms#4-avoid-dead-code)
-5. [Avoid unused variables](CS70-Idioms#5-avoid-unused-variables)
+### 2. Conciseness 
+1. [Avoid excessive unnecessary variables](CS70-Idioms#21-avoid-excessive-unnecessary-variables)
+1. [Avoid unnecessary conditionals](CS70-Idioms#22-avoid-unnecessary-conditionals)
+1. [Avoid duplicate code between cases](CS70-Idioms#23-avoid-duplicate-code-between-cases)
+1. [Avoid dead code](CS70-Idioms#24-avoid-dead-code)
+1. [Avoid unused variables](CS70-Idioms#25-avoid-unused-variables)
 
-Pointers
-1. [Prefer `[]` notation](CS70-Idioms#1-prefer--notation)
-2. [Prefer `->` notation](CS70-Idioms#2-prefer---notation) 
+### 3. Pointers
+1. [Prefer `[]` notation](CS70-Idioms#31-prefer--notation)
+1. [Prefer `->` notation](CS70-Idioms#32-prefer---notation) 
 
-Classes
-1. [Prefer member initialization list](CS70-Idioms#1-prefer-member-initialization-list)
-2. [Avoid unnecessary `this` keywords](CS70-Idioms#2-avoid-unnecessary-this-keywords) 
-3. [Label methods `const` when applicable](CS70-Idioms#3-label-methods-const-when-applicable)
-4. [Implement `!=` with `==`](CS70-Idioms#4-implement--with-)
-5. [Prefer synthesized methods when applicable](CS70-Idioms#5-prefer-synthesized-methods-when-applicable)
-6. [Avoid explicitly calling operators and destructors](CS70-Idioms#6-avoid-explicitly-calling-operators-and-destructors)
+### 4. Classes
+1. [Prefer member initialization list](CS70-Idioms#41-prefer-member-initialization-list)
+1. [Avoid unnecessary `this` keywords](CS70-Idioms#42-avoid-unnecessary-this-keywords) 
+1. [Label methods `const` when applicable](CS70-Idioms#43-label-methods-const-when-applicable)
+1. [Implement `!=` with `==`](CS70-Idioms#44-implement--with-)
+1. [Prefer synthesized methods when applicable](CS70-Idioms#45-prefer-synthesized-methods-when-applicable)
+1. [Avoid explicitly calling operators and destructors](CS70-Idioms#46-avoid-explicitly-calling-operators-and-destructors)
 
-Iterators
-1. [Use standard template aliases](CS70-Idioms#1-use-standard-template-aliases)
-2. [Implement `operator->` with `operator*`](CS70-Idioms#2-implement-operator--with-operator)
+### 5. Iterators
+1. [Use standard template aliases](CS70-Idioms#51-use-standard-template-aliases)
+1. [Implement `operator->` with `operator*`](CS70-Idioms#52-implement-operator--with-operator)
 
 
 
-# General
-## 1. Prefer pre-increment over post-increment
+# 1. General
+## 1.1 Prefer pre-increment over post-increment
 
 In C++, we can either *pre-increment* a variable by placing `++` in front (such as `++x`) or *post-increment* a variable by placing `++` after (such as `x++`).  Both increase the variable by 1, but pre-increment returns the incremented variable and post-increment returns the value before the variable was incremented.  
 
@@ -57,7 +60,7 @@ cout << x++ << endl; // this will set x to 43 but print "42"
 Most of the time (such as in for loops), we only care about incrementing the variable and do not care about the value returned.  When both pre-increment and post-increment have the desired effect, **we should use pre-increment because it is more efficient** (it takes 1 hardware instruction rather than 2).  We also prefer pre-increment to `+= 1`.  
 
 
-## 2. Prefer for loops over while loops
+## 1.2 Prefer for loops over while loops
 In many looping scenarios, we need a variable that changes each time the loop is run and determines when to terminate the loop.  Consider the following two approaches for printing 0 through 4.
 
 ```C++
@@ -106,13 +109,13 @@ void printTwoVectors(list<int> l1, list<int> l2) {
 ```
 
 
-## 3. Avoid magic numbers
+## 1.3 Avoid magic numbers
 If your code requires a specific literal value (such as a particular number or string), you should usually **store the value as a constant rather than using the literal directly in your code**.  Not only does this make it easier to change the value in the future, it allows you to give the constant a meaningful name which helps provide the reader with context.
 
 In general, we declare a constant in the `.hpp` file of a class, but if it is only need in a particular function, it may make sense to declare the constant at the beginning of the function body.  
 
 
-## 4. Prefer `size_t` to `int` for non-negative integers
+## 1.4 Prefer `size_t` to `int` for non-negative integers
 In C++, the `int` data type can store integers (both positive and negative), while the `size_t` datatype is *unsigned* and can only store non-negative integers (0 and up).  **When a variable should never be negative, and should never be compared to a variable that can be negative, we make it of type `size_t`** to indicate to the reader that the value will never be negative.
 
 Because `size_t` is unsigned, if you ever try to set a `size_t` variable to a negative number, it will underflow and give you a very large positive number.
@@ -122,10 +125,26 @@ size_t x = 0;
 --x; // x is now the largest possible positive number
 ```
 
+## 1.5 Use header guards
+On its own, `#include` has the danger of including the same code multiple times.  To prevent this, **we should place a header guard at the top of every `.hpp` file** (except for `-private.hpp` files when templating).  A header guard makes sure that a file is only included once by defining a unique variable associated with each file.  For example, if we have a file `sheep.hpp`, we should structure the file as follows. 
+
+```C++
+#ifndef SHEEP_HPP_
+#define SHEEP_HPP_
+
+// (Contents of sheep.hpp)
+
+#endif  // SHEEP_HPP_
+```
+
+This will define the preprocessor macro `SHEEP_HPP_` the first time that we include `sheep.hpp`, and then use the existence of that variable to avoid including `sheep.hpp` a second time if it is included again.  For this to work, must use a unique preprocessor macro name for each `.hpp` file, so it is idiomatic to use the path and name of the file.
+
+You can see a more detailed explanation of header guards in chapter 1.3 of the [CS70 Textbook](https://github.com/MatthewCalligaro/CS70Textbook).
 
 
-# Conciseness 
-## 1. Avoid excessive unnecessary variables
+
+# 2. Conciseness 
+## 2.1 Avoid excessive unnecessary variables
 In C++, we strive for clear and concise code and avoid unnecessary "bloat" which can distract the reader.  Consider the following two approaches for calculating Euclidean distance:
 
 ```C++
@@ -145,7 +164,7 @@ The `xSquared` and `ySquared` variables in the first approach are completely unn
 In some cases, however, an unnecessary temporary variable can add clarity by distilling out an intermediate result.  This idiom is more subjective, so you will need to use your best judgement when reviewing your code.  We will only take off points in truly egregious cases such as the provided example. 
 
 
-## 2. Avoid unnecessary conditionals
+## 2.2 Avoid unnecessary conditionals
 Unnecessary conditional statements hinder code readability and can significantly reduce performance due to [branch prediction](https://en.wikipedia.org/wiki/Branch_predictor), which you will learn more about in CS105.  Thus, you should usually **use conditional statements only when they are required for the correct execution of your code**.
 
 Below, we discuss a number of common pitfalls involving unnecessary conditionals. 
@@ -236,7 +255,7 @@ if (verbose) {
 ```
 
 
-## 3. Avoid duplicate code between cases
+## 2.3 Avoid duplicate code between cases
 Often times, a function will consist of multiple cases.  Some work will be unique to each case, while other work must be done for all cases.  We should always **factor out shared work so that the code doing this work is only written once**.
 
 For example, suppose that the `Sheep` class has a `birthday` method which celebrates the sheep's birthday.  The method will always increment the sheep's age and takes the parameter `likesCake` indicating whether they should eat cake or ice cream.
@@ -267,7 +286,7 @@ void Sheep::birthday(bool likesCake) {
 Shared work does not have to be an exact copy across the cases; sometimes, the shared work looks different in each case but can be rewritten in a more general way that can be executed outside of the cases.
 
 
-## 4. Avoid dead code
+## 2.4 Avoid dead code
 Dead code is code which can never be run.  **We should always remove dead code since it can confuse the reader and does not affect the behavior of our program**.  
 
 Here are two examples of dead code. 
@@ -290,7 +309,7 @@ if (x > 0 && x < 0) { // This condition will never evaluate to true
 ```
 
 
-## 5. Avoid unused variables
+## 2.5 Avoid unused variables
 An unused variable is a variable which is never read from and therefore does not affect the behavior of our program.  We should **always remove unused variables** because they can confuse the reader and distract from the purpose of our program.  Even if you write to a variable, it is still unused if you never read from it.  Depending on the settings we use, the compiler will often identify unused variables with a warning.
 
 In the following example, `x` and `y` are unused variables and should be removed
@@ -311,8 +330,8 @@ int main() {
 
 
 
-# Pointers
-## 1. Prefer `[]` notation
+# 3. Pointers
+## 3.1 Prefer `[]` notation
 If `p` is a pointer and `n` is an integral datatype (such as `int` or `size_t`), then `p[n]` is syntactic sugar for `*(p + n)`.  In C++, all arrays are pointers, so this is especially helpful for accessing the `n`th element of an array.  We should **use [] notation instead of pointer math whenever applicable**.
 
 ```C++
@@ -326,7 +345,7 @@ cout << sheep[2] << endl;
 ```
 
 
-## 2. Prefer '->' notation
+## 3.2 Prefer '->' notation
 Suppose that `p` is a pointer to an object with public member function `foo()` and public member variable `x`.  Then, `p->foo()` is syntactic sugar for `(*p).foo()` and `p->x` is syntactic sugar for `(*p).x`.  We should **use arrow notation whenever applicable**.
 
 ```C++
@@ -341,8 +360,8 @@ shawn->pet();
 
 
 
-# Classes
-## 1. Prefer member initialization list
+# 4. Classes
+## 4.1 Prefer member initialization list
 When we initialize an object in C++, all of its data member need to be initialized as well.  We specify the value to which each variable is initialized in the member initialization list of our object's constructor.  Any data member not in the member initialization list is initialized with its default constructor.  
 
 Any time we refer to a member variable in the body of the constructor, the variable is in its *use* phase.  Therefore, if we set the variable in the body of the constructor, we really are setting it twice: first, we default initialize it to the *wrong* value, then update it to the correct value.  When we use the member initialization list, we set the variable to the correct value the first time.  For this reason, we should **always use the member initialization list to initialize member variables rather than setting them in the body of the constructor**.  
@@ -390,7 +409,7 @@ Barn::Barn(string name, size_t age) :
 Notice that in Approach 1, we default initialized `sheep_`, meaning that we called the `Sheep` default constructor.  If the `Sheep` class did not have a default constructor, it would have caused an error!  This is another advantage of the member initialization list — it allows us to initialize data members that do not have a default constructor.  
 
 
-## 2. Avoid unnecessary `this` keywords
+## 4.2 Avoid unnecessary `this` keywords
 When you are inside of an object in C++, the `this` keyword is a *pointer* to the object.  In other languages like Java and C#, it is idiomatic to use always use the `this` keyword when referring to member methods and variables.  However, in C++, the idiom is to **only use the `this` keyword when necessary, and not when referring to member methods and variables**.
 
 In the following example, both of the `this` keywords are superfluous; we should simply write `insert(length_)`.  
@@ -406,7 +425,7 @@ if (*this == rhs)
 ```
 
 
-## 3. Label methods `const` when applicable
+## 4.3 Label methods `const` when applicable
 When we label a member method as `const`, it promises that the method will not change any of the data members of the object.  It allows us to call that method on `const` instances of the object (such as a `const` reference to the object).  We should **always label a member method as `const` if it does not change any data members**.  
 
 We need to label both the *method declaration* in the `.hpp` and the *method definition* in the `.cpp`.  For example, suppose that our class has a `size()` member method which returns the private data member `size_` without modifying it.
@@ -422,7 +441,7 @@ size_t size() const {
 ```
 
 
-## 4. Implement `!=` with `==`
+## 4.4 Implement `!=` with `==`
 If a class supports `operator==` and `operator!=`, they should always return the opposite value (if `a == b` evaluates to `true`, then `a != b` should evaluate to `false`, and vice versa).  To avoid code duplication, we should **always implement `!=` by calling `==` and negating the result**.  Here is an example for the `Sheep` class. 
 
 ```C++
@@ -434,7 +453,7 @@ bool operator!=(const Sheep& other) const {
 We use `*this` to get a reference to ourself since `this` is a pointer.
 
 
-## 5. Prefer synthesized methods when applicable
+## 4.5 Prefer synthesized methods when applicable
 The compiler can create synthesized versions of the following methods:
 
 1. **Default Constructor** (`Class() = default`): The synthesized default constructor default constructs all private data members.  
@@ -485,7 +504,7 @@ class Sheep {
 ```
 
 
-## 6. Avoid explicitly calling operators and destructors
+## 4.6 Avoid explicitly calling operators and destructors
 In C++, we can define how certain symbols (such as `*` and `==`) act on objects of our class by implementing the corresponding operator method (such as `operator*` and `operator==`).  The operator method is then called whenever we use the corresponding symbol on the object.  For example, `a == b` will call `operator==` of `a` with `b` as the parameter.  We should **always call operators by using the corresponding symbol rather than explicitly calling the operator**.  For example, we should *not* write `a.operator==(b)`, even though it has the exact same behavior as `a == b`.  
 
 Here are some examples which explicitly and implicitly use different operators.
@@ -516,8 +535,8 @@ delete timmy;     // the Sheep's destructor is implicitly called when we delete 
 
 
 
-# Iterators
-## 1. Use standard template aliases
+# 5. Iterators
+## 5.1 Use standard template aliases
 When creating an iterator, we should include certain aliases so that it can interface with the Standard Template Library (STL).  The following example shows these aliases for a forward iterator over a data structure containing `strings` (such as the iterator for `TreeStringSet`).
 
 ```C++
@@ -540,7 +559,7 @@ pointer operator->() const;
 ```
 
 
-## 2. Implement `operator->` with `operator*`
+## 5.2 Implement `operator->` with `operator*`
 For an iterator, `operator*` returns the value to which the iterator currently points and `operator->` returns the address of that value.  Because the result of `operator->` is directly dependent on the result of `operator*`, **we should always implement `operator->` for iterators by leveraging `operator*`**.
 
 Suppose that we are writing the iterator for the `Foo` class.  We can implement `operator->` as follows.

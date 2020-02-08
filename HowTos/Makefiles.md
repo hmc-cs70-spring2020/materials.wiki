@@ -1,4 +1,4 @@
-Manually running the compiler and linker at the command-line gets quite tedious. It’s also quite easy to make mistakes (i.e., recompile and not relink, or vice versa, or recompile the wrong parts). Fortunately, we can use a tool called `make` to automate much of this work.
+Manually running the compiler and linker at the command-line gets quite tedious. It’s also quite easy to make mistakes (e.g. recompile and not relink, or vice versa, or recompile the wrong parts). Fortunately, we can use a tool called `make` to automate much of this work.
 
 To tell `make` what to do, we create a configuration file named Makefile. A Makefile lets you specify rules of the form "if any of these ‹dependencies› change, then ‹target› needs to be updated by running one or more ‹commands›." For example, here is a Makefile that will compile Homework 3's segfaultGenerator code:
 ```
@@ -25,7 +25,7 @@ Make is smart in two ways:
 
 There are a couple of tricks to getting your Makefile working:
 * It's impossible to see in the example, but every `‹command›` line in the `Makefile` must start with a literal "tab" character! If you try to use 8 space characters instead of one tab character, your Makefile will not work at all. Thus, Makefiles are exempt from the usual CS 70 rule that you should indent using spaces rather than tab characters.
-* Of course, you also need to get the dependencies right. In general, a `.o` file will depend on the corresponding `.cpp` file and any user-written header files that `.cpp` file includes. Similarly, a runnable program like `shuffle` will depend on the `.o` files to be linked.
+* Of course, you also need to get the dependencies right. In general, a `.o` file will depend on the corresponding `.cpp` file and any user-written header files that `.cpp` file includes (and any header files they include and so on...). Similarly, a runnable program like `shuffle` will depend on the `.o` files to be linked.
 
 ## Phony Targets
 

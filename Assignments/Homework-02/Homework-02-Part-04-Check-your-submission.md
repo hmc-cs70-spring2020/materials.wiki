@@ -8,6 +8,8 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Check your idioms**.  Make sure that your code follows all of the [[CS70 idioms|CS70-Idioms]].
 
+- **Check your commenting**.  Make sure that your comments abide by the expectations set in the [[Commenting|Commenting]] wiki.
+
 - **Turn in code that compiles**. Confirm that your code compiles in the docker image with no errors or warnings. (Re-run `cpplint` if you made changes.)
 
 - **Submit all required files**. Run `git status` in your source directory and review the output. Make sure that there aren't any modified files in your local working copy that haven't been committed/pushed.
