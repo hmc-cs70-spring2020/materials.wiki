@@ -3,13 +3,13 @@ Manually running the compiler and linker at the command-line gets quite tedious.
 To tell `make` what to do, we create a configuration file named Makefile. A Makefile lets you specify rules of the form "if any of these ‹dependencies› change, then ‹target› needs to be updated by running one or more ‹commands›." For example, here is a Makefile that will compile Homework 3's segfaultGenerator code:
 ```
 generateSegfault: generateSegfault.o helloSayer.o
-	clang++ -o generateSegfault -g -std=c++11 -pedantic -Wall -Wextra generateSegfault.o helloSayer.o
+	clang++ -o generateSegfault -g -std=c++1z -pedantic -Wall -Wextra generateSegfault.o helloSayer.o
 
 generateSegfault.o: generateSegfault.cpp helloSayer.hpp
         clang++ -c -g -std=c++1z -pedantic -Wall -Wextra generateSegfault.cpp
 
 helloSayer.o: helloSayer.cpp helloSayer.hpp
-	clang++ -c -g -std=c++11 -pedantic -Wall -Wextra helloSayer.cpp
+	clang++ -c -g -std=c++1z -pedantic -Wall -Wextra helloSayer.cpp
 ```
 
 Each section of the Makefile has the form
@@ -39,13 +39,13 @@ We can add these phony targets to the Makefile above:
 all: generateSegfault
 
 generateSegfault: generateSegfault.o helloSayer.o
-	clang++ -o generateSegfault -g -std=c++11 -pedantic -Wall -Wextra generateSegfault.o helloSayer.o
+	clang++ -o generateSegfault -g -std=c++1z -pedantic -Wall -Wextra generateSegfault.o helloSayer.o
 
 generateSegfault.o: generateSegfault.cpp helloSayer.hpp
         clang++ -c -g -std=c++1z -pedantic -Wall -Wextra generateSegfault.cpp
 
 helloSayer.o: helloSayer.cpp helloSayer.hpp
-	clang++ -c -g -std=c++11 -pedantic -Wall -Wextra helloSayer.cpp
+	clang++ -c -g -std=c++1z -pedantic -Wall -Wextra helloSayer.cpp
 
 clean:
 	rm -rf *.o generateSegfault
@@ -65,7 +65,7 @@ We can update our Makefile from above to include variables:
 
 ```
 CXX = clang++
-CXXFLAGS = -g -std=c++11 -pedantic -Wall -Wextra
+CXXFLAGS = -g -std=c++1z -pedantic -Wall -Wextra
 
 generateSegfault: generateSegfault.o helloSayer.o
 	$(CXX) -o generateSegfault $(CXXFLAGS) generateSegfault.o helloSayer.o
@@ -91,7 +91,7 @@ We can update our Makefile from above to make use of these special macros:
 
 ```
 CXX = clang++
-CXXFLAGS = -g -std=c++11 -pedantic -Wall -Wextra
+CXXFLAGS = -g -std=c++1z -pedantic -Wall -Wextra
 
 generateSegfault: generateSegfault.o helloSayer.o
 	$(CXX) -o $@ $(CXXFLAGS) $^
