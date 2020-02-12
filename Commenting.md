@@ -16,7 +16,7 @@ Before every single function declaration, you should place a multi line comment 
 double divide(double numerator, double denominator);
 ```
 
-Once we type `/**` and press enter, VS Code will automatically align the following lines.  We organize this comment with the following tags, which will turn blue in VS Code.
+Once we type `/**` and press enter, VS Code should automatically align the following lines.  We organize this comment with the following tags, which should appear blue in VS Code (although they do not always turn blue on the lab macs for some reason).
 * `\brief`: A one line description of what the function does.  **We must include this for every function**.
 * `\param <parameter name>`: Describes what a user of the function needs to know about a particular parameter they will pass in.  **We must include one of these comments for every parameter**.
 * `\returns`: Describes what the function returns.  **We must include this for every function that does not return `void`**.
