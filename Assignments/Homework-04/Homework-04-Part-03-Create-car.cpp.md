@@ -21,7 +21,6 @@ bool Car::isFull() {
 As you do so, think about what a good temporary return value would be, depending on the return type of the function. Do all of the function stubs actually need to return something?
 
 1. `Car::Car()`
-1. `Car::~Car()`
 1. `size_t Car::getUsage()` 
 1. `bool Car::isEmpty()`
 1. `bool Car::isFull()`

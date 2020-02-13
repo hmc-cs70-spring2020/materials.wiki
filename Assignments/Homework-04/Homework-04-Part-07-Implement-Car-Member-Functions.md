@@ -21,61 +21,44 @@ A full car with capacity 4 will look like this:
 ```
 [x][x][x][x]~
 ```
+## Implementation Steps
 
-## Implement the `Car` default constructor
+### Implement the `Car` default constructor
 
-Your `Car` constructor should allocate and initialize space for `bins_` if that's necessary for the type you gave `bins_` in your `car.hpp`. If applicable, should this happen in the body of the constructor or before the body of the constructor in the member initialization list?
+<!--Your `Car` constructor should allocate and initialize space for `bins_` if that's necessary for the type you gave `bins_` in your `car.hpp`. If applicable, should this happen in the body of the constructor or before the body of the constructor in the member initialization list?-->
 
-Your constructor should also initialize the value of `binsInUse_` to be `0`.
+Your constructor should  initialize the value of `binsInUse_` to be `0`.
 
 Your `Car` constructor should then iterate over `bins_` and set them all to `false`, indicating that the car's bins are all empty.
 
-
+<!--
 ## Implement the `Car` destructor
 
 If necessary for the way you chose to represent `bins_`, you should implement your car destructor `Car::~Car()` so that it cleans up the memory that the constructor allocated for `bins_`. 
+-->
 
-## Test that your code still compiles
+### Implement functions that describe bin status
 
-Before continuing further, it is a good idea to check that your code still compiles with your Makefile.
+1. The `Car::getUsage()` function should return the current value of `binsInUse_`.
 
-## Implement the `Car::getUsage()` function
+1. The `Car::isFull()` function should return `true` if and only if the number of bins in use is equal to the car capacity. Otherwise it should return `false`. Think about how to write this function so that you do not use unnecessary conditional statements.
 
-The `Car::getUsage()` function should return the current value of `binsInUse_`.
+1. The `Car::isEmpty()` function should return `true` if and only if the number of bins in use is equal to zero. Otherwise it should return `false`. Think about how to write this function so that you do not use unnecessary conditional statements.
 
-## Implement the `Car::isFull()` function
+*Before continuing further, it is a good idea to check that your code still compiles with your Makefile!*
 
-The `Car::isFull()` function should return `true` if and only if the number of bins in use is equal to the car capacity. Otherwise it should return `false`. Think about how to write this function so that you do not use unnecessary conditional statements.
 
-## Implement the `Car::isEmpty()` function
+### Implement functions to add and remove packages
 
-The `Car::isEmpty()` function should return `true` if and only if the number of bins in use is equal to zero. Otherwise it should return `false`. Think about how to write this function so that you do not use unnecessary conditional statements.
+1. The `Car::addPackage()` should first check if the car is not full, and then set the first `false` position of `bins_` to be `true`, simulating the addition of a package. This should also increment the value of `binsInUse_`.
+Hint: To find the location of the first `false` value, do you need to write a loop? How could the value of `binsInUse_` help?
 
-## Test that your code still compiles
+1. The `Car::removePackage()` should first check if the car is not empty, and then set the last `true` position of `bins_` to be `false`, simulating the removal of a package. This should also decrement the value of `binsInUse_`.
+Hint: Similar to above, to find the location of the last `true` value, do you need to write a loop?<!--, or can you use the value of `binsInUse_` to know where it is? When doing so, does it make more sense to update `binsInUse_` before or after you update the `bins_` array?-->
 
-Before continuing further, it is a good idea to check that your code still compiles with your Makefile.
+*Before continuing further, it is a good idea to check that your code still compiles with your Makefile.*
 
-## Implement the `Car::addPackage()` function
-
-The `Car::addPackage()` should first check if the car is not full, and then set the first `false` position of `bins_` to be `true`, simulating the addition of a package. 
-
-This should also increment the value of `binsInUse_`.
-
-To find the location of the first `false` value, do you need to write a loop, or can you use the value of `binsInUse_` to know where it is? 
-
-## Implement the `Car::removePackage()` function
-
-The `Car::removePackage()` should first check if the car is not empty, and then set the last `true` position of `bins_` to be `false`, simulating the removal of a package. 
-
-This should also decrement the value of `binsInUse_`.
-
-To find the location of the last `true` value, do you need to write a loop, or can you use the value of `binsInUse_` to know where it is? When doing so, does it make more sense to update `binsInUse_` before or after you update the `bins_` array?
-
-## Test that your code still compiles
-
-Before continuing further, it is a good idea to check that your code still compiles with your Makefile.
-
-## Implement the `operator<<` function
+### Implement the `operator<<` function
 
 By implementing the `operator<<` you can pass a car to any kind of `<<` output stream operator (like `cout` or an `fstream` object for writing to files). 
 
@@ -99,9 +82,7 @@ std::ostream& operator<<(std::ostream& os, const Car& c){
 //  in a pipeline like cout << mycar << othercar << endl;
 ```
 
-## Test that your code still compiles
-
-Before continuing further, it is a good idea to check that your code still compiles with your Makefile.
+*Before continuing further, it is a good idea to check that your code still compiles with your Makefile.*
 
 ## To complete this part of the assignment
 

@@ -2,17 +2,19 @@
 
 We have provided you with a file `main.cpp` that uses the `Car` and `Train` classes by including `car.hpp` and `train.hpp`. This file contains several test functions that you can call to make sure that your `Car` and `Train` classes are working as desired. In this step, you will write a `Makefile` to compile and link everything.
 
-## Planning your Makefile
+You may want to refer back to the [[Wiki page on Makefiles|Makefiles]]
 
-This assignment does not make use of any special libraries that need to be linked against. 
+## Start your Makefile
 
-Rather than typing the compiler and necessary flags several time, you should create two `Makefile` variables
+Create the `Makefile` file and create two variables:
 
 ```
 CXX = clang++
 CXXFLAGS = -g -Wall -Wextra -pedantic -std=c++1z
 ```
 
+This assignment does not make use of any special libraries that need to be linked against. 
+<!--
 As you write the `Makefile`, keep in mind that 
 
 1. `car.hpp` is a header file that does not include any other files that you are writing.
@@ -20,8 +22,9 @@ As you write the `Makefile`, keep in mind that
 1. `train.hpp` includes `car.hpp` since a `Train` is made of `Cars`.
 1. `train.cpp` includes `train.hpp`.
 1. `main.cpp` includes `train.hpp` and `car.hpp`. Think about how this relates to the fact that `train.hpp` also includes `car.hpp`.
+-->
 
-# Writing your Makefile
+## Write your Makefile rules
 
 You are now ready to write the rules in your Makefile. You should have the following targets:
 

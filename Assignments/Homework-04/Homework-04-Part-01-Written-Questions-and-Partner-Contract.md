@@ -1,12 +1,8 @@
-# Part 1: Written Questions and Partner Contract
-
-## Background
-
 # Written Questions
 
 This assignment includes written questions that may be completed individually or with your partner. 
 
-The written questions are on GradeScope. This step is here to remind you to complete those questions.  
+The written questions are on Gradescope. This step is here to remind you to complete those questions.  
 
 # Partner Contract
 

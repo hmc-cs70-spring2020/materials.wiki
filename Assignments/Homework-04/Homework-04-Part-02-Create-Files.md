@@ -30,14 +30,17 @@ Now, inside `car.hpp`, complete the following tasks:
 
 1. Your `Car` class must contain these public member functions:
     1. A constructor `Car()` that takes no arguments
-    1. A destructor `~Car()` that takes no arguments
     1. A `void` function `addPackage()` that takes no arguments
     1. A `void` function `removePackage()` that takes no arguments
     1. A `bool` function `isEmpty()` that takes no arguments
     1. A `bool` function `isFull()` that takes no arguments
     1. A `size_t` function `getUsage()` that takes no arguments.
 
+1. Your `Car` class should explicitly state that it is using the default destructor.
+
 1. Your `Car` class should explicitly disable the copy constructor `Car(const Car& car)`.
+
+
 
 1. You should also declare a public function to print out a `Car` object. This function will take in an object used for printing to the terminal, which is an `ostream` (output stream) object and a reference to the object to be printed (in this case, a `Car`), and returns a new output stream. You have been already been using these kinds of objects; `std::cout` is an `ostream` object. By including the following line, we will define the `<<` operator for `Car` objects:
 

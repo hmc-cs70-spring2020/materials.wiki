@@ -3,32 +3,27 @@
 In this part of the assignment, you will create the interface for the `Train` class. Just like we did for the `Car` class, we will define the interface first, create stubs in the next step, and worry about the implementation after we have a proper skeleton.
 
 ## Create the `Train` header file
+### Setting up `train.hpp`
+You should now create a file named `train.hpp`. Then: 
 
-You should now create a file named `train.hpp`. 
+1. Add appropriate include guards to prevent the `Train` class from being included twice.
 
-The first thing you need to do in this file is add appropriate include guards to prevent the `Train` class from being included twice.
+1. Include `iostream` and `ostream`.
 
-You also need to include `iostream` and `ostream`.
+1. Since your `Train` will be made up of `Car`s, you should include the header file for the `Car` class.
 
-Since your `Train` will be made up of `Car`s, you should include the header file for the `Car` class.
-
-## Create an `enum` type to distinguish different types of trains
-
-Quinn wants to explore two different ways of changing the size of the train when it becomes full and needs more space to hold packages or when there is a lot of empty space in the train and it makes sense to use a smaller train.
-
+1. Create an `enum` type to distinguish different types of trains. An 'enumerated' type in C++ is declared using the keyword `enum`. It is used to create <!--This line of code creates--> a finite and ordered (enumerated) list of options that the programmer can use to distinguish different cases.
+Recall that Quinn wants to explore two different ways of changing the size of the train when it becomes full and needs more space to hold packages or when there is a lot of empty space in the train and it makes sense to use a smaller train.
 We are going to ask you to implement a simple algorithm and an improved algorithm, and so we will talk about `BASIC` trains and `SMART` trains.
-
-After the including of the `car.hpp` file, add the following line to `train.hpp`:
+After the including of the `car.hpp` file, add the following line to `train.hpp` to create the type `traintype`:
 
 ```
-enum traintype { BASIC, SMART };
+  enum traintype { BASIC, SMART };
 ```
 
-An 'enumerated' type in C++ is declared using the keyword `enum`. This line of code creates a finite and ordered (enumerated) list of options that the programmer can use to distinguish different cases. 
+### Create the Data Members 
 
-## Create the private data members of the `Train` class. 
-
-Your train class should have the following private data members:
+Your train class should have the following **private** data members:
 
 1. A `Car` pointer called `cars_` that will later be used to hold the memory address of a dynamically allocated array of `Car`s in the heap.
 
@@ -47,40 +42,29 @@ Your train class should have the following private data members:
 1. A `traintype` named `type_` to determine if the train is a `BASIC` train or a `SMART` train. It should look like this:
 
 ```
-traintype type_;
+  traintype type_;
 ```
 
-# Create the private member functions
+### Create the Member Functions
 
-You should have these private member functions for the `Train` class.
+1. You should have these **private** member functions for the `Train` class.
 
-1. A `void` function `changeSize(size_t size)` for changing the size of a train.
-
-1. A `void` function `upsizeIfNeeded()` for checking if the train needs to increase in size and then doing so if necessary.
-
-1. A `void` function `downsizeIfNeeded()` for checking if the train needs to decrease in size and then doing so if necessary.
-
-1. A `void` helper function `loadPackage()` for helping move packages onto a train when shipped or moving packaged from train to train when changing train sizes. 
+    1. A `void` function `changeSize(size_t size)` for changing the size of a train.
+    1. A `void` function `upsizeIfNeeded()` for checking if the train needs to increase in size and then doing so if necessary.
+    1. A `void` function `downsizeIfNeeded()` for checking if the train needs to decrease in size and then doing so if necessary.
+    1. A `void` helper function `loadPackage()` for helping move packages onto a train when shipped or moving packaged from train to train when changing train sizes. 
 
 
-## Create the public member functions for the functionality of a `Train`
+1. Your train class should have the following **public** functions. 
 
-Your train class should have the following `public` functions. Don't worry about the implementation of their functionality yet!
-
-1. A parameterized constructor `Train(traintype type)`.
-
-1. A destructor `~Train()`.
-
-1. You should explicitly prevent the compiler from generating a default constructor `Train()`.
-
-1. You should explicitly prevent the compiler from generating a copy constructor `Train(const Train& other)` .
-
-1. A `void` function `addPackage()` that will add a single package to the train when a package is sent.
-
-1. A `void` function `removePackage()` that will remove a single package to the train when a package is received.
-
-1. You should also declare a public function to print out a `Train` object. This function will take in an object used for printing to the terminal, which is an `ostream` (output stream) object, and a reference to the object to be printed (in this case, a `Train&`). It will return a new output stream. You have been already been using these kinds of objects; `std::cout` is an `ostream` object. By including the following line inside your class, you will be able to use the `<<` operator for `Train` objects:
-
+    1. A parameterized constructor `Train(traintype type)`.
+    1. A destructor `~Train()`.
+    1. You should explicitly prevent the compiler from generating a default constructor `Train()`.
+    1. You should explicitly prevent the compiler from generating a copy constructor `Train(const Train& other)` .
+    1. A `void` function `addPackage()` that will add a single package to the train when a package is sent.
+    1. A `void` function `removePackage()` that will remove a single package to the train when a package is received.
+    1. You should also declare a public function `operator<<` to print out a `Train` object, just like you did in `car.hpp`. You may want to refer back to your `Car` header file. Be sure to include the `operator<<` both in and outside your class declaration as you did in `car.hpp`!<!--This function will take in an object used for printing to the terminal, which is an `ostream` (output stream) object, and a reference to the object to be printed (in this case, a `Train&`). It will return a new output stream. You have been already been using these kinds of objects; `std::cout` is an `ostream` object. By including the following line inside your class, you will be able to use the `<<` operator for `Train` objects:-->
+<!--
 ```
   friend std::ostream& operator<<(std::ostream& os, const Train& t);
 ```
@@ -92,8 +76,7 @@ Now, outside of the class, after the closing curly brace, `}`, but before the th
 ```
 std::ostream& operator<<(std::ostream& os, const Train& t);
 ```
-
-To clarify, the line **inside** the class tells the `Train` class that it is OK if the `<<` operator access the private data of the class. The line **outside** of the class defines the signature and existence of the `<<` operator, which will be implemented in the next step.
+-->
 
 
 ## To complete this part of the assignment

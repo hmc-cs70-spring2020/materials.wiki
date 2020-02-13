@@ -1,6 +1,6 @@
 # Homework 4
 
-* Due date: October 9, 2019 at 11:59pm
+* Due date: February 26, 2020 at 11:59pm
 * Get the [starter code](https://classroom.github.com/g/2aLHeZ6O) from Github Classroom
 
 ## Overview
@@ -10,7 +10,7 @@ Quinn is a train engineer whose company transports packages. The train visits st
 In this scenario, Quinn must deal with the following financial concerns:
 
 1. There is a shipping charge to a customer who sends a package.
-1. Transporting a package has a handling cost, which Quinn pays for labor.
+1. Transporting a package has a handling cost, which Quinn pays for with labor.
 1. Moving packages to a new train also has a handling cost.
 
 Quinn would like you to help design a simulation that takes these concerns into consideration so that the train company can assess financial trade-offs of different train resizing protocols.
@@ -38,11 +38,11 @@ We suggest focusing specifically on the following sections of the textbook, [*C+
 
 In addition, please review our CS70 idioms that we expect you to use in your code.
 
-* [CS70 C++ Idioms](https://github.com/hmc-cs70-fall2019/Materials/wiki/CS70-Idioms)
+* [[CS70 C++ Idioms|CS70-Idioms]]
 
 You should also check out our page on using `valgrind`
 
-* [CS70 Valgrind Wiki](https://github.com/hmc-cs70-fall2019/Materials/wiki/ValgrindHowTo)
+* [[CS70 Valgrind Wiki|ValgrindHowTo]]
 
 ## Grading
 Your submission will be graded as follows:
