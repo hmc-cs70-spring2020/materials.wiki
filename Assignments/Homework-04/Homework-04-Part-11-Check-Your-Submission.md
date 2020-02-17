@@ -14,7 +14,7 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Check if you've committed and pushed**. Make sure that there aren't any modified files in your local repository that haven't been committed/pushed.  Also make sure that you do *not* include any superfluous files (compiled machine code, MacOS .DS_STORE files, etc.) that may have been accidentally added to the repository.
 
-- **Submit to gradescope.** To turn in your assignment, submit your code on gradescope via GitHub Classroom. 
+- **Submit to gradescope.** To turn in your assignment, submit your code on gradescope via GitHub Classroom. **Make sure you add your partner** to the assignment; remember that you are graded on this!
 
 ## Helpful Hints
 
