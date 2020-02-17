@@ -67,6 +67,7 @@ Your train class should have the following **private** data members:
     1. A destructor `~Train()`.
     1. You should explicitly prevent the compiler from generating a default constructor `Train()`.
     1. You should explicitly prevent the compiler from generating a copy constructor `Train(const Train& other)` .
+    1. You should explicitly prevent the compiler from generating a copy assignment operator ` Train& operator=(const Train& other)` .
     1. A `void` function `addPackage()` that will add a single package to the train when a package is sent.
     1. A `void` function `removePackage()` that will remove a single package to the train when a package is received.
     1. You should also declare a public function `operator<<` to print out a `Train` object, just like you did in `car.hpp`. You may want to refer back to your `Car` header file. Be sure to include the `operator<<` both in and outside your class declaration as you did in `car.hpp`!<!--This function will take in an object used for printing to the terminal, which is an `ostream` (output stream) object, and a reference to the object to be printed (in this case, a `Train&`). It will return a new output stream. You have been already been using these kinds of objects; `std::cout` is an `ostream` object. By including the following line inside your class, you will be able to use the `<<` operator for `Train` objects:-->
