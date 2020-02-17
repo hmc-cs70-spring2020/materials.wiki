@@ -110,7 +110,8 @@ Create a file called `smart_train_behavior` and
 
 ## To complete this part of the assignment
 
-Experiment with finding behaviors of the `BASIC` and `SMART` train that correspond to worst case inputs. 
+1. Experiment with finding behaviors of the `BASIC` and `SMART` train that correspond to worst case inputs. 
+1. Create the files `basic_worst_case_01`, `basic_worst_case_02`, and `smart_train_behavior` as described above. 
 
 ## Next step
 1. This is the last step: [[Check Your Submission and Turn in|Homework-04-Part-11-Check-Your-Submission]]

@@ -1,10 +1,16 @@
-# Background
+## Background
 
-For this assignment, we gave you very little code to start with. We only provided a `main.cpp` file. In this part of the assignment, you are going to test out your car class using the `main.cpp` file.
+For this assignment, we gave you very little code to start with. We only provided a `main.cpp` file. In this part of the assignment, you are going to test out your car class using the `main.cpp` file. You will also learn about a tool called `valgrind` to analyze memory errors.
 
-Take a look at the `main.cpp` file. There are several test functions that increase in complexity. All of them are commented out in the `main()` function. In this step, you will uncomment each of them one at a time to make sure your code does what it is supposed to do.
+Take a look at the `main.cpp` file. There are several test functions that increase in complexity. All of them are commented out in the `main()` function. In this step, you will uncomment each of the `Car` tests one at a time to make sure your code does what it is supposed to do. 
 
 `main()` takes in a command line parameter which can be an `S` or a `B` to indicate if you are using a `SMART` train or a `BASIC` train. For now, since we have not yet implemented any train functionality, we will be ignoring this parameter.
+
+## Reason about expected output in test cases
+
+Open `main.cpp` and look at the test cases that involve the `Car` (the section of code labeled `Car Testing Functions` in comments). Note how some of the tests have a comment above that describes what the expected output is. This is helpful for figuring out whether your code is working correctly when you run the tests!
+
+Not every test case is labeled with its expected output (if it generates any). You are encouraged to add to the comments for the remaining tests that are lacking this annotation; later, you'll want to do the same for the `Train` test cases. 
 
 ## Test `Car` constructor and destructor
 

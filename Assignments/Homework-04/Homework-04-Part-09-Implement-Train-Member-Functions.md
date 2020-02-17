@@ -94,8 +94,8 @@ Test that your function works by compiling and running with `valgrind`, using te
 At this point, we are going to take into account our two different train size-changing strategies. Our goal is to figure out if we need more space, and if so, use the `changeSize()` function to move all of the packages to a larger train. We have not yet implemented the `changeSize()` function, so it will actually do nothing at this point, but that is OK! 
 
 Your `upsizeIfNeeded()` function should determine if the last car on the train is full, and if so:
-1. If the train is a `BASIC` train, and if so, call `changeSize` with the current number of cars in the train **plus 1**. I.e. switch to a train with one more car.
-1. Otherwise, if the train is a `SMART` train, call `changeSize` with the current number of cars **times two**! I.e. Switch to a train that is twice the size. (We will investigate why this is the 'smart' thing to do after we get it all working.)
+1. If the train is a `BASIC` train, and if so, call `changeSize` with the current number of cars in the train **plus `Train::BASIC_SIZE_CHANGE`**. I.e. switch to a train with `BASIC_SIZE_CHANGE` more cars.
+1. Otherwise, if the train is a `SMART` train, call `changeSize` with the current number of cars **times `Train::SMART_SIZE_CHANGE`**! I.e. Switch to a train that is `SMART_SIZE_CHANGE` times the size. (We will investigate why this is the 'smart' thing to do after we get it all working.)
 
 #### Write `downsizeIfNeeded()`
 
@@ -103,33 +103,22 @@ We are again going to take into account our two different train size-changing st
 
 Your `downsizeIfNeeded()` function should **only downsize if there is more than one car**. To downsize:
 
-1. If the train is a `BASIC` train and the last car is empty, let's remove a single car by calling `changeSize()` with the current number of cars minus 1.
-1. Otherwise, if the train is a `SMART` train and the number of packages on the train (`usage_`) is **less than or equal to one fourth** of the total current package capacity of the train, let's call `changeSize()` with the current number of cars **divided by two**. I.e. switch to a train that is *half* the size when we are at *one quarter* train capacity.
+1. If the train is a `BASIC` train and the last car is empty, let's remove cars by calling `changeSize()` with the current number of cars **minus `Train::BASIC_SIZE_CHANGE`**.
+1. Otherwise, if the train is a `SMART` train and the number of packages on the train (`usage_`) is **less than or equal to `1/Train::SMART_DOWNSIZE_THRESHOLD`** of the total current package capacity of the train, let's call `changeSize()` with the current number of cars **divided by `Train::SMART_SIZE_CHANGE`**. E.g.,. switch to a train that is *half* the size when we are at *one quarter* train capacity.
 
 #### Write `changeSize()`
-Now we are finally going to be able to switch to larger or smaller trains. At this point, think about the memory model of a `Train`, the `Car`s in a train, and the `bins_`.  We strongly encourage you to draw lots of pictures! This step is going to involve some pointer manipulating. This outlined approach is not the only solution, but it is one that works. Feel free to look for alternate solutions!
+Now we are finally going to be able to switch to larger or smaller trains. An important consequence of switching trains is that there is a *handling cost* for Quinn to transfer the packages from one train to another. To correctly capture this cost, you'll see below that you'll need to use `removePackage()` and `loadPackage().`<!-- At this point, think about the memory model of a `Train`, the `Car`s in a train, and the `bins_`.  We strongly encourage you to draw lots of pictures! This step is going to involve some pointer manipulating.--> This outlined approach is not the only solution, but it is one that works. Feel free to look for alternate solutions!
 
 Your `changeSize(size_t size)` function should:
 
 1. Create a temporary pointer, say `oldCars`, that points to the same place in the heap as `cars_`.
-1. Figure out how many `Car`s you are going to need to iterate over in order to move all the packages on the current `Cars` to the `newCars`, say, `numCarsToCopy`. **Note** that computing out how many cars to copy might not be so obvious. Specifically, if there are three packages on a train with two cars, and we are using a `SMART` train, and we remove a package: 
+1. Figure out how many `Car`s you are going to need to iterate over in order to move all the packages on the current train to the new train, say, `numCarsToMove`. Depending on your approach, computing `numCarsToMove` *could* be tricky, see hints section below.
 
-```
-    [x][x][x][_]~[_][_][_][_]~
-    // remove package ...
-    [x][x][_][_]~[_][_][_][_]~
-```
-
-Then there should be a call to `changeSize()` occurring from `downsizeIfNeeded()`, because we are now at `1/4` capacity. The number of cars that will need to be copied during the downsizing is 1 and we end up with 1 car with two packages.
-
-```
-    [x][x][_][_]~
-```
-
-1. We are going to start with a fresh train, so set `cars_` to a `new` memory location on the heap allocated to hold an array of `size` cars.
-1. Set `numCars_` to be `size`.
-1. We are going to start with a fresh train, so set `usage_` to `0`.
-1. Iterate over the cars, (using `numCarsToCopy` to keep track)  and for every car in `oldCars`
+1. We are going to start with a fresh train, so:
+    - Set `cars_` to a `new` memory location on the heap allocated to hold an array of `size` cars.
+    - Set `numCars_` to be `size`.
+    - Set `usage_` to `0`.
+1. Iterate over the cars, (using `numCarsToMove` to keep track)  and for every car in `oldCars`
     - while the car is not empty
         - remove the package from the old car (call that car's `removePackage()` function)
         - load a package onto the new `cars_` of the train by calling `loadpackage()`
@@ -151,6 +140,22 @@ Compile and use valgrind with tests
 ## To complete this part of the assignment
 
 - Implement all of the `Train` functionality inside of the `train.cpp` file.
+
+## Helpful Hints
+- Computing how many cars to move might not be so obvious. Specifically, if there are three packages on a train with two cars, and we are using a `SMART` train, and we remove a package: 
+
+```
+    [x][x][x][_]~[_][_][_][_]~
+    // remove package ...
+    [x][x][_][_]~[_][_][_][_]~
+```
+
+Then there should be a call to `changeSize()` occurring from `downsizeIfNeeded()`, because we are now at `1/4` capacity. The number of cars that will need to be copied during the downsizing is 1 and we end up with 1 car with two packages.
+
+```
+    [x][x][_][_]~
+```
+
 
 ## Next Step
 

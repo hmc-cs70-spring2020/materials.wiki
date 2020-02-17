@@ -39,6 +39,12 @@ Your train class should have the following **private** data members:
 
 1. A `static const size_t` named `SHIPPING_COST` that is set to the value `4`, to indicate that Quinn makes 4 dollars for every package that is shipped by a customer.
 
+1. A `static const size_t` named `BASIC_SIZE_CHANGE` that is set to the value `1`. This indicates the *additive* increase/decrease in size for a `BASIC` train when it grows/shrinks.
+
+1. A `static const size_t` named `SMART_SIZE_CHANGE` that is set to the value `2`. This indicates the *multiplicative* increase/decrease in size for a `SMART` train when it grows/shrinks.
+
+1. A `static const size_t` named `SMART_DOWNSIZE_THRESHOLD` that is set to the value `4`. When a `SMART` train is at `capacity/SMART_DOWNSIZE_THRESHOLD`, we'll decide to remove some train cars.  
+
 1. A `traintype` named `type_` to determine if the train is a `BASIC` train or a `SMART` train. It should look like this:
 
 ```

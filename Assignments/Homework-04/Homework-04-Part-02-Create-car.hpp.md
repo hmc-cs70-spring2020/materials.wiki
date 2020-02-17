@@ -39,11 +39,14 @@ Create a new file named `car.hpp`. For now, we are only defining the data member
 
 ### Create the Member functions
 
-1. Your `Car` class should explicitly disable the copy constructor `Car(const Car& other)`.
+1. Your `Car` class should explicitly disable:
+    - The copy constructor `Car(const Car& other)`
+    - The assignment operator `Car& operator=(const Car& other)`
+
+1. Your `Car` class should state that it is using the default destructor `~Car()`.
 
 1. Your `Car` class must contain these **public** member functions:
     1. A constructor `Car()` that takes no arguments
-    1. A destructor `~Car()` that takes no arguments
     1. A `size_t` function `getUsage()` that takes no arguments
     1. A `bool` function `isEmpty()` that takes no arguments
     1. A `bool` function `isFull()` that takes no arguments
