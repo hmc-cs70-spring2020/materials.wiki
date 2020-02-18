@@ -78,6 +78,7 @@ std::ostream& operator<<(std::ostream& os, const Car& c){
 //      by sending it to the stream os. I.e. you can treat
 //      os just like cout.
 //  output a tilde ~ to os to represent the connector to the next car
+//  DO NOT stream out a newline/endl!
 //  return the output stream os so that multiple streams can be connected
 //  in a pipeline like cout << mycar << othercar << endl;
 ```
