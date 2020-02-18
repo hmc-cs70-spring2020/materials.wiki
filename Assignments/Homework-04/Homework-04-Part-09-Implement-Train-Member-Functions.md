@@ -77,7 +77,7 @@ Test that your function works by compiling and running with `valgrind`, using te
 
 ### Implement functions for removing packages
 
-#### Write `loadPackage`
+#### Write `removePackage`
 
 Your function for removing a package from a train will remove a package from a **non-empty** train (otherwise do nothing!). update the `usage_` accordingly, and decrease the number of train cars if necessary. In particular, your function should:
 
