@@ -43,6 +43,8 @@ When you run with valgrind, you should see the output of your program mixed in w
 ==95== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
 ==95== Command: ./main B
 ==95== 
+testDeclareCar()
+testOutputEmptyCar()
 [_][_][_][_]~
 ==95== 
 ==95== HEAP SUMMARY:
