@@ -62,7 +62,7 @@ Hint: Similar to above, to find the location of the last `true` value, do you ne
 
 By implementing the `operator<<` you can pass a car to any kind of `<<` output stream operator (like `cout` or an `fstream` object for writing to files). 
 
-**Note**: the `operator<<` function is **not** a member function of the `Car` class, but the `Car` class did say that `operator<<` is a `friend`. This means that in the body of `operator<<`, you cannot simply refer to data members of the `Car` class. Since a reference to a `Car`, namely `c`, was passed in, you will need to use `c` to access the data members.
+**Note**: the `operator<<` function is **not** a member function of the `Car` class, but the `Car` class did say that `operator<<` is a `friend`. This means that in the body of `operator<<` you can directly access the private data members of `c`, the `Car` object that is to be streamed out using the dot notation (e.g. `c.binsInUse_`). 
 
 It should look something like:
 
