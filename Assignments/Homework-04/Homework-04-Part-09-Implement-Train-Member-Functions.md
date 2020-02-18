@@ -141,20 +141,6 @@ Compile and use valgrind with tests
 
 - Implement all of the `Train` functionality inside of the `train.cpp` file.
 
-## Helpful Hints
-- Computing how many cars to move might not be so obvious. Specifically, if there are three packages on a train with two cars, and we are using a `SMART` train, and we remove a package: 
-
-```
-    [x][x][x][_]~[_][_][_][_]~
-    // remove package ...
-    [x][x][_][_]~[_][_][_][_]~
-```
-
-Then there should be a call to `changeSize()` occurring from `downsizeIfNeeded()`, because we are now at `1/4` capacity. The number of cars that will need to be copied during the downsizing is 1 and we end up with 1 car with two packages.
-
-```
-    [x][x][_][_]~
-```
 
 
 ## Next Step
