@@ -4,7 +4,7 @@
 
 >No matter how many technologies might be developed to augment the operation of our bodies and mind, it is hard to imagine a better starting point for thought than a blank sheet of paper. Its honesty and reliability naturally provoke excitement for the next encounter. -John Maeda
 
-In previous assignments, you have been given starter code; it is a great skill to be able to jump into existing code and add your own functionality. In this assignment you will get the opportunity to write a program _from scratch_. This is also an incredibly useful skill which you will practice in this part of the assignment.
+In some previous assignments, you have been given starter code; it is a great skill to be able to jump into existing code and add your own functionality. In this assignment you will get another opportunity to write a program _completely from scratch_. This is also an incredibly useful skill which you will practice in this part of the assignment.
 
 We have provided you with `main.cpp`, which will use the code you write in `car.hpp`, `car.cpp`, `train.hpp`, and `train.cpp`. In this part, you will begin by working on `car.hpp`.
 
