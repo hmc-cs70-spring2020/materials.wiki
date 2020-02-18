@@ -53,7 +53,7 @@ Create a new file named `car.hpp`. For now, we are only defining the data member
     1. A `void` function `addPackage()` that takes no arguments
     1. A `void` function `removePackage()` that takes no arguments.
 
-1. You should also declare a **public** function to print out a `Car` object. This function will take in an object used for printing to the terminal, which is an `ostream` (output stream) object, and a reference to the object to be printed (in this case, a `Car&`). It will return a new output stream. You have been already been using these kinds of objects; `std::cout` is an `ostream` object. By including the following line inside your class, you will be able to use the `<<` operator for `Car` objects:
+1. You should also declare a function **outside** of the class to print out a `Car` object. This function will take in an object used for printing to the terminal, which is an `ostream` (output stream) object, and a reference to the object to be printed (in this case, a `Car&`). It will return a new output stream. You have been already been using these kinds of objects; `std::cout` is an `ostream` object. By including the following line inside your class, you will be able to use the `<<` operator for `Car` objects:
 
   ```
   friend std::ostream& operator<<(std::ostream& os, const Car& c);
