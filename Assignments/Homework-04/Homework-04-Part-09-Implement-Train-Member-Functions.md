@@ -31,6 +31,7 @@ std::ostream& operator<<(std::ostream& os, const Train& t){
 //  output (revenue_, operatingCost_) to the output stream os
 //  loop over cars_
 //    send each car to the output stream os (imagine that os is cout)
+//  DO NOT stream out an newline/endl
 //  return the output stream os so that multiple streams can be connected
 //  in a pipeline like cout << myTrain << endl;
 ```
