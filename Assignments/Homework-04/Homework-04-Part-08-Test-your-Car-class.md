@@ -69,9 +69,9 @@ There are several more test functions for `Car`s. They do various things like ad
 
 You may wish to comment out some tests while running others, but if you make a major change because you discover a bug, you may want to go back and retest some functionality!
 
-## Optional: Write more tests!
+## Ungraded: Write more tests!
 
-There is no guarantee that this set of tests will find all possible correctness or memory errors in your code. We always suggest that you come up with tests of your own if you think it will help debug your program. 
+There is no guarantee that this set of tests will find all possible correctness or memory errors in your code. We always suggest that you come up with tests of your own if you think it will help debug your program. We won't specifically evaluate your test code, but we will check the correctness of your code with our own extensive suite of tests and correctness certainly factors into your grade!
 
 ## To complete this part of the assignment
 
