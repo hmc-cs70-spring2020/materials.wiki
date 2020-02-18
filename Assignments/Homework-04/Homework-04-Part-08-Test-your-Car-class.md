@@ -16,7 +16,7 @@ Not every test case is labeled with its expected output (if it generates any). Y
 
 The function `testDeclareCar()` declares a `Car` and does nothing else. This should cause the `Car` constructor and destructor to be called.
 
-1. Uncomment `testDeclareCar();` in `main()`.
+1. Uncomment the line `testDeclareCar();` in `main()`.
 2. Compile using `make`.
 3. Run your code using `valgrind` and make sure you do not have memory errors with your constructor or destructor. If you do, fix them before moving on.
 
