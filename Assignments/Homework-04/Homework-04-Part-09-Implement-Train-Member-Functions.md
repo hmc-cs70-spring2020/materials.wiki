@@ -9,7 +9,7 @@ In this part of the assignment, you will implement the functionality of the trai
 #### The `Train::Train(traintype type)` parameterized constructor
 You should now write code to fill in the stub that you previously wrote. The train constructor should do the following:
 
-1. Initialize `cars_` to be the value of a `new` memory address on the heap containing an *array* with room for **exactly one** car. 
+1. Initialize `cars_` to be the value of a `new` memory address on the heap containing an *array* with room for **exactly one** car.
 1. Set `numCars_` to be `1`.
 1. Set `usage_` to be `0`.
 1. Set `revenue_` to be `0`.
@@ -113,7 +113,7 @@ Now we are finally going to be able to switch to larger or smaller trains. An im
 
 Your `changeSize(size_t size)` function should:
 
-1. Create a temporary pointer, say `oldCars`, that points to the same place in the heap as `cars_`.
+1. Create a temporary pointer, say `oldCars`, that points to the same place in the heap as `cars_`. Also make a variable to store the number of old cars.
 
 1. We can't resize our array. So we are going to attach the engine to a fresh bunch of cars:
     - Set `cars_` to a `new` memory location on the heap allocated to hold an array of `size` cars.
