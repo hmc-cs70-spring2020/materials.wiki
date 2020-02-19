@@ -114,18 +114,16 @@ Now we are finally going to be able to switch to larger or smaller trains. An im
 Your `changeSize(size_t size)` function should:
 
 1. Create a temporary pointer, say `oldCars`, that points to the same place in the heap as `cars_`.
-1. Figure out how many `Car`s you are going to need to iterate over in order to move all the packages on the current train to the new train, say, `numCarsToMove`. Depending on your approach, computing `numCarsToMove` *could* be tricky, see hints section below.
 
-1. We are going to start with a fresh train, so:
+1. We can't resize our array. So we are going to attach the engine to a fresh bunch of cars:
     - Set `cars_` to a `new` memory location on the heap allocated to hold an array of `size` cars.
     - Set `numCars_` to be `size`.
     - Set `usage_` to `0`.
-1. Iterate over the cars, (using `numCarsToMove` to keep track)  and for every car in `oldCars`
-    - while the car is not empty
-        - remove the package from the old car (call that car's `removePackage()` function)
-        - load a package onto the new `cars_` of the train by calling `loadpackage()`
+1. Iterate over the old cars. For each old car iterate over the packages in that car: 
+    - remove each package from the old car (call that car's `removePackage()` function)
+    - load each package onto the new `cars_` of the train by calling `loadpackage()`
 
-1. Clean up the old array pointed to by `oldCars` so no memory is leaked on the heap.
+1. Clean up the old array pointed to by `oldCars` so no memory is leaked on the heap (metaphorically, return those cars to the station so they can be re-used).
 
 #### Check your code so far
 Compile and use valgrind with tests
