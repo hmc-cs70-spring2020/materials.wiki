@@ -50,9 +50,10 @@ Your submission will be graded as follows:
 * 6 Points: Partner Contract
 * 5 Points: Makefile
 * 10 Points: Repository Quality (code compiles without warnings, cpplint, no extra/missing files) 
-* 32 Points: Code Correctness 
+* 27 Points: Code Correctness 
 * 20 Points: Coding Style (clarity, elegance, style)
 * 9 Points: Tests of Train Growth Strategies
+* 5 Points: Correctly denoting all team members in Gradescope submission
 
 
 ## Instructions
