@@ -64,7 +64,7 @@ somecommand < inputfile
 We have given some test files for you to try out in a `tests` directory, which you can run like this
 
 ```
-Dockery > valgrind --leak-check=full ./main B < tests/test-02
+DOCKER > valgrind --leak-check=full ./main B < tests/test-02
 ==82== Memcheck, a memory error detector
 ==82== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
 ==82== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
