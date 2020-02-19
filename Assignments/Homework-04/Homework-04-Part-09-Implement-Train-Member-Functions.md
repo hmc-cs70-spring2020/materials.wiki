@@ -81,9 +81,9 @@ Test that your function works by compiling and running with `valgrind`, using te
 
 Your function for removing a package from a train will remove a package from a **non-empty** train (otherwise do nothing!). update the `usage_` accordingly, and decrease the number of train cars if necessary. In particular, your function should:
 
-1. Check if there is a package to be removed (given by `usage_`). If so...
+1. Check if the train contains a package to be removed. If so...
 1. Decrement the `usage_` variable.
-1. Call the `Car` class's `removePackage()` function on the rear-most car. <!--For now, we can only have one car in our train, but--> Think about how would you use the `Train` data members to figure out the index of that car.
+1. Call the `Car` class's `removePackage()` function on the rear-most car. For now we will assume that if the train has packages, at least one is in the rear-most car. Later, the functions we implement will make sure this is true! <!--For now, we can only have one car in our train, but--> Think about how would you use the `Train` data members to figure out the index of that car.
 1. Call `downsizeIfNeeded()`. Currently, `downsizeIfNeeded()` is a stub that does nothing, but assume it works correctly. <!--, so we won't actually be able to (a) check if the train has a lot of empty room and we can switch to a smaller train or (b) actually move packages to a smaller train. That's OK. For starting off, we will just have trains with one car and we won't try to shrink them.--> We will implement `downsizeIfNeeded()` soon.
 
 
