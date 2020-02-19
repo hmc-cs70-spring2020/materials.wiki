@@ -119,9 +119,10 @@ Your `changeSize(size_t size)` function should:
     - Set `cars_` to a `new` memory location on the heap allocated to hold an array of `size` cars.
     - Set `numCars_` to be `size`.
     - Set `usage_` to `0`.
-1. Iterate over the old cars. For each old car iterate over the packages in that car: 
-    - remove each package from the old car (call that car's `removePackage()` function)
-    - load each package onto the new `cars_` of the train by calling `loadpackage()`
+1. Iterate over the old cars. For each old car: 
+    - One by one transfer the car's packages to the new train. That is...
+       - remove each package from the old car (call that car's `removePackage()` function)
+       - load each package onto the new `cars_` of the train by calling `loadpackage()`
 
 1. Clean up the old array pointed to by `oldCars` so no memory is leaked on the heap (metaphorically, return those cars to the station so they can be re-used).
 
