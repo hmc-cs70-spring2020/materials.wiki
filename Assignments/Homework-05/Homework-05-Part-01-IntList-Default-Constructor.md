@@ -12,16 +12,16 @@ For each piece that you implement, there are four steps that you will go through
 
 1. **Verify**: After your implementation is written, you should run your tests and confirm that your implementation passes them. If your implementation *doesn't* pass your tests, you should ask yourself whether the problem is with your test (for example, are you testing for something that should be undefined behavior?) or with your implementation (is your IntList not doing what it's supposed to be doing)?  Fixing the problem may require changes to your planning, your tests, and/or your implementation. You don't need to upload revised versions of your planning document, but you should correct your tests and implementation as needed. We won't directly grade your verification work, but doing this step will help you make sure that your "writing tests" and "implementation" submissions are correct.
 
-As an example, we have completed this first part for you. There's nothing for you to turn in (we've already done all of the pieces below!), but you should look through each of the steps and make sure they're clear before moving on to the next issue.
+As an example, we have completed these four steps for this first part of `IntList` for you. There's nothing for you to turn in (we've already done all of the pieces below!), but you should look through each of the steps and make sure they're clear before moving on to the next issue.
 
 Be sure to read the Helpful Hints as well.
 
-## To complete this part of the assignment:
+## To complete this part of the assignment
 
-- **Plan**  what the `IntList` default constructor should do. Upload your planning image. _(Note: you can see ours for this part embedded in Planning/Readme.md.)_
-- **Writing tests.** Add test(s) to the Part 1 section of `intlist-test.cpp` to test the `IntList` default constructor.
-- **Implement code.** Add the implementation of the `IntList` default constructor to `intlist.cpp`.
-- **Run and verify.** Run your test(s) on your `IntList` implementation and verify that they work.
+- **Plan**  Review the planning picture `Part_1.jpg` in the `Planning` directory to see what planning the `IntList` default constructor could look like. 
+- **Writing tests.** Review the test(s) in the Part 1 section of `intlist-test.cpp` that test the `IntList` default constructor.
+- **Implement code.** Review the implementation of the `IntList` default constructor to `intlist.cpp`.
+- **Run and verify.** Run your test(s) on the `IntList` implementation so far and verify that they work. Note that a `Makefile` has been provided for you. After making, you can run `./intlist-test`.
 
 ## Helpful Hints
 
