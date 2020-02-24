@@ -16,7 +16,7 @@ As an example, we have completed this first part for you. There's nothing for yo
 
 Be sure to read the Helpful Hints as well.
 
-## Turn In
+## To complete this part of the assignment:
 
 - **Plan**  what the `IntList` default constructor should do. Upload your planning image. _(Note: you can see ours for this part embedded in Planning/Readme.md.)_
 - **Writing tests.** Add test(s) to the Part 1 section of `intlist-test.cpp` to test the `IntList` default constructor.
