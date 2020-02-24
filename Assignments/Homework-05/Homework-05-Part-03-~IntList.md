@@ -7,6 +7,7 @@ In this step, you will implement the following member function(s) of the `IntLis
 ## To complete this part of the assignment
 
 - **Planning.** Plan what the functions listed above should do. Upload your planning as `Planning/Part_3.jpg`.
+- **Do *not* write tests** that call the destructor. You'll test with Valgrind.
 - **Implement code.** Add the implementation of `~IntList`  to `intlist.cpp`. 
 - **Verify and run.** Run your `IntList` tests with Valgrind to check for memory errors. 
 

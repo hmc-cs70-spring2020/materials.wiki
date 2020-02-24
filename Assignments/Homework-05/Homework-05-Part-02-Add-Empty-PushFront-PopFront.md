@@ -6,6 +6,8 @@ In this step, you will implement the following member function(s) of the `IntLis
 * `push_front(…)`
 * `pop_front(…)`
 
+You may want to consult the [[IntList Specifications|Homework-05-IntList-Specifications]] to remind yourself what these functions should do and what their runtime constraints are.
+
 ## To complete this part of the assignment
 
 - **Planning.** Plan what the functions listed above should do. Upload your planning as `Planning/Part_2.jpg`.  (To get credit for your images, you need to give your pictures the right names. For this part, it is not `Part2.jpg` or `Part_2.jpeg` or `Part_2.JPG` or `Part_2.png`!)
