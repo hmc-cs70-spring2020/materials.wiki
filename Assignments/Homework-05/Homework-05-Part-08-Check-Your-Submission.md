@@ -4,17 +4,15 @@ After all of the work you've done, it's important to make sure that your submiss
 
 ## To complete this part of the assignment
 
-- **Check your style**. Run `cpplint` on your .cpp file, and fix any remaining problems.
+- **Run cpplint.** Run `cpplint *.*pp` to check all `cpp` and `hpp` files and fix any remaining problems.
 
 - **Check your idioms**.  Make sure that your code follows all of the [[CS70 idioms|CS70-Idioms]].
 
-- **Turn in code that compiles**. Confirm that your code compiles in the docker image with no errors or warnings. (Re-run `cpplint` if you made changes.)
+- **Check if code works.** Confirm that your code compiles *in Docker* with no errors or warnings. (Run `make clean` and then `make main` to force everything to recompile.) Re-run `cpplint` if you have to make changes to eliminate warnings.
 
-- **Submit all required files**. Run `git status` or check the status of your code in the VS Code interface. Review the output to make sure that there aren't any modified files in your local working copy that haven't been committed/pushed.
+- **Check if you've committed and pushed**. Make sure that there aren't any modified files in your local repository that haven't been committed/pushed.  Also make sure that you do *not* include any superfluous files (compiled machine code, MacOS .DS_STORE files, etc.) that may have been accidentally added to the repository.
 
-- **Don't submit unneccessary files**. Run `git ls-files` or check the status of your code in the VS Code Interface. Confirm that the list of files being tracked by git look reasonable, i.e., that no superfluous files (compiled machine code, MacOS .DS_STORE files, etc.) have been accidentally added to the repository.
-
-- **Turn in your work**. Submit your code on [Gradescope](https://www.gradescope.com) by navigating to the submission page for this assignment and uploading files from your GitHub repository.
+- **Submit to gradescope.** To turn in your assignment, submit your code on Gradescope. **Make sure you add your partner** to the assignment; remember that you are graded on this!
 
 - **Check your results**. Gradescope will provide feedback on your code. If there are any errors indicated, you are encouraged to fix your code and resubmit. You may submit as many times as you like. 
 
