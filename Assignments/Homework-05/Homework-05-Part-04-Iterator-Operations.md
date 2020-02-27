@@ -34,13 +34,13 @@ Notice that we have already implemented a private, parameterized `Iterator` cons
 
 * Also undefined behavior: dereferencing `end()` and incrementing `end()`.
 
-* Don't forget that the [[Specifications|Homework-05-IntList-Specifications]] document contains information on interface your are implementing.
+* Don't forget that the [[Specifications|Homework-05-IntList-Specifications]] document contains information on the interface that you are implementing.
 
 * The `++` operator returns a reference to an iterator. You _don't_ want to return a reference to a local variable that is a new iterator (why not?). Instead you want to update the iterator _in place_ (by modifying its data member), then return the same iterator on which the `++` member function was called, i.e., `return *this`.
 
 * See [[Part 1|Homework-05-Part-01-IntList-Default-Constructor]] for a reminder of the 4 steps (planning, writing tests, implementing, verifying) that you should go through, and of what we're looking for in each.
 
-* Remember to `add` your new .jpg file to the repository so that we can see it!
+* Remember to `git add` your new .jpg file to the repository so that we can see it!
 
 * When writing tests, remember to add the appropriate `affirms` to the `main` function in `intlist-test.cpp`.
 
