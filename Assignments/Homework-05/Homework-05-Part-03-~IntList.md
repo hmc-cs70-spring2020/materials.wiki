@@ -15,7 +15,7 @@ In this step, you will implement the following member function(s) of the `IntLis
 
 * Remember to use Valgrind to check for memory errors!
 * See [[Part 1|Homework-05-Part-01-IntList-Default-Constructor]] for a reminder of the 4 steps (planning, writing tests, implementing, verifying) that you should go through, and of what we're looking for in each.
-* Remember to `add` your new .jpg file to your repository so that we can see it!
+* Remember to `git add` your new .jpg file to your repository so that we can see it!
 
 ## Next Step
 
