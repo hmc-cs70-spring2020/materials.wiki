@@ -25,7 +25,7 @@ You may want to consult the [[IntList Specifications|Homework-05-IntList-Specifi
 
 * See [[Part 1|Homework-05-Part-01-IntList-Default-Constructor]] for a reminder of the 4 steps (planning, writing tests, implementing, verifying) that you should go through, and of what we're looking for in each.
 
-* Remember to `add` your new `.jpg` file to your repository so that we can see it!
+* Remember to `git add` your new `.jpg` file to your repository so that we can see it!
 
 * When writing tests, remember to add the appropriate `affirms` to the `main` function in `intlist-test.cpp`.
 
