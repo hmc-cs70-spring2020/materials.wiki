@@ -6,7 +6,9 @@ After all of the work you've done, it's important to make sure that your submiss
 
 - **Run cpplint.** Run `cpplint *.*pp` to check all `cpp` and `hpp` files and fix any remaining problems.
 
-- **Check your idioms**.  Make sure that your code follows all of the [[CS70 idioms|CS70-Idioms]].
+- **Check your idioms**.  Make sure that your code follows all of the [[CS70 idioms|CS70-Idioms]].  In particular, pay close attention to idioms 4.4, 5.1, and 5.2, which just became relevant this week.  We have seen a lot of people comparing bools to `true` and `false` (which is considered bad practice) so we added idiom 2.6 and will begin taking points off for that from now on.
+
+- **Check your comments**.  Make sure that your code contains both implementation and interface comments which abide by the requirements in the [[commenting wiki page|Commenting]].
 
 - **Check if code works.** Confirm that your code compiles *in Docker* with no errors or warnings. (Run `make clean` and then `make main` to force everything to recompile.) Re-run `cpplint` if you have to make changes to eliminate warnings.
 
