@@ -6,6 +6,7 @@ This page contains all of the idioms that you will need throughout the entire se
 * **HW2**: Section 1 (General) and Section 2 (Conciseness).
 * **HW3**: Section 1 (General), Section 2 (Conciseness), and Section 4 (Classes), although 4.4 is not relevant for this assignment.  For this assignment only, we will not enforce 1.4 (Prefer `size_t` to `int`) since many non-negative variables must be compared frequently to `int`s.  Comparing a `size_t` to an `int` in some cases will cause a compiler warning without a static cast, and since we have not talked about static casts yet, it is alright if you use `int` instead of `size_t` for this week.
 * **HW4**: Sections 1 - 4, although 4.4 is not relevant for this assignment.
+* **HW5**: All sections are relevant for this assignment.  Pay close attention to Sections 4.4 and 5, as this is the first assignment in which these idioms are relevant.
 
 # Contents
 
@@ -22,6 +23,7 @@ This page contains all of the idioms that you will need throughout the entire se
 1. [Avoid duplicate code between cases](CS70-Idioms#23-avoid-duplicate-code-between-cases)
 1. [Avoid dead code](CS70-Idioms#24-avoid-dead-code)
 1. [Avoid unused variables](CS70-Idioms#25-avoid-unused-variables)
+1. [Avoid comparing bools to true or false](CS70-Idioms#26-avoid-comparing-bools-to-true-or-false)
 
 ### 3. Pointers
 1. [Prefer `[]` notation](CS70-Idioms#31-prefer--notation)
@@ -327,6 +329,43 @@ int main() {
 
     return 0;
 }
+```
+
+
+## 2.6 Avoid comparing bools to `true` or `false`
+Comparing a `bool` to `true` or `false` adds unnecessary obfuscation, making our code more complicated and harder to understand.  For example, the expression `a == true` can always be replaced with `a`, since `a` must already be a bool to be compared to `true`.  Similarly, `a == false` can always be replaced with `!a`.  **Our code should never have the phrase `== true`, `!= true`, `== false`, or `!= false`**.
+
+The following example demonstrates how we can rewrite the conditions of a function to remove unnecessary comparisons. 
+
+```C++
+// Approach 1: Compares bools to true and false (not preferred)
+void foo(bool a, bool* b) {
+    if (a == true) {
+        std::cout << "case 1" << std::endl;
+    } else {
+        std::cout << "case 2" << std::endl;
+        if (b[0] == false) {
+            std::cout << "subcase 1" << std::endl;
+        } else {
+            std::cout << "subcase 2" << std::endl;
+        }
+    }
+}
+
+// Approach 2: Removes unnecessary comparisons (preferred)
+void foo(bool a, bool* b) {
+    if (a) {
+        std::cout << "case 1" << std::endl;
+    } else {
+        std::cout << "case 2" << std::endl;
+        if (!b[0]) {
+            std::cout << "subcase 1" << std::endl;
+        } else {
+            std::cout << "subcase 2" << std::endl;
+        }
+    }
+}
+
 ```
 
 
