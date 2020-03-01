@@ -55,9 +55,9 @@ int x = 5;
 x++; // post-increment x
 
 x = 42;
-cout << ++x << endl; // this will set x to 43 and print "43"
+std::cout << ++x << std::endl; // this will set x to 43 and print "43"
 x = 42;
-cout << x++ << endl; // this will set x to 43 but print "42"
+std::cout << x++ << std::endl; // this will set x to 43 but print "42"
 ```
 
 Most of the time (such as in for loops), we only care about incrementing the variable and do not care about the value returned.  When both pre-increment and post-increment have the desired effect, **we should use pre-increment because it is more efficient** (it takes 1 hardware instruction rather than 2).  We also prefer pre-increment to `+= 1`.  
@@ -70,7 +70,7 @@ For and while loops perform similar functions, and any for loop can be rewritten
 ### For loops
 We should use a **for loop instead of a while loop when the loop requires a variable with the following two properties**:
 1. The variable is only used inside of the loop.
-2. Some operation or function is performed on this variable after each iteration of the loop.
+2. Some operation or function is performed on the variable after each iteration of the loop.
 
 A common example is when we have an index variable which either increases or decreases after each iteration.  The following example prints the numbers 0 through 4.
 
@@ -93,7 +93,7 @@ We can also use a for loop with an iterator to walk through the elements of a da
 ```C++
 void printList(list<int> l) {
   for (list<int>::iterator i = l.begin(); i != l.end(); ++i) {
-    cout << *i << endl;
+    std::cout << *i << std::endl;
   }
 }
 ```
@@ -105,7 +105,7 @@ void printTwoVectors(list<int> l1, list<int> l2) {
   for (vector::iterator i = l1.begin(), j = l2.begin(); 
     i != l1.end() && j != l2.end(); 
     ++i, ++j) {
-      cout << *i << ", " << *j << endl;
+      std::cout << *i << ", " << *j << std::endl;
   }
 }
 ```
@@ -265,14 +265,14 @@ For example, suppose that we want to print the numbers 0 through 4 if and only i
 // Approach 1: check condition in loop (not preferred)
 for (size_t i = 0; i < 4; ++i) {
   if (verbose) {
-     cout << i << endl;
+     std::cout << i << std::endl;
   }
 }
 
 // Approach 2: factor condition out of loop (preferred)
 if (verbose) {
   for (size_t i = 0; i < 4; ++i) {
-    cout << i << endl;
+    std::cout << i << std::endl;
   }
 }
 ```
@@ -284,7 +284,7 @@ In the following example, the `if` statement can be removed because it is captur
 ```C++
 if (input > 0) {
   for (size_t i = 0; i < input; ++i) {
-    cout << i << endl;
+    std::cout << i << std::endl;
   }
 }
 ```
@@ -293,7 +293,7 @@ In the following example, the `if` condition is separate from the looping condit
 ```C++
 if (verbose) {
   for (size_t i = 0; i < input; ++i) {
-    cout << i << endl;
+    std::cout << i << std::endl;
   }
 }
 ```
@@ -366,7 +366,7 @@ int main() {
   y += 5;
 
   int z = 8; // because we read from z, it is not an unused variable
-  cout << z << endl;
+  std::cout << z << std::endl;
 
   return 0;
 }
@@ -419,10 +419,10 @@ If `p` is a pointer and `n` is an integral datatype (such as `int` or `size_t`),
 string sheep[] = {"Shawn", "Elliot", "Timmy", "Shirley"};
 
 // Approach 1: Pointer math (not preferred)
-cout << *(sheep + 2) << endl;
+std::cout << *(sheep + 2) << std::endl;
 
 // Approach 2: [] notation (preferred)
-cout << sheep[2] << endl;
+std::cout << sheep[2] << std::endl;
 ```
 
 
@@ -593,8 +593,8 @@ Here are some examples which explicitly and implicitly use different operators.
 ```C++
 // Example 1: operator==
 Sheep shawn, elliot;
-cout << shawn.operator==(elliot) << endl;  // explicit use (not preferred)
-cout << shawn == elliot << endl;           // implicit use (preferred)
+std::cout << shawn.operator==(elliot) << std::endl;  // explicit use (not preferred)
+std::cout << shawn == elliot << std::endl;           // implicit use (preferred)
 
 // Example 2: operator=
 shawn.operator=(elliot);  // explicit use (not preferred)
@@ -602,8 +602,8 @@ shawn = elliot;           // implicit use (preferred)
 
 // Example 3: operator*
 vector<size_t> vec = {1, 2, 3}
-cout << vec.begin().operator*() << endl;  // explicit use (not preferred)
-cout << *vec.begin() << endl;             // implicit use (preferred)
+std::cout << vec.begin().operator*() << std::endl;  // explicit use (not preferred)
+std::cout << *vec.begin() << std::endl;             // implicit use (preferred)
 ```
 
 Similarly, we should **never explicitly call an object's destructor**.  An object's destructor is automatically called in the *destruction* phase of the object's lifetime.  
