@@ -12,7 +12,7 @@ This page contains all of the idioms that you will need throughout the entire se
 
 ### 1. General
 1. [Prefer pre-increment over post-increment](CS70-Idioms#11-prefer-pre-increment-over-post-increment)
-1. [Prefer for loops over while loops](CS70-Idioms#12-prefer-for-loops-over-while-loops)
+1. [Appropriately use for and while loops](CS70-Idioms#12-appropriately-use-for-and-while-loops)
 1. [Avoid magic numbers](CS70-Idioms#13-avoid-magic-numbers)
 1. [Prefer `size_t` to `int` for non-negative integers](CS70-Idioms#14-prefer-size_t-to-int-for-non-negative-integers)
 1. [Use header guards](CS70-Idioms#15-use-header-guards)
@@ -63,53 +63,94 @@ cout << x++ << endl; // this will set x to 43 but print "42"
 Most of the time (such as in for loops), we only care about incrementing the variable and do not care about the value returned.  When both pre-increment and post-increment have the desired effect, **we should use pre-increment because it is more efficient** (it takes 1 hardware instruction rather than 2).  We also prefer pre-increment to `+= 1`.  
 
 
-## 1.2 Prefer for loops over while loops
-In many looping scenarios, we need a variable that changes each time the loop is run and determines when to terminate the loop.  Consider the following two approaches for printing 0 through 4.
+## 1.2 Appropriately use for and while loops
+For and while loops perform similar functions, and any for loop can be rewritten as a while loop.  However, the two types of loops carry different implications, so choosing the correct type increases the readability of our code and can help clarify our intent.
+
+
+### For loops
+We should use a **for loop instead of a while loop when the loop requires a variable with the following two properties**:
+1. The variable is only used inside of the loop.
+2. Some operation or function is performed on this variable after each iteration of the loop.
+
+A common example is when we have an index variable which either increases or decreases after each iteration.  The following example prints the numbers 0 through 4.
 
 ```C++
 // Approach 1: while loop (not preferred)
 size_t i = 0; 
 while (i < 5) {
-   cout << i << endl;
-   ++i;
-}
+ std::cout << i << std::endl;
+ ++i;
+} // Assume i is never used again outside of the loop
 
 // Approach 2: for loop (preferred)
 for (size_t i = 0; i < 5; ++i) {
-    cout << i << endl;
+  std::cout << i << std::endl;
 }
 ```
 
-Whenever you use a while loop, ask yourself the following questions:
-* Have I declared a variable outside the while loop that is **only used in the loop**?
-* Is there some operation or function that I call on this variable every time the loop is run?
-
-If you have answered yes to both questions, you should most likely **convert the while loop to a for loop**. 
-
-If, however, you are looping over a variable with scope beyond the loop (such as a member variable), you should use a while loop rather than a for loop.
-
-### For loops with iterators
-We can also use a for loop to iterate through a data structure.  For example, the following function prints every element in a `list<int>` (a list of `ints`).
+We can also use a for loop with an iterator to walk through the elements of a data structure.  For example, the following function prints every element in a `list<int>` (a list of `ints`).
 
 ```C++
 void printList(list<int> l) {
-    for (list<int>::iterator i = l.begin(); i != l.end(); ++i) {
-        cout << *i << endl;
-    }
+  for (list<int>::iterator i = l.begin(); i != l.end(); ++i) {
+    cout << *i << endl;
+  }
 }
 ```
 
-If necessary, you can even declare and use multiple iterators in a single for loop.
+We can even declare and use multiple iterators in a single for loop.
 
 ```C++
 void printTwoVectors(list<int> l1, list<int> l2) {
-    for (vector::iterator i = l1.begin(), j = l2.begin(); 
-         i != l1.end() && j != l2.end(); 
-         ++i, ++j) {
-        cout << *i << ", " << *j << endl;
-    }
+  for (vector::iterator i = l1.begin(), j = l2.begin(); 
+    i != l1.end() && j != l2.end(); 
+    ++i, ++j) {
+      cout << *i << ", " << *j << endl;
+  }
 }
 ```
+
+In these cases, using a for loop increases the readability of our code because it clearly indicates that the for loop variable is *only* associated with this particular loop.  If we instead use a while loop with the variable declared above, the reader is left expecting the variable to be used again later on.  
+
+
+### While loops
+We should use a **while loop instead of a for loop when there is not a particular variable associated with the loop**.  For example, the following code prints and removes all of the elements of an `std::stack`.
+
+```C++
+// Approach 1: for loop (not preferred)
+void printStack(std::stack& s) {
+  for (size_t i = s.size(); s > 0; --i) {
+    std::cout << s.top() << std::endl;
+    s.pop();
+  }
+}
+
+// Approach 2: while loop (preferred)
+void printStack(std::stack& s) {
+  while (!s.empty()) {
+    std::cout << s.top() << std::endl;
+    s.pop();
+  }
+}
+```
+
+Notice that by using a for loop, Approach 1 introduces a completely unnecessary variable `i`, which decreases efficiency and reduces readability. 
+
+We also need to **use a while loop instead a of a for loop if we need to access the indexing variable outside of the loop**.  For example, the following function prints all powers of 3 that are less than `n` and returns the largest one.
+
+```C++
+int threes(int n) {
+  int num = 1;
+  while (num < n) {
+    std::cout << num << std::endl;
+    num *= 3;
+  }
+
+  // Because we use num outside of the loop, we must use a while loop instead of a for loop
+  return num;
+}
+```
+
 
 
 ## 1.3 Avoid magic numbers
@@ -178,16 +219,16 @@ When a function returns whether a condition is true, it should return the condit
 ```C++
 // Approach 1: if-else (not preferred) 
 isPositive (int x) {
-   if (x > 0) {
-      return true;
-   } else {
-      return false;
-   }
+  if (x > 0) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 // Approach 2: return condition (preferred)
 isPositive (int x) {
-   return x > 0;
+  return x > 0;
 }
 ```
 
@@ -199,19 +240,19 @@ For example, suppose that the `Sheep` class has a `getAge()` method which return
 ```C++
 // Approach 1: Including the else (not preferred)
 size_t Sheep::getAge() {
-    if (ageUnknown_) {
-        return 0;
-    } else {
-        return age_;
-    }
+  if (ageUnknown_) {
+    return 0;
+  } else {
+    return age_;
+  }
 }
 
 // Approach 2: Not including the else (preferred)
 size_t Sheep::getAge() {
-    if (ageUnknown_) {
-        return 0;
-    }
-    return age_;
+  if (ageUnknown_) {
+    return 0;
+  }
+  return age_;
 }
 ```
 
@@ -223,16 +264,16 @@ For example, suppose that we want to print the numbers 0 through 4 if and only i
 ```C++
 // Approach 1: check condition in loop (not preferred)
 for (size_t i = 0; i < 4; ++i) {
-    if (verbose) {
-       cout << i << endl;
-    }
+  if (verbose) {
+     cout << i << endl;
+  }
 }
 
 // Approach 2: factor condition out of loop (preferred)
 if (verbose) {
-   for (size_t i = 0; i < 4; ++i) {
-       cout << i << endl;
-    }
+  for (size_t i = 0; i < 4; ++i) {
+    cout << i << endl;
+  }
 }
 ```
 
@@ -242,18 +283,18 @@ Frequently, we want a loop to only run if a certain condition is true.  Remember
 In the following example, the `if` statement can be removed because it is captured by the looping condition.  If `input <= 0`, the loop will not be run because `i < input` will never be true.    
 ```C++
 if (input > 0) {
-   for (size_t i = 0; i < input; ++i) {
-       cout << i << endl;
-    }
+  for (size_t i = 0; i < input; ++i) {
+    cout << i << endl;
+  }
 }
 ```
 
 In the following example, the `if` condition is separate from the looping condition, so it does not need to be removed. Assume that `verbose` is a `bool` which is set somewhere above.  
 ```C++
 if (verbose) {
-   for (size_t i = 0; i < input; ++i) {
-       cout << i << endl;
-    }
+  for (size_t i = 0; i < input; ++i) {
+    cout << i << endl;
+  }
 }
 ```
 
@@ -266,23 +307,23 @@ For example, suppose that the `Sheep` class has a `birthday` method which celebr
 ```C++
 // Approach 1: Duplicate code between cases (not preferred)
 void Sheep::birthday(bool likesCake) {
-    if (likesCake) {
-        eatCake();
-        ++age_;
-    } else {
-        eatIceCream();
-        ++age_;
-    }
+  if (likesCake) {
+    eatCake();
+    ++age_;
+  } else {
+    eatIceCream();
+    ++age_;
+  }
 }
 
 // Approach 2: Shared work factored out (preferred)
 void Sheep::birthday(bool likesCake) {
-    if (likesCake) {
-        eatCake();
-    } else {
-        eatIceCream();
-    }
-    ++age_;
+  if (likesCake) {
+    eatCake();
+  } else {
+    eatIceCream();
+  }
+  ++age_;
 }
 ```
 
@@ -297,17 +338,17 @@ Here are two examples of dead code.
 ```C++
 // Example 1: Code after a return
 int foo(int* x, int* y) {
-    int temp = *x;
-    *x = *y;
-    return *x + *y;
-    *y = temp; // This line is dead code and will never be run
+  int temp = *x;
+  *x = *y;
+  return *x + *y;
+  *y = temp; // This line is dead code and will never be run
 }
 
 // Example 2: Code in a conditional that will never be executed
 int x;
 std::cin >> x;
 if (x > 0 && x < 0) { // This condition will never evaluate to true
-    x = 42; // This line is dead code and will never be run
+  x = 42; // This line is dead code and will never be run
 }
 ```
 
@@ -319,15 +360,15 @@ In the following example, `x` and `y` are unused variables and should be removed
 
 ```C++
 int main() {
-    int x = 5; // x is an unused variable
+  int x = 5; // x is an unused variable
 
-    int y = 0; // y is also unused even though we write to it
-    y += 5;
+  int y = 0; // y is also unused even though we write to it
+  y += 5;
 
-    int z = 8; // because we read from z, it is not an unused variable
-    cout << z << endl;
+  int z = 8; // because we read from z, it is not an unused variable
+  cout << z << endl;
 
-    return 0;
+  return 0;
 }
 ```
 
@@ -340,30 +381,30 @@ The following example demonstrates how we can rewrite the conditions of a functi
 ```C++
 // Approach 1: Compares bools to true and false (not preferred)
 void foo(bool a, bool* b) {
-    if (a == true) {
-        std::cout << "case 1" << std::endl;
+  if (a == true) {
+    std::cout << "case 1" << std::endl;
+  } else {
+    std::cout << "case 2" << std::endl;
+    if (b[0] == false) {
+      std::cout << "subcase 1" << std::endl;
     } else {
-        std::cout << "case 2" << std::endl;
-        if (b[0] == false) {
-            std::cout << "subcase 1" << std::endl;
-        } else {
-            std::cout << "subcase 2" << std::endl;
-        }
+      std::cout << "subcase 2" << std::endl;
     }
+  }
 }
 
 // Approach 2: Removes unnecessary comparisons (preferred)
 void foo(bool a, bool* b) {
-    if (a) {
-        std::cout << "case 1" << std::endl;
+  if (a) {
+    std::cout << "case 1" << std::endl;
+  } else {
+    std::cout << "case 2" << std::endl;
+    if (!b[0]) {
+      std::cout << "subcase 1" << std::endl;
     } else {
-        std::cout << "case 2" << std::endl;
-        if (!b[0]) {
-            std::cout << "subcase 1" << std::endl;
-        } else {
-            std::cout << "subcase 2" << std::endl;
-        }
+      std::cout << "subcase 2" << std::endl;
     }
+  }
 }
 
 ```
@@ -411,16 +452,16 @@ The member initialization list has the form `: dataMember_{<parameters>}, ...`, 
 ```C++
 // Approach 1: Set variables in constructor body (not preferred)
 Point::Point(double x, double y) { // x_ and y_ are default initialized
-    // x_ and y_ are updated to x and y in the use phase
-    x_ = x;
-    y_ = y;
+  // x_ and y_ are updated to x and y in the use phase
+  x_ = x;
+  y_ = y;
 }
 
 // Approach 2: Initialize variables in member initialization list (preferred)
 Point::Point(double x, double y) :
-    // x_ and y_ are initialized to x and y
-    x_{x}, y_{y} {
-    // Nothing to do in constructor body
+  // x_ and y_ are initialized to x and y
+  x_{x}, y_{y} {
+  // Nothing to do in constructor body
 }
 ```
 
@@ -429,20 +470,20 @@ Next, let's consider a more complex example. Suppose that `Sheep` has a paramete
 ```C++
 // Approach 1: Set variables in constructor body (not preferred)
 Barn::Barn(string name, size_t age) { // sheep_ and sheepPointer_ are default initialized
-    // sheep_ and sheepPointer_ are updated to the intended value in the use phase
-    sheep_ = Sheep(name, age);
-    sheepPointer_ = new Sheep(name, age);
-    sheep_.feed();
-    sheepPointer_->feed();
+  // sheep_ and sheepPointer_ are updated to the intended value in the use phase
+  sheep_ = Sheep(name, age);
+  sheepPointer_ = new Sheep(name, age);
+  sheep_.feed();
+  sheepPointer_->feed();
 }
 
 // Approach 2: Initialize variables in member initialization list (preferred)
 Barn::Barn(string name, size_t age) :
-    // sheep_ and sheepPointer_ are initialized with the intended value
-    sheep_{name, age}, sheepPointer_{new Sheep(name, age)} { 
-    // Anything in the use phase still goes in the body of the constructor
-    sheep_.feed();
-    sheepPointer_->feed();
+   // sheep_ and sheepPointer_ are initialized with the intended value
+  sheep_{name, age}, sheepPointer_{new Sheep(name, age)} { 
+  // Anything in the use phase still goes in the body of the constructor
+  sheep_.feed();
+  sheepPointer_->feed();
 }
 ```
 
@@ -476,7 +517,7 @@ size_t size() const;
 
 // In the .cpp:
 size_t size() const {
-    return size_;
+  return size_;
 }
 ```
 
@@ -486,7 +527,7 @@ If a class supports `operator==` and `operator!=`, they should always return the
 
 ```C++
 bool operator!=(const Sheep& other) const {
-    return !(*this == other);
+  return !(*this == other);
 }
 ```
 
@@ -509,10 +550,10 @@ For example, consider the following class.
 // sheep.hpp
 class Sheep {
  public:
-    Sheep();
-    Sheep(const Sheep& other);
+  Sheep();
+  Sheep(const Sheep& other);
  private:
-    list<Sheep*> friends;
+  list<Sheep*> friends;
 ```
 
 Suppose that we implemented the default and copy constructors as follows.
@@ -520,11 +561,11 @@ Suppose that we implemented the default and copy constructors as follows.
 ```C++
 // sheep.cpp
 Sheep::Sheep() : friends_{} {
-    // Nothing left to do
+  // Nothing left to do
 }
 
 Sheep::Sheep(const Sheep& other) : friends_{other.friends_} {
-    // Nothing left to do
+  // Nothing left to do
 }
 ```
 
@@ -534,10 +575,10 @@ For both constructors, we implemented the exact behavior as the synthesized vers
 // sheep.hpp (using synthesized constructors)
 class Sheep {
  public:
-    Sheep() = default;
-    Sheep(const Sheep& other) = default;
+  Sheep() = default;
+  Sheep(const Sheep& other) = default;
  private:
-    list<Sheep*> friends;
+  list<Sheep*> friends;
 }
 
 // sheep.cpp no longer implements Sheep() or Sheep(const Sheep& other)
@@ -606,7 +647,7 @@ Suppose that we are writing the iterator for the `Foo` class.  We can implement 
 
 ```C++
 Foo::Iterator::pointer operator->() const {
-    return &(**this);
+  return &(**this);
 }
 ```
 
