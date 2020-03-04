@@ -83,6 +83,8 @@ TreeStringSet::Iterator::pointer TreeStringSet::Iterator::operator->() const {
 ```
 Remember that `this` is a *pointer* to the object, so `*this` is an `Iterator` and `**this` is the result of dereferencing that iterator (returning the string to which it points).  Thus, `&(**this)` is the *address* of the string to which the iterator points.
 
+Since we are giving you the definition for `operator->`, you don't need to test it separately (your tests for `operator*` should cover it).
+
 * See [[Part 2|Homework-06-Part-02-TreeStringSet-Constructors]] for a reminder of the 4 steps (planning, writing tests, implementing, verifying) that you should go through, and of what we're looking for in each.
 
 * Remember to `git add` your new .jpg file so that we can see it!
