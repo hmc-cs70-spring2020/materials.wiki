@@ -18,7 +18,7 @@ While we're putting all of these functions into one step, we *strongly* encourag
 * `operator*` and `operator++`
 * `operator==` and `operator!=`
 * `end()` (using your implementation of `operator++` to guide your implementation of `end`)
-* `operator->`
+* `operator->`(be sure to see hint below when you get to this part)
 
 ## Planning for the encoding of your Iterator
 
