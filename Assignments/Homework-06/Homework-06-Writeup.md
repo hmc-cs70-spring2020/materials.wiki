@@ -1,12 +1,7 @@
 ## Quick Start
 
-* Due date: October 30, 2019 at 11:59pm
-* Get the [starter code](https://classroom.github.com/g/2lm2JH0c) from Github Classroom
-* Get the latest Docker image for this assignment:
-
-```
-docker pull harveymudd/cs70-student:fall2019
-```
+* Due date: March 11, 2020 at 11:59pm
+* Get the [starter code](https://classroom.github.com/g/dcSQeh46) from Github Classroom
 
 ## Overview
 
@@ -34,7 +29,7 @@ Your submission will be graded as follows:
 
 * Planning (Completeness, not Correctness): 8 Points
 * Repository Status (Code compiles, Correct files submitted, no cpplint errors): 15
-* **New**: Submission on Gradescope has Both Names: 2 Points
+* All team members listed on Gradescope submission: 2 Points
 * Coding Style: 20 Points
 * Writing Tests: 25 Points
 * Implementation Correctness: 30 Points
