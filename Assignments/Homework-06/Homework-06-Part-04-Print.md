@@ -21,7 +21,9 @@ otherwise:
     print ")"
 ```
 
-Please note: your print function should not print any newlines (or `std::endl`s)!
+See hint below. Please note: your print function should not print any newlines (or `std::endl`s)!
+
+Your `operator<<` function should call `print` on the given tree using the given `ostream`, then return that `ostream`.
 
 ## To complete this part of the assignment
 
