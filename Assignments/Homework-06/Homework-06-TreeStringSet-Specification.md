@@ -30,7 +30,7 @@ Your tree class must be named `TreeStringSet` and must support the following ope
 * A `const`, O(height) `exists` member function that takes a `string` by constant reference and returns a `bool`. 
 * A `const` member function called `height` that returns an `int`. 
 * An `const` member function called `averageDepth` member function that returns a `double`. 
-* Definitions of the `const` `operator==` and `operator!=` that return `bools`.
+* Definitions of the `const` `operator==` and `operator!=` that return `bools`. We'll use a simple definition of tree equality: two trees are equal if they contain the same values, regardless of order. 
 * A `const` member function called `print` that takes an `ostream&` and returns an `ostream&`. 
 * A `const` member function called `showStatistics` that takes an `ostream&` and returns an `ostream&`. 
 
