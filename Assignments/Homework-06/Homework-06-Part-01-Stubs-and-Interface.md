@@ -65,4 +65,3 @@ Move on to the next step of this assignment.
 1. [[Insert at Root|Homework-06-Part-08-Root-Insert]]
 1. [[Randomized Insert|Homework-06-Part-09-Randomized-Insert]]
 1. [[Check Your Submission|Homework-06-Part-10-Check-Your-Submission]]
-Homework-06-Part-02-TreeStringSet-Constructors.md
