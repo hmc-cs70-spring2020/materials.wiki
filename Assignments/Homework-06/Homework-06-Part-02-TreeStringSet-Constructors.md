@@ -46,7 +46,7 @@ In order to link code that uses `RandUInt32` you will need to add the `-lranduin
 * Remember to `add` your new image file to your repository so that we can see it!
 
 * Remember that your tests will have the following structure:
-   * Create a TestingLogger object.
+   * Create a `TestingLogger` object.
    * Set up any objects/steps needed to get to the condition you want to test.
    * Use one or more `affirm`s to check state.
    * Return a summary of the `TestingLogger`'s state.
