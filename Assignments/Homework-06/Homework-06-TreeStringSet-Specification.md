@@ -26,8 +26,8 @@ Your tree class must be named `TreeStringSet` and must support the following ope
 * The assignment operator should be disabled. 
 
 * A `const`, O(1) `size` member function that returns the number of values in the `TreeStringSet` as a `size_t`. 
-* An, O(height) `insert` member function that takes a `string` by constant reference and doesn't return anything. 
-* A `const`, O(height) `exists` member function that takes a `string` by constant reference and returns a `bool`. 
+* An, O(height) `insert` member function that takes a `string` by **constant reference** and doesn't return anything. 
+* A `const`, O(height) `exists` member function that takes a `string` by **constant reference** and returns a `bool`. 
 * A `const` member function called `height` that returns an `int`. 
 * An `const` member function called `averageDepth` member function that returns a `double`. 
 * Definitions of the `const` `operator==` and `operator!=` that return `bools`. We'll use a simple definition of tree equality: two trees are equal if they contain the same values, regardless of order. 
