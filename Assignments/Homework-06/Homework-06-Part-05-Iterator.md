@@ -32,7 +32,7 @@ A [`queue`](http://www.cplusplus.com/reference/queue/queue/) is a linear data st
     std::queue<Node*> pending_;
 ```
 
-You can then use the `queue`'s [`push(...)`](http://www.cplusplus.com/reference/queue/queue/push/) and [`pop()`](http://www.cplusplus.com/reference/queue/queue/pop/) member functions to add and remove values. 
+You can then use the `queue`'s [`push(...)`](http://www.cplusplus.com/reference/queue/queue/push/) and [`pop()`](http://www.cplusplus.com/reference/queue/queue/pop/) member functions to add and remove values, as described below. 
 
 ## The begin() Iterator
 
