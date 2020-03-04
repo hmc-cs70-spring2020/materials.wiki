@@ -47,7 +47,7 @@ We will not test the private encoding of your `TreeStringSet`, but we recommend 
 * A `treetype` that stores the type of insert used by your tree: `LEAF`, `ROOT`, or `RANDOMIZED`.
 * A `RandUInt32` that stores an instance of the Random Number Generator class we're providing for you. 
 
-...where `RandUInt32` is a class we're providing to make it easier to work with random numbers in C++. See the [[Random Numbers in CS70 Wiki Page|Random-Numbers-in-CS-70]] to learn more. 
+...where `RandUInt32` is a class we're providing to make it easier to work with random numbers in C++. It is available in the Docker image when you include `<cs70/randuint32.hpp>`. See the [[Random Numbers in CS70 Wiki Page|Random-Numbers-in-CS-70]] to learn more. 
 
 ## Node Class
 
