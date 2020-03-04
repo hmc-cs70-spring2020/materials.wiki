@@ -90,4 +90,4 @@ You will likely want to define additional private member functions, but since th
 
 # Top-Level Functions
 
-You should also provide a top-level (not-member) `operator<<` that defines how to print a `TreeStringSet`. That operator will call the public `print` member function of the `TreeStringSet` class. 
+You should also provide a top-level (not-member) `operator<<` that defines how to print a `TreeStringSet`. It takes as arguments an `ostream&` and a `const TreeStringSet&`; it returns an `ostream&`. That operator will call the public `print` member function of the `TreeStringSet` class. 
