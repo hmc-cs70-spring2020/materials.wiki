@@ -84,7 +84,7 @@ using pointer = value_type*;
 using iterator_category = std::forward_iterator_tag;
 ````
 
-Be sure that you use these values appropriately in your Iterator interface.  For example, `Iterator::operator*` should return a `reference`, and `Iterator::operator->` should return a `pointer`.  
+Be sure that you use these values appropriately in your Iterator interface.  For example, `Iterator::operator*` should return a `reference`, and `Iterator::operator->` should return a `pointer`. Update the return type for `Iterator` member functions to use these values.
 
 You will likely want to define additional private member functions, but since those are not part of the interface, they are not included in this specification. 
 
