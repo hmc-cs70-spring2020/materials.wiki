@@ -3,7 +3,7 @@
 
 This file describes the interface and encodings for the `TreeStringSet` and `TreeStringSet::Iterator` classes. An instance of `TreeStringSet` will store `string` values in a binary search tree. Recall that the type `std::string` is included with `#include <string>`.
 
-Your class will support three different types of BSTs, which will differ in the way that new values are inserted into the tree. As we did with the `Train` class in Homework 4, we define the different behaviors with an `enum`: 
+Your class will support three different types of BSTs, which will differ in the way that new values are inserted into the tree. As we did with the `Train` class in Homework 4, we define the different behaviors with an `enum` *declared before your class declaration*: 
 
 ```
 enum treetype { LEAF, ROOT, RANDOMIZED };
