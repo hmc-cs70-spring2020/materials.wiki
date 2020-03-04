@@ -15,19 +15,21 @@ You should create placeholder (empty) files for each of them now.
 
 ## Define class interfaces
 
-In `treestringset.hpp`, define the interface for the `TreeStringSet`, `TreeStringSet::Iterator`, and `TreeStringSet::Node` classes. Use the [Specification](Homework-06-TreeStringSet-Specification) to identify the names of the public member functions for each class, as well as the `using` statements that your `Iterator` class will need to include. 
+In `treestringset.hpp`, define the interface for the `TreeStringSet`, `TreeStringSet::Iterator`, and `TreeStringSet::Node` classes. Use the [Specification](Homework-06-TreeStringSet-Specification) to identify the names of the public member functions for each class, as well as the `using` statements that your `Iterator` class will need to include. Note that you may end up adding more private member functions and private data members later on.
 
 ## Create stubs for public member functions
 
 For each of the public member functions of the `TreeStringSet`, `TreeStringSet::Iterator`, and `TreeStringSet::Node` classes, create a function *stub* in `treestringset.cpp`. Remember that a function *stub* will have the right signature (parameter and return types), and will return something of the correct type -- but it will not do any of the work to implement the function *correctly* yet! We will walk through implementing each of the member functions in later steps of this assignment. 
 
-## Create the main() function for testing
+## Create the `main()` function for testing
 
-Set up your `treestringset-test.cpp` file with the right includes and a `main()` function that is ready to call and summarize the tests that you will write in later steps. 
+Set up your `treestringset-test.cpp` file with the right includes and a `main()` function that is ready to call and summarize the tests that you will write in later steps. You may want to look back at the previous homework to see what's needed for the `TestingLogger`.
 
 ## Create a Makefile
 
-Running "make" should generate an executable called `treestringset-test`. 
+Write your `Makefile` such that running "make" generates an executable called `treestringset-test`. 
+
+Note that your linking step should include what's needed for the `TestingLogger` and `RandUInt32` libraries. E.g., see the example for [[linking RandUInt32|Random-Numbers-in-CS-70#compiling]].
 
 At this point, you should be able to compile your code using `make` but you may generate some warnings, which will be fixed later. As long as you do not get compiler **errors**, you should be able to move on to the next step.
 
