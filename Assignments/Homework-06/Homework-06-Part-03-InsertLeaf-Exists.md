@@ -16,6 +16,8 @@ In this step, you will implement the following member function(s) of the `TreeSt
 
 * We recommend that your `insert` function have an `if` statement checking the type of the current tree. If the tree's type is `LEAF`, then it should call a private helper function, e.g. `insertAtLeafNode`. That private helper function should do the work of inserting the new value into your tree. We recommend a recursive implementation as discussed in class that traverses from top to bottom to add a new leafe node holding the desired value. 
 
+* Inserting a value that already exists in the tree is undefined behavior.
+
 * See [[Part 2|Homework-06-Part-02-TreeStringSet-Constructors]] for a reminder of the 4 steps (planning, writing tests, implementing, verifying) that you should go through, and of what we're looking for in each.
 
 * Remember to `git add` your new .jpg file so that we can see it!
