@@ -32,7 +32,7 @@ Although it is not part of the public interface (and, consequently, shouldn't be
 
 C++ makes it harder than we think it *should* be to work with random numbers in a way that is both safe and correct. Because random number generation is not the primary focus of this assignment, we're providing a CS70-specific class that makes it easier to generate random numbers. You will want to initialize an instance of the `RandUInt32` class in each of your `TreeStringSet` constructors; see the [[Random Numbers in CS70|Random-Numbers-in-CS-70]] wiki page for a description of how to do that. 
 
-In order to link code that uses `RandUInt32` you will need to add the `-lranduint32` flag to your `clang++` linking step.
+In order to link code that uses `RandUInt32` you will need to add the `-lranduint32` flag to your `clang++` linking step; be sure to add that to your `Makefile` if you haven't already.
 
 ## To complete this part of the assignment
 
