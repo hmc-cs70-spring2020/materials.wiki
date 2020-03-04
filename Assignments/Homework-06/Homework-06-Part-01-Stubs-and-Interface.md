@@ -6,10 +6,10 @@ This week's assignment doesn't include any starter code, so you need to create a
 
 You will be submitting four code files for your homework this week: 
 
-* treestringset.cpp
-* treestringset.hpp
-* treestringset-test.cpp
-* Makefile
+* `treestringset.cpp`
+* `treestringset.hpp`
+* `treestringset-test.cpp`
+* `Makefile`
 
 You should create placeholder (empty) files for each of them now. 
 
