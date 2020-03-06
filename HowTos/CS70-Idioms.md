@@ -7,6 +7,7 @@ This page contains all of the idioms that you will need throughout the entire se
 * **HW3**: Section 1 (General), Section 2 (Conciseness), and Section 4 (Classes), although 4.4 is not relevant for this assignment.  For this assignment only, we will not enforce 1.4 (Prefer `size_t` to `int`) since many non-negative variables must be compared frequently to `int`s.  Comparing a `size_t` to an `int` in some cases will cause a compiler warning without a static cast, and since we have not talked about static casts yet, it is alright if you use `int` instead of `size_t` for this week.
 * **HW4**: Sections 1 - 4, although 4.4 is not relevant for this assignment.
 * **HW5**: All sections are relevant for this assignment.  Pay close attention to Sections 4.4 and 5, as this is the first assignment in which these idioms are relevant.
+* **HW6**: All sections are relevant for this assignment.
 
 # Contents
 
