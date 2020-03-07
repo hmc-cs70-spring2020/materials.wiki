@@ -22,7 +22,7 @@ This page contains all of the idioms that you will need throughout the entire se
 1. [Avoid excessive unnecessary variables](CS70-Idioms#21-avoid-excessive-unnecessary-variables)
 1. [Avoid unnecessary conditionals](CS70-Idioms#22-avoid-unnecessary-conditionals)
 1. [Avoid duplicate code between cases](CS70-Idioms#23-avoid-duplicate-code-between-cases)
-1. [Avoid dead code](CS70-Idioms#24-avoid-dead-code)
+1. [Avoid unreachable code](CS70-Idioms#24-avoid-unreachable-code)
 1. [Avoid unused variables](CS70-Idioms#25-avoid-unused-variables)
 1. [Avoid comparing bools to true or false](CS70-Idioms#26-avoid-comparing-bools-to-true-or-false)
 
@@ -331,10 +331,10 @@ void Sheep::birthday(bool likesCake) {
 Shared work does not have to be an exact copy across the cases; sometimes, the shared work looks different in each case but can be rewritten in a more general way that can be executed outside of the cases.
 
 
-## 2.4 Avoid dead code
-Dead code is code which can never be run.  **We should always remove dead code since it can confuse the reader and does not affect the behavior of our program**.  
+## 2.4 Avoid unreachable code
+Unreachable code is code which can never be run.  **We should always remove unreachable code since it can confuse the reader and does not affect the behavior of our program**.  
 
-Here are two examples of dead code. 
+Here are two examples of unreachable code. 
 
 ```C++
 // Example 1: Code after a return
@@ -342,14 +342,14 @@ int foo(int* x, int* y) {
   int temp = *x;
   *x = *y;
   return *x + *y;
-  *y = temp; // This line is dead code and will never be run
+  *y = temp; // This line is unreachable and will never be run
 }
 
 // Example 2: Code in a conditional that will never be executed
 int x;
 std::cin >> x;
 if (x > 0 && x < 0) { // This condition will never evaluate to true
-  x = 42; // This line is dead code and will never be run
+  x = 42; // This line is unreachable and will never be run
 }
 ```
 
