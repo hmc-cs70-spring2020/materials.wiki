@@ -56,7 +56,7 @@ The starter code for many homework assignments contains comments beginning with 
 ## Avoid under-commenting
 You are expected to include at least some implementation comments on every assignment, and you will **always lose points if you do not add any implementation comments**.  Finding the right amount of comments is subjective, but for this class, you can generally use the following tips:
 * Include at least one implementation comment for every non-trivial function.  If a function is only one line, we probably do not need to comment it.
-* Include at least one implementation comment for every non-trial for or while loop.  This comment should go on the line(s) before the loop and describes the overall purpose of the loop (ex: remove even numbers, move elements from a to b).
+* Include at least one implementation comment for every non-trivial for or while loop.  This comment should go on the line(s) before the loop and describes the overall purpose of the loop (ex: remove even numbers, move elements from a to b).
 * Include at least one implementation comment for every non-trivial if/else block.  If the overall block is simple enough, we can use one comment to describe the overall purpose of the if and the else.  If each case is sufficiently complicated, we should probably place a comment describing what each case does.
 * Include implementation comments for confusing or complicated code.  If we ever write a piece of code that we find particularly complicated or confusing, it is usually best to explain it with an implementation comment.
 
