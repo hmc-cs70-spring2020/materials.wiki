@@ -58,6 +58,8 @@ picture](Planning/iterator_encoding.jpg)`.  Don't forget to `git add` any pictur
   iterator will work.  With some thought, writing `operator++` and `end()` such that incrementing an `Iterator` at the last character yields `end()` will not require complex code, but to get to such a design, you may need to
   think carefully. <!--The `insert` and `erase` functions may also be tricky, so give yourself time to think it through.(Even if you don't turn in your diagrams, they will help you to complete the coding in following weeks.)-->
 
+* Design is a non-linear process. Sometimes novice designers can hang onto an initial idea and keep adding and tweaking until it is complicated and unwieldy. Instead, be prepared to consider multiple approaches at once. Be both hopeful for and skeptical of them all! Keep building on approaches that seem to be yielding elegant solutions and scrap/re-think approaches that start to get out of hand. 
+
 * When thinking about the empty `ChunkyString`, consider: Are all empty strings represented the same way? For example, <!-- does removing the last character from a string yield the same representation as creating the default (i.e., empty) string? W-->when a string is empty, `begin()` and `end()` should return the same value -- does this happen for your empty strings?  Are all empty strings equal?  What strategy will create the simplest and most elegant code?
 
 <!--
