@@ -2,7 +2,7 @@
 
 We've made over 100 previous `ChunkyString` implementations available to you, and your job is to figure out which ones work and which ones don't! You'll do so by writing tests, then running the tests against all the pre-compiled implementations of `ChunkyString`. 
 
-You will be writing tests for most of the `ChunkyString` operations. Keep in mind that the learning goal is to practice thinking about how to write tests and avoiding writing tests for undefined behavior. For full credit on this part, your test suite should detect at least 75 of the broken implementations. Note that your tests should not say that _any of the working implementations are broken_! We recommend you __periodically upload your submission to Gradescope__ to check if your tests are doing this--that will make it much easier to figure out which of your tests need revisiting!
+You will be writing tests for most of the `ChunkyString` operations. Keep in mind that the learning goal is to practice thinking about how to write tests and avoiding writing tests for undefined behavior. For full credit on this part, your test suite should detect at least 75 of the broken implementations (a little over half of them). Note that your tests should not say that _any of the working implementations are broken_! We recommend you __periodically upload your submission to Gradescope__ to check if your tests are doing this--that will make it much easier to figure out which of your tests need revisiting!
 
 We also strongly recommend moving on to the next part of the assignment once you pass the threshold of 75 broken implementations; you can optionally come back to write more tests later to get additional practice. 
 
