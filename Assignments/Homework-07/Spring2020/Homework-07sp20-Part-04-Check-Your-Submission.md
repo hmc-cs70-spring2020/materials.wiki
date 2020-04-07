@@ -12,6 +12,10 @@ After all of the work you've done, it's important to make sure that your submiss
 
 * For more details on uploading files to Gradescope from GitHub, check out the tutorial on the course Wiki page, [[Submitting GitHub Repositories via Gradescope|Submit-Github-Assignments-on-Gradescope]]
 
+## Optional Next Step
+
+[[(Optional) More Tests/Pseudocode|Homework-07sp20-Part-05-Optional]]
+
 
 ## Table of Contents 
 1. [[Read the ChunkyString Specifications|Homework-07sp20-Part-01-Read-The-ChunkyString-Specifications]]

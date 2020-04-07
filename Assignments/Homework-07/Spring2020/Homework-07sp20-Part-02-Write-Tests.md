@@ -18,7 +18,7 @@ On the other hand, the news isn't _all_ bad.  These days it is much more common 
 ## `ChunkyString` functionality to test
 
 You'll be writing tests for most of the `ChunkyString` functionality:
-* the `Iterator` constructors and member functions
+* the `Iterator` member functions
 * `begin`
 * `end`
 * `push_back`
@@ -70,7 +70,7 @@ Remember that you should _always_ be running/testing your code in docker because
 
 ## To complete this part of the assignment
 
-- **Read section below.** Read the Hints & Tips section below. It is both extensive and helpful!
+- **Read section below.** Read the sections below. They are both extensive and helpful!
 
 - **Add to test program.** Add to the test program in `stringtest.cpp` to thoroughly test an arbitrary `ChunkyString` implementation.
 

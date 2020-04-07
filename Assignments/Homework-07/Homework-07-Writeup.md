@@ -1,12 +1,12 @@
+<!-- 
+For use after Spring 2020, change the Instructions' links to the 
+not "sp20" versions and get rid of the optional page!
+ -->
+
 ## Quick Start
 
-* Due date: November 13, 2019 at 11:59pm
-* Get the [starter code](https://classroom.github.com/g/UDfyQEs2) from Github Classroom
-* Get the latest Docker image:
-
-```
-docker pull harveymudd/cs70-student:fall2019
-```
+* Due date: April 15, 2020 at 11:59pm
+* Get the [starter code](https://classroom.github.com/g/hneluxhf) from Github Classroom
 
 ## Overview
 
@@ -58,11 +58,11 @@ Though a separate planning component is not strictly required, we **highly** rec
 
 
 ## Instructions
-
-1. [[Read the ChunkyString Specifications|Homework-07-Part-01-Read-The-ChunkyString-Specifications]]
-1. [[Write Tests|Homework-07-Part-02-Write-Tests]]
-1. [[Write Pseudocode|Homework-07-Part-03-Write-Pseudocode]]
-1. [[Check Your Submission|Homework-07-Part-04-Check-Your-Submission]]
+1. [[Read the ChunkyString Specifications|Homework-07sp20-Part-01-Read-The-ChunkyString-Specifications]]
+1. [[Write Tests|Homework-07sp20-Part-02-Write-Tests]]
+1. [[Write Pseudocode|Homework-07sp20-Part-03-Write-Pseudocode]]
+1. [[Check Your Submission|Homework-07sp20-Part-04-Check-Your-Submission]]
+1. [[(Optional) More Tests/Pseudocode|Homework-07sp20-Part-05-Optional]]
 
 
 ## A Final Note on the "Chunky String" Concept
