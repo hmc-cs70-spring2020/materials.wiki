@@ -89,6 +89,8 @@ Remember that you should _always_ be running/testing your code in docker because
 
 * For `insert`<!-- and `erase`-->, design tests that confirm the member functions have the correct side effects _and_ return the right iterators.
 
+* For each operation that you test, brainstorm all of the observable facts that must be the case after that operation completes (including things that shouldn't change!). Those are things you should confirm in your test cases. Then also brainstorm all the possible scenarios in which that operation might yield noticeably different behavior. Those are new test cases!
+
 * Do __NOT__ test for undefined behavior. If an operation is not specified, the implementation is allowed to do _anything_ it wants: it could crash, it could do nothing, it could try to do something sensible, or it could even silently corrupt your program in some other way. Trying to test for undefined behavior is a sure way to wrongly fail some working implementations.
 
 ## Organizing your Tests
