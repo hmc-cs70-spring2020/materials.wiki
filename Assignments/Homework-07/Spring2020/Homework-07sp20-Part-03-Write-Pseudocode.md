@@ -55,7 +55,7 @@ picture](Planning/iterator_encoding.jpg)`.  Don't forget to `git add` any pictur
 * The more carefully you think about boundary cases (and the most elegant ways to handle those cases) during the design, the more likely you are to have an easier time during coding. (Also, in the coding phase, you will receive more credit for simple unoptimized code than for very complex code that is difficult to understand but experimentally appears to work.)
 
 * Draw diagrams of the `ChunkyString` data structure. Refer back the `ChunkyString` iterator encoding and begin mulling how the
-  iterator will work.  With some thought, writing `operator++` and `end()` such that incrementing an `Iterator` at the last character yields `end()` will not require complex code, but you may need to <!-- , but to get to such a design, you may need to
+  iterator will work.  With some thought, writing `operator++` and `end()` such that incrementing an `Iterator` at the last character yields `end()` will not require complex code, but to get to such a design, you may need to
   think carefully. <!--The `insert` and `erase` functions may also be tricky, so give yourself time to think it through.(Even if you don't turn in your diagrams, they will help you to complete the coding in following weeks.)-->
 
 * When thinking about the empty `ChunkyString`, consider: Are all empty strings represented the same way? For example, <!-- does removing the last character from a string yield the same representation as creating the default (i.e., empty) string? W-->when a string is empty, `begin()` and `end()` should return the same value -- does this happen for your empty strings?  Are all empty strings equal?  What strategy will create the simplest and most elegant code?
