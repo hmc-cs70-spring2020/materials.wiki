@@ -54,7 +54,7 @@ We suggest that you budget your time for the issues as follows:
 
 1. Write pseudocode (45% of your time). 
 
-Though a separate planning component is not strictly required, we **highly** recommend that you carefully plan `ChunkyString` operations on whiteboards or on paper before writing anything in your repository files. This will pay dividends in the coming weeks!
+Though a separate planning component is not strictly required, we **highly** recommend that you carefully plan `ChunkyString` operations using diagrams and worked examples before writing anything in your repository files. This will pay dividends in the coming weeks!
 
 
 ## Instructions
