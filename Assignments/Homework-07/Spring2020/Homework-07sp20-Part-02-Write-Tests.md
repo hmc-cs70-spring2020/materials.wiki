@@ -2,18 +2,16 @@
 
 We've made over 100 previous `ChunkyString` implementations available to you, and your job is to figure out which ones work and which ones don't! You'll do so by writing tests, then running the tests against all the pre-compiled implementations of `ChunkyString`. 
 
-You will be writing tests for most of the `ChunkyString` operations. Keep in mind that the learning goal is to practice thinking about how to write tests and avoiding writing tests for undefined behavior. For full credit on this part, your test suite should detect at least 75 of the broken implementations (a little over half of them). Note that your tests should not say that _any of the working implementations are broken_! We recommend you __periodically upload your submission to Gradescope__ to check if your tests are doing this--that will make it much easier to figure out which of your tests need revisiting!
+You will be writing tests for most of the `ChunkyString` operations. Keep in mind that the learning goal is to practice thinking about how to write tests and avoiding writing tests for undefined behavior. For full credit on this part, your test suite should detect **at least 75 of the broken implementations.**  This is a significantly lower bar than past semesters, so we hope that that this change will make the assignment more manageable considering current circumstances. Note that your tests should not say that _any of the working implementations are broken_! We recommend you __periodically upload your submission to Gradescope__ to check if your tests are doing this--that will make it much easier to figure out which of your tests need revisiting!
 
 We also strongly recommend moving on to the next part of the assignment once you pass the threshold of 75 broken implementations; you can optionally come back to write more tests later to get additional practice. 
 
 
 ## Background
 
-The `ChunkyString` assignment is notoriously challenging for students. Probably less well known is that it once was historically heartbreaking for CS 70 professors.
+`ChunkyString` has been a CS70 assignment for more than a decade and has built up a somewhat notorious reputation over that time.  However, this reputation primarily stems from older versions of `ChunkyString`, which had minimal starter code and was assigned over a single week.  In recent semesters, **the vast majority of students have done very well on `ChunkyString`.**  This improvement comes from a variety of changes, including spreading the assignment over three weeks, providing better instructions/starter code, and increasing the emphasis on testing.
 
-Of the 115 versions of `ChunkyString` written by students before Spring 2007, more than 10% of solutions didn't work at even the most rudimentary level, more than 80% failed before `insert` and `erase` were tested, and less than 10% ran correctly. (And these figures are for the implementations that compiled!)
-
-On the other hand, the news isn't _all_ bad.  These days it is much more common for everyone in the class to produce a working `ChunkyString` implementation, not because they wrote it right the first time (_no one_ can manage that), but because they have good test cases.
+Moreover, this semester we have *drastically* reduced this assignment.  We hope that these changes will strike the correct balance between accommodating the current situation while still providing a valuable learning experience.  That being said, please reach out to us if you are running in to any difficulties, and we are more than happy to work with you!
 
 ## `ChunkyString` functionality to test
 
