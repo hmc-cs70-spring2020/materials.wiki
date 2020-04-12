@@ -113,27 +113,26 @@ With one exception (the `utilization` operation) a user should not be able to
 deduce from the public interface that you are using chunks.
 
 Your class supports the following operations, many of which you will implement in the upcoming assignments:
-* A default constructor
+* A default constructor which creates an empty `ChunkyString`.
 * Operations that provide information about `ChunkyString`s
-  * A Theta(1) `size()` function
-  * A Theta(n) `operator==` function
-  * A corresponding `operator!=` function
-  * A Theta(n) `operator<` that compares two `ChunkyStrings` using dictionary order. 
-  * A Theta(1) `utilization` function that returns a `double`
+  * A `Θ(1)` `size` function which returns the number of elements in the `ChunkyString`.
+  * A `Θ(n)` `operator==` function which compares if two `ChunkyString`s contain the same elements in the same order.
+  * A corresponding `Θ(n)` `operator!=` function which compares if two `ChunkyString`s do not contain the same elements in the same order.
+  * A `Θ(n)` `operator<` that compares two `ChunkyStrings` using dictionary order. 
+  * A `Θ(1)` `utilization` function that returns a `double` representing how "full" the `ChunkyString` is.
 * Operations that modify `ChunkyString`s
-  * A Theta(1) `push_back` function that takes a `char` and has no return value. 
-  * A Theta(1) `insert` function that takes an `iterator` and a `char` and returns an iterator to the newly inserted character. 
-  * A Theta(1) `erase` function that takes an `iterator` and returns an iterator to the character *after* the erased character. 
-  * A `operator+=` function that takes a constant reference to a `ChunkyString` and returns a reference to a `ChunkyString`. 
-* A _nonmember_ function `operator<<` for displaying a `ChunkyString` on an output stream.
-* A type, `iterator`, whose interface is described below.
+  * A `Θ(1)` `push_back` function that takes a `char` and adds it to the end of the `ChunkyString`. No return value. 
+  * A `Θ(1)` `insert` function that takes an `iterator` and a `char` and inserts the `char` right before the character pointed to by the `iterator`.  Returns an iterator pointing to the newly inserted character.  **Invalidates all iterators except the returned iterator**.
+  * A `Θ(1)` `erase` function that takes an `iterator` and removes the character pointed to by that iterator. Returns an iterator pointing to the character *after* the erased character.  **Invalidates all iterators except the returned iterator.  Erasing an iterator equal to `end` is undefined behavior**. 
+  * A `Θ(n)` `operator+=` function that takes a constant reference to a `ChunkyString` and adds all of its characters to the end of the current `ChunkyString`.  Returns a reference to itself.  **Invalidates all iterators**.
+* A `Θ(n)` _nonmember_ function `operator<<` which prints the contents of the `ChunkyString` to an output stream.
 * Operations that provide iterators
-  * `begin`
-  * `end`
-* An `iterator` type with that supports at least the following operations: 
-  * equality (`==`) and inequality (`!=`)
-  * preincrement (`++`) and predecrement (`--`)
-  * dereferencing (`*`)
+  * `begin`, which returns an iterator pointing to the first element in the `ChunkyString`.
+  * `end`, which returns an iterator pointing to one past the last element in the `ChunkyString`.
+* An `iterator` type which supports the following operations: 
+  * equality (`==`) and inequality (`!=`).
+  * preincrement (`++`) and predecrement (`--`).
+  * dereferencing (`*`).
   * the necessary type definitions to make the iterator compatible with the C++ standard library (We will provide these type definitions in homework 8; they should not be changed.)
 
 In Homework 8, you will get a header file that declares ChunkyString as a specific instantiation of a templated class called `ChunkyList`. 
