@@ -120,8 +120,8 @@ Your class supports the following operations, many of which you will implement i
   * A corresponding `Θ(n)` `operator!=` function which compares if two `ChunkyString`s do not contain the same elements in the same order.
   * A `Θ(n)` `operator<` that compares two `ChunkyStrings` using dictionary order. 
   * A `Θ(1)` `utilization` function that returns a `double` representing how "full" the `ChunkyString` is.
-* Operations that modify `ChunkyString`s
-  * A `Θ(1)` `push_back` function that takes a `char` and adds it to the end of the `ChunkyString`. No return value. 
+* Operations that modify `ChunkyString`s.
+  * A `Θ(1)` `push_back` function that takes a `char` and adds it to the end of the `ChunkyString`. No return value.  **Invalidates all iterators**. 
   * A `Θ(1)` `insert` function that takes an `iterator` and a `char` and inserts the `char` right before the character pointed to by the `iterator`.  Returns an iterator pointing to the newly inserted character.  **Invalidates all iterators except the returned iterator**.
   * A `Θ(1)` `erase` function that takes an `iterator` and removes the character pointed to by that iterator. Returns an iterator pointing to the character *after* the erased character.  **Invalidates all iterators except the returned iterator.  Erasing an iterator equal to `end` is undefined behavior**. 
   * A `Θ(n)` `operator+=` function that takes a constant reference to a `ChunkyString` and adds all of its characters to the end of the current `ChunkyString`.  Returns a reference to itself.  **Invalidates all iterators**.
