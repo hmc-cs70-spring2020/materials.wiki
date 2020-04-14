@@ -8,7 +8,7 @@ If you haven't completed the contract yet or want to update your responses, plea
 
 ## To complete this part of the assignment
 
-- **Complete contract.** Complete the contract on [gradescope](www.gradescope.com) together.
+- **Complete contract.** Complete the contract on [gradescope](https://www.gradescope.com) together.
 
 ## Next Step
 
