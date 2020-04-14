@@ -10,7 +10,7 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!).
 
 * Test as you go! You can always write new tests, or small programs, to help you debug.
 
-* **Use the** `dump` **function!** We have provided a helpful debugging function in the starter code. The `dump` function will attempt to print out your chunky string one chunk at a time with chunk separators, so that you can see the chunk structure. Note that if your chunks get into a _weird unexpected_ state, the dump function might not always correctly print your chunky string, but this is still a very useful debugging tool. The function is explained in the comments of `chunkylist-private.hpp`. 
+* **Use the** `dump` **function!** We have provided a helpful debugging function in the starter code. The `dump` function will attempt to print out your chunky string one chunk at a time with chunk separators, so that you can see the chunk structure. Note that if your chunks get into a _weird unexpected_ state, the dump function might not always correctly print your chunky string, but this is still a very useful debugging tool. The function is explained in the comments of `chunkylist-private.hpp`. It also might not work until you implement some of the other basic functionality (like constructing a chunky string in the first place.)
 
 * Make sure that the value for `utilization` is computed using floating-point division (and not integer division followed by conversion-to-double.)
 
@@ -24,7 +24,7 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!).
 
 * You should know what member functions are supported by [STL lists](http://www.cplusplus.com/reference/list/list/).
 
-* The following [STL algorithms](http://www.cplusplus.com/reference/algorithm/) may be useful:
+* The following [STL algorithms](http://www.cplusplus.com/reference/algorithm/) _may_ be useful:
   * `copy`
   * `copy_backward`
   * `advance`
@@ -33,7 +33,8 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!).
   * `char_traits<char>::lt`
   * `back_inserter`
 
-* In C++, `char` is an integer type. That means, briefly, that it is possible for `char`s to be `signed` or `unsigned`. By default, characters will not get compared the way you think they should, even if you use a built-in function like `lexicographic_compare`. But there's good news! You can pass a function as one of the arguments to `lexicographic_compare` that tells it how to compare two values. In `chunkystring.hpp`, we've provided a function called `my_compare` that compares characters in the right way. You should use `my_compare` in your implementation instead o comparing `char`s with `<` directly. Note that this means we're making the implicit assumption that any type you use to fill in the `ELEMENT` type in a `ChunkyList` has a `my_compare` function available for it, so you should document this requirement in a comment at the top of the `ChunkyList` class definition in `chunkylist.hpp`. 
+<!-- * In C++, `char` is an integer type. That means, briefly, that it is possible for `char`s to be `signed` or `unsigned`. By default, characters will not get compared the way you think they should, even if you use a built-in function like `lexicographic_compare`. But there's good news! You can pass a function as one of the arguments to `lexicographic_compare` that tells it how to compare two values. In `chunkystring.hpp`, we've provided a function called `my_compare` that compares characters in the right way. You should use `my_compare` in your implementation instead o comparing `char`s with `<` directly. Note that this means we're making the implicit assumption that any type you use to fill in the `ELEMENT` type in a `ChunkyList` has a `my_compare` function available for it, so you should document this requirement in a comment at the top of the `ChunkyList` class definition in `chunkylist.hpp`. 
+ -->
 
 * If you choose to use STL algorithms, take care to use them *correctly*. Ask yourself, what *exactly* does this algorithm do?  Does it work the way I think it does?
 
