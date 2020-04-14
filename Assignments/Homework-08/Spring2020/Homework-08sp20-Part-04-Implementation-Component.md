@@ -10,6 +10,8 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!).
 
 * Test as you go! You can always write new tests, or small programs, to help you debug.
 
+* **Use the** `dump` **function!** We have provided a helpful debugging function in the starter code. The `dump` function will attempt to print out your chunky string one chunk at a time with chunk separators, so that you can see the chunk structure. Note that if your chunks get into a _weird unexpected_ state, the dump function might not always correctly print your chunky string, but this is still a very useful debugging tool. The function is explained in the comments of `chunkylist-private.hpp`. 
+
 * Make sure that the value for `utilization` is computed using floating-point division (and not integer division followed by conversion-to-double.)
 
 * In past assignments, we've asked you to *always* explicitly declare when you want the compiler to synthesize a constructor for you using the `=default;` syntax. An exception to that is your templated `Iterator`'s copy constructor this week. If you use the `=default` syntax, the compiler won't understand when to synthesize a copy constructor and when to use the copy/parameterized constructor you're writing. The easiest (though not only) solution is to not say anything about the copy constructor for `Iterator` and let the compiler implicitly figure out when it should synthesize one and when it shouldn't. 

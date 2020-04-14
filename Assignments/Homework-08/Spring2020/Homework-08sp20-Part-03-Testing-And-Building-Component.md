@@ -15,7 +15,7 @@ Before you start implementing `ChunkyList`, you'll want to make sure that you:
 
 ### Compilation
 
-- **Set stringtest-ours.cpp to load a local ChunkyString** Edit `stringtest-ours.cpp` to *comment out* the lines that say they are for homework 7 and *uncomment* the lines that say they are for homeworks 8 and 9. (The code from the last assignment loaded other strings to test, but from now on, you're just testing your own string.)
+- **Set stringtest-ours.cpp to load a local ChunkyString.** Edit `stringtest-ours.cpp` to *comment out* the lines that say they are for homework 7 and *uncomment* the lines that say they are for homeworks 8 and 9. (The code from the last assignment loaded other strings to test, but from now on, you're just testing your own string.)
 
 - **Run `make stringtest-ours.o`.** Double-check that -- without any modifications -- you can build `stringtest-ours.o`. 
 
