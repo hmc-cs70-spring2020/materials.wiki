@@ -4,7 +4,7 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!). Remember 
 ## To complete this part of the assignment
 - **Implement `ChunkyList` fuctionality.** Implement the following `ChunkyString` functionality:
   - `Chunk` constructors
-  - `ChunkyList` constructor(s)
+  - `ChunkyList` constructor
   - `begin`
   - `end`
   - `push_back`
