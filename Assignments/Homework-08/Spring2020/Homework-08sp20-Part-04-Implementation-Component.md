@@ -1,10 +1,17 @@
 ## Background
-In this step, you'll begin your implementation of `ChunkyList` (yay!).
+In this step, you'll begin your implementation of `ChunkyList` (yay!). Remember that you've been given the encodings for `ChunyString`, `Chunk` and `Iterator`, as well as the function stubs for the public interface. You may decide to add other member functions or data members. 
 
 ## To complete this part of the assignment
-- **Implement `ChunkyList` fuctionality.** Implement all `ChunkyString` functionality *except* `insert` and `erase`. You should not need to do any rebalancing / rearranging of chunks to support these functions.
+- **Implement `ChunkyList` fuctionality.** Implement the following `ChunkyString` functionality:
+  - `Chunk` constructors
+  - `ChunkyList` constructor(s)
+  - `begin`
+  - `end`
+  - `push_back`
+  - `size`
+  Note that there are both `const` and non-`const` versions of `begin` and `end`. You should not need to do any rebalancing / rearranging of chunks to support these functions.
 
-- **Implement `ChunkyList::Iterator` functionality.** Implement all the `ChunkyList::Iterator` functionality. As part of this requirement, you'll need to complete the declarations of private data members in the header file you're provided.
+- **Implement `ChunkyList::Iterator` functionality.** Implement all the `ChunkyList::Iterator` functionality. 
 
 ## Helpful Hints
 
