@@ -25,13 +25,13 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!). Remember 
 
 * In past assignments, we've asked you to *always* explicitly declare when you want the compiler to synthesize a constructor for you using the `=default;` syntax. An exception to that is your templated `Iterator`'s copy constructor this week. If you use the `=default` syntax, the compiler won't understand when to synthesize a copy constructor and when to use the copy/parameterized constructor you're writing. The easiest (though not only) solution is to not say anything about the copy constructor for `Iterator` and let the compiler implicitly figure out when it should synthesize one and when it shouldn't. 
 
-* You can (and possibly should!) add helper member functions.
+* You can add private helper member functions if you wish.
 
-* Remember that your implementation should not depend on a specific value of `CHUNKSIZE`. You can assume, however, that `CHUNKSIZE` is even if it makes your implementation simpler. 
+* Remember that your implementation should not depend on a specific value of `CHUNKSIZE`. **You can assume, however, that `CHUNKSIZE` is even if it makes your implementation simpler**. 
 
 * If you need to access `CHUNKSIZE` from outside the `ChunkList` class, you can use the "scope resolution operator" like so: `ChunkList<ELEMENT>::CHUNKSIZE`.
 
-* You should know what member functions are supported by [STL lists](http://www.cplusplus.com/reference/list/list/).
+* You may find it helpful to consult the public interface of [STL lists](http://www.cplusplus.com/reference/list/list/).
 
 <!--
 * The following [STL algorithms](http://www.cplusplus.com/reference/algorithm/) _may_ be useful:
