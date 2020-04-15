@@ -11,17 +11,19 @@ Before you start implementing `ChunkyList`, you'll want to make sure that you:
 
 ### Test suite
 
-- **Copy test file(s).** Either copy over one of your test files from last week or combine your two test files into one test file. Call this test file `stringtest-ours.cpp` and use `git add` to add the file to this week's code repository.
+- **Copy test file(s).** Either copy over one of your test files from last week or combine your two test files into one test file. Call this test file `stringtest-ours.cpp` and add the file to this week's code repository.
 
 ### Compilation
 
-- **Set stringtest-ours.cpp to load a local ChunkyString.** Edit `stringtest-ours.cpp` to *comment out* the lines that say they are for homework 7 and *uncomment* the lines that say they are for homeworks 8 and 9. (The code from the last assignment loaded other strings to test, but from now on, you're just testing your own string.)
+- **Set stringtest-ours.cpp to load a local ChunkyString.** Edit `stringtest-ours.cpp` to *comment out* the lines that say they are for homework 7 and *uncomment* the lines that say they are for homeworks 8 and 9. (The code from the last assignment loaded other strings to test, but from now on, you're just testing your own string.) Some of these lines of code are at the top of the file with the `include` statements, and one is at the beginning of `main`.
 
 - **Run `make stringtest-ours.o`.** Double-check that -- without any modifications -- you can build `stringtest-ours.o`. 
 
 ## Helpful Hints
 
-* You should comment out any tests of yours that use `insert`, this week. Just remember to _uncomment_ them all when you work on the next assignment!
+* You should comment out any tests of yours that use `insert` (or `erase`) since you won't be implementing either of those operations.
+
+* You may want to comment out tests that involve operations you are not working on until next week. Just remember to _uncomment_ them when you work on the next assignment!
 
 ## Next Step
 
