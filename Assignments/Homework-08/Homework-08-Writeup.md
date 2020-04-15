@@ -51,7 +51,7 @@ Your submission will be graded as follows:
 * Coding Style: 20 points
 * Repository Status: 10 points
 * Coding Correctness: 50 points
-* Submission has both partners: 2 points
+* Submission has both partners: 4 points
 
 ## Instructions
 
