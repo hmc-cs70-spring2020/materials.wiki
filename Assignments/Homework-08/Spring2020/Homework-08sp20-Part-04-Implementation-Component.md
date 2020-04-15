@@ -33,6 +33,7 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!). Remember 
 
 * You should know what member functions are supported by [STL lists](http://www.cplusplus.com/reference/list/list/).
 
+<!--
 * The following [STL algorithms](http://www.cplusplus.com/reference/algorithm/) _may_ be useful:
   * `copy`
   * `copy_backward`
@@ -41,6 +42,7 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!). Remember 
   * `lexicographical_compare`
   * `char_traits<char>::lt`
   * `back_inserter`
+-->
 
 <!-- * In C++, `char` is an integer type. That means, briefly, that it is possible for `char`s to be `signed` or `unsigned`. By default, characters will not get compared the way you think they should, even if you use a built-in function like `lexicographic_compare`. But there's good news! You can pass a function as one of the arguments to `lexicographic_compare` that tells it how to compare two values. In `chunkystring.hpp`, we've provided a function called `my_compare` that compares characters in the right way. You should use `my_compare` in your implementation instead o comparing `char`s with `<` directly. Note that this means we're making the implicit assumption that any type you use to fill in the `ELEMENT` type in a `ChunkyList` has a `my_compare` function available for it, so you should document this requirement in a comment at the top of the `ChunkyList` class definition in `chunkylist.hpp`. 
  -->
