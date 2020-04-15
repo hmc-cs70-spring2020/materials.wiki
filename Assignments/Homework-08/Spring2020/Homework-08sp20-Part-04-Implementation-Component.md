@@ -9,7 +9,8 @@ In this step, you'll begin your implementation of `ChunkyList` (yay!). Remember 
   - `end`
   - `push_back`
   - `size`
-  Note that there are both `const` and non-`const` versions of `begin` and `end`. You should not need to do any rebalancing / rearranging of chunks to support these functions.
+
+  You should not need to do any rebalancing / rearranging of chunks to support these functions. Note that there are both `const` and non-`const` versions of `begin` and `end`. 
 
 - **Implement `ChunkyList::Iterator` functionality.** Implement all the `ChunkyList::Iterator` functionality. 
 
