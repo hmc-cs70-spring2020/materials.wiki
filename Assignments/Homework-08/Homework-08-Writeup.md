@@ -6,7 +6,7 @@ and change the Instructions' links to the not "sp20" versions!
 
 ## Quick Start
 
-* Due date: April 22, 2020 at 11:59pm
+* Due date: April 22, 2020 at 11:59pm PST
 * Get the [starter code](https://classroom.github.com/g/KcTTij-k) from Github Classroom
 
 ## Overview
