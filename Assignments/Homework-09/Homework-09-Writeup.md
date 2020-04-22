@@ -1,7 +1,11 @@
 ## Quick Start
 
-* Due date: December 4, 2019 at 11:59pm
+* Due date: April 29, 2020 at 11:59pm
+* You do not need starter code this time. You will continue to work in the same repository that you used for HW-08, and submit that repo on Gradescope when you are finished. 
+
+<!-- 
 * Get the [starter code](https://classroom.github.com/g/ZmmN5ZFD) from Github Classroom
+--!>
 
 ## Overview
 
