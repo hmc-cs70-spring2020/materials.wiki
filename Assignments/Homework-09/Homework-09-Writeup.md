@@ -1,3 +1,9 @@
+<!-- 
+For use after Spring 2020, bring back the starter code link 
+and the Overview and Learning Goals stuff,
+and change the Instructions' links to the not "sp20" versions!
+ -->
+
 ## Quick Start
 
 * Due date: April 29, 2020 at 11:59pm
@@ -31,6 +37,6 @@ Your submission will be graded as follows:
 
 ## Instructions
 
-1. [[Copy Files and Update Makefile|Homework-09-Part-01-Copy-Files-And-Update-Makefile]]
-1. [[Finish ChunkyList|Homework-09-Part-02-Finish-ChunkyList]]
-1. [[Check Your Submission|Homework-09-Part-03-Check-Your-Submission]]
+1. [[Uncomment Tests|Homework-09sp20-Part-01-Uncomment-Tests]]
+1. [[Finish ChunkyList|Homework-09sp20-Part-02-Finish-ChunkyList]]
+1. [[Check Your Submission|Homework-09sp20-Part-03-Check-Your-Submission]]
