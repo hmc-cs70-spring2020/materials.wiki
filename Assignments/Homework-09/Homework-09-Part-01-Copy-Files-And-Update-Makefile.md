@@ -1,12 +1,16 @@
 ## Background
 
-Before implementing `insert` and `erase`, we need to make sure we have all the necessary code and can compile it.
+<!--
+Before implementing **LIST OF NEW THINGS TO IMPLEMENT**, we need to make sure we have all the necessary code and can compile it.
+--!>
+
+Before implementing **LIST OF NEW THINGS TO IMPLEMENT**, we need to make sure we have all the necessary code and can compile it.
 
 ## To complete this part of the assignment
 
 - **Copy files.** Copy over `chunkylist.hpp`, `chunkystring.hpp`, `chunkylist-private.hpp`, `stringtest-ours.cpp`, and `Makefile` from the previous homework into this week's `ChunkyString` subdirectory.
 
-- **Uncomment tests.** Uncomment any tests in `stringtest-ours` that you disabled last week because the tests involved `insert` or `erase`.
+- **Uncomment tests.** Uncomment any tests in `stringtest-ours` that you disabled last week because the tests involved **LIST OF NEW THINGS TO IMPLEMENT**.
 
 - **Add and commit.** Make sure to  `git add` (and `commit`) these files.
 
