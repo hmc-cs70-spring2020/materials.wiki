@@ -37,6 +37,10 @@ Your submission will be graded as follows:
 
 ## Instructions
 
+<!-- part 1 link is custom to spring2020 -->
 1. [[Uncomment Tests|Homework-09sp20-Part-01-Uncomment-Tests]]
+<!-- regular part 1 link 
+1. [[Copy Files And Update Makefile| Homework-09-Part-01-Copy-Files-And-Update-Makefile]]
+-->
 1. [[Finish ChunkyList|Homework-09sp20-Part-02-Finish-ChunkyList]]
 1. [[Check Your Submission|Homework-09sp20-Part-03-Check-Your-Submission]]
