@@ -25,6 +25,15 @@ In this step, you will finish the last part of your ChunkyList implementation, n
 
 - **Revisit designs.** Before you jump into coding this week, you should take some time to revisit your design for the copy constructor, `operator==` and `operator!=`, `operator+=`, and `operator<` and see if you want to make any changes.
 
+- **Add comments**. For each of
+
+  - copy constructor
+  - operator== and !=
+  - operator+=
+  - operator<
+
+
+
 ## Next Step
 
 Move on to the next step of this assignment.
