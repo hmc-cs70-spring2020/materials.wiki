@@ -13,6 +13,10 @@ In this assignment, you will practice...
 * Designing and building a linear data structure with a number of interesting edge cases
 * Implementing an iterator for that data structure
 
+<!--
+* Reasoning about time and space trade offs.
+--!>
+
 ## Grading
 
 Your submission will be graded as follows: 
