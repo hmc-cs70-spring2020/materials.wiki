@@ -15,7 +15,7 @@ In this assignment, you will practice...
 
 <!--
 * Reasoning about time and space trade offs.
---!>
+-->
 
 ## Grading
 
