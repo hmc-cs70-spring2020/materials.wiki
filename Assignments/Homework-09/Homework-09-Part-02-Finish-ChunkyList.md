@@ -7,6 +7,8 @@ In this step, you will finish the last part of your ChunkyList implementation, n
 - operator+=
 - operator<
 
+add a comment in `chunkylist-private.hpp` above each definition, clearly explaining the high level idea of your implementation.
+
 ## Tasks
 
 <!--
@@ -32,6 +34,14 @@ In this step, you will finish the last part of your ChunkyList implementation, n
   - operator+=
   - operator<
 
+add a comment in `chunkylist-private.hpp` above each definition, clearly explaining the high level idea of your implementation.
+
+- **Implement** each of
+
+  - copy constructor
+  - operator== and !=
+  - operator+=
+  - operator<
 
 
 ## Next Step
