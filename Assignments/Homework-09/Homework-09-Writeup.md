@@ -12,7 +12,6 @@ In this assignment, you'll implement the rest of the `ChunkyList` class.
 In this assignment, you will practice...
 * Designing and building a linear data structure with a number of interesting edge cases
 * Implementing an iterator for that data structure
-* Reasoning about time and space requirements and tradeoffs
 
 ## Grading
 
