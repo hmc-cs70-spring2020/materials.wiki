@@ -1,25 +1,19 @@
 ## Background
 
-<!--
-Commented out for COVID version
-Before implementing `insert` and `erase`, we need to make sure we have all the necessary code and can compile it.
--->
+Before implementing more of ChunkyList, we need to make sure we have thought about the design plan and gotten our tests ready.
 
-Before implementing **LIST OF NEW THINGS TO IMPLEMENT**, we need to make sure we have all the necessary code and can compile it.
+This week you'll be implementing:
+- ChunkyList copy constructor (if needed)
+- `operator==` and `operator!=`
+- `operator+=`
+- `operator<`
 
 ## To complete this part of the assignment
 
-<!--
-COVID Version
-- **Copy files.** Copy over `chunkylist.hpp`, `chunkystring.hpp`, `chunkylist-private.hpp`, `stringtest-ours.cpp`, and `Makefile` from the previous homework into this week's `ChunkyString` subdirectory.
--->
+- **Discuss design.** Since you didn't write pseudocode for this part of the ChunkyList functionality, you should discuss your design and strategy with your partner. You may decide to write pseudocode, but that is not required. Now would be a good time to add a comment in `chunkylist-private.hpp` above each definition, clearly explaining the high level idea of your implementation.
 
-- **Uncomment tests.** Uncomment any tests in `stringtest-ours` that you disabled last week because the tests involved the copy constructor, `operator==`, `operator!=`, `operator+=`, or `operator<`.
+- **Uncomment tests.** Uncomment any tests in `stringtest-ours` that you disabled last week because the tests involved the copy constructor, `operator==`, `operator!=`, `operator+=`, or `operator<`. Double-check that your code still compiles.
 
-<!--
-COVID Version
-- **Add and commit.** Make sure to  `git add` (and `commit`) these files.
--->
 
 ## Next Step
 
