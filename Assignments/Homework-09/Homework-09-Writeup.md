@@ -34,13 +34,15 @@ Your submission will be graded as follows:
 * Coding Style: 20 points
 * Repository Status: 10 points
 * Coding Correctness: 70 points
+* Submission has both partners: 0 points
 
 ## Instructions
 
-<!-- part 1 link is custom to spring2020 -->
-1. [[Uncomment Tests|Homework-09sp20-Part-01-Uncomment-Tests]]
 <!-- regular part 1 link 
 1. [[Copy Files And Update Makefile| Homework-09-Part-01-Copy-Files-And-Update-Makefile]]
 -->
+
+<!-- part 1 link is custom to spring2020 -->
+1. [[Uncomment Tests|Homework-09sp20-Part-01-Uncomment-Tests]]
 1. [[Finish ChunkyList|Homework-09sp20-Part-02-Finish-ChunkyList]]
 1. [[Check Your Submission|Homework-09sp20-Part-03-Check-Your-Submission]]
