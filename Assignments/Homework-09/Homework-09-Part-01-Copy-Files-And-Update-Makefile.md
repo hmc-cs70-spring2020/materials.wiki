@@ -2,7 +2,7 @@
 
 <!--
 Before implementing **LIST OF NEW THINGS TO IMPLEMENT**, we need to make sure we have all the necessary code and can compile it.
---!>
+-->
 
 Before implementing **LIST OF NEW THINGS TO IMPLEMENT**, we need to make sure we have all the necessary code and can compile it.
 
