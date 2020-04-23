@@ -20,7 +20,7 @@ After all of the work you've done, it's important to make sure that your submiss
 
 * For more details on uploading files to Gradescope from GitHub, check out the tutorial on the course Wiki page, [[Submitting GitHub Repositories via Gradescope|Submit-Github-Assignments-on-Gradescope]]
 
-
+* If your submission fails some tests, you might see two lines of output for some tests in the autograder. This is normal. It is a known issue in the autograder. For instance, it might tell you twice that you did not pass appendTests.
 
 ## Table of Contents
 
