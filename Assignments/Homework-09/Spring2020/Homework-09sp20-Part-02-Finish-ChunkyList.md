@@ -7,7 +7,6 @@ In this step, you will finish the last part of your ChunkyList implementation (y
 
 - **Implement** each of
 
-  - ChunkyList copy constructor (if needed)
   - `operator==` and `operator!=`
   - `operator+=`
   - `operator<`
