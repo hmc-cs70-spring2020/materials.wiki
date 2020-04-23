@@ -34,7 +34,7 @@ Your submission will be graded as follows:
 * Coding Style: 20 points
 * Repository Status: 10 points
 * Coding Correctness: 70 points
-* Submission has both partners: 0 points
+* Submission has both partners: 2 points
 
 **Note**: Correctness points still includes tests for functionality of HW-08. Since HW-09 depends on HW-08, this is to encourage you to fix any mistake from HW-08 and still get points for fixing things. The majority of the coding correctness points are for the new functionality of HW-09.
 
