@@ -2,6 +2,19 @@
 
 In this step, you will finish the last part of your ChunkyList implementation (you won't be implementing `insert`, `erase`, or `print`).
 
+IMPORTANT: you need to add an implementation of `print`. You can use this:
+```c++
+template <typename ELEMENT>
+std::ostream& ChunkyList<ELEMENT>::print(std::ostream& out) const {
+ for (const Chunk& chunk : chunks_) {
+    for (size_t i = 0; i < chunk.length_; ++i) {
+      out << chunk.elements_[i];
+    }
+ }
+ return out;
+}
+```
+
 
 ## Tasks
 
